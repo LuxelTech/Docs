@@ -16,6 +16,11 @@ Luxel LLC's site (<https://luxel.tech/>): a static GitHub Pages site, plain HTML
   Luxel Inspection Services does drone photogrammetry, aerial mapping and thermography for large commercial and
   residential buildings; the page shows those services with animated scenes drawn in code (no photos). The notes
   below about scenes, sections and the rail are about this page.
+- **Privacy and ads:** `docs/privacy/index.html` is Luxel LLC's privacy policy (styled by `home.css`); it links the
+  Xploders policy at https://xploders.net/privacy/, which stays there (App Store Connect and AdMob point at it). Every
+  page but the 404 loads the AdSense tag in its head; `docs/ads.txt` holds the publisher line (public, as AdSense gives
+  it). Luxel LLC's street address is not published (the user's wish: only if the law requires it). Anything that
+  changes what the site collects or loads from other hosts updates the privacy page in the same change.
 - **What is served:** everything in `docs/`. Pages deploys from `main` / `/docs`; `docs/.nojekyll` turns off Jekyll;
   `docs/CNAME` holds the custom domain. The 404 page is site-wide and uses the inspection page's stylesheet.
 - **What a push publishes:** a push to `main` puts the site live within about a minute. There are no workflows, so a
