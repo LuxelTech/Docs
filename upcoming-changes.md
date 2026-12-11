@@ -4,9 +4,10 @@
 
 - **Up next:** luxel.tech becomes Luxel LLC's parent site (the user's request, 2026-12-11; planned from the xploders
   session, which has the Xploders context; details in "luxel.tech as the parent site" below). In order:
-  1. **AdSense, the rest:** the user publishes a European regulations message for luxel.tech in AdSense (Privacy &
-     messaging), then requests the site's review; once approved, the user sends ad unit IDs and the pages get light ad
-     slots (one per page, away from the inspection page's calls to action).
+  1. **AdSense, the rest:** the European regulations message for luxel.tech is published, and the site was verified
+     by the AdSense code snippet and its review requested (the user, 2026-12-11). Waiting on approval; then the user
+     sends ad unit IDs and the pages get light ad slots (one per page, away from the inspection page's calls to
+     action). If AdSense refuses for thin content (as xploders.net's first review was), the home page grows text.
 - **Later:** a contact form, only if the hidden address isn't enough: Turnstile plus a Cloudflare Worker sending
   through Resend (DNS records at Namecheap; the luxel.tech mailbox stays as it is). Not to be built until the user asks.
 
