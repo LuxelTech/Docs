@@ -2,9 +2,87 @@
 
 ## Phases (current and upcoming)
 
-- **Up next:** nothing planned; new requests go in `new.md`.
+- **Up next:** luxel.tech becomes Luxel LLC's parent site (the user's request, 2026-12-11; planned from the xploders
+  session, which has the Xploders context; details in "luxel.tech as the parent site" below). In order:
+  1. **Move the inspection site to `/inspections/`.**
+  2. **The parent splash at `/`**: Luxel LLC, with a Luxel Productions section and a Luxel Inspection Services section.
+  3. **Legal pages**: Luxel's privacy policy at `/privacy/`, linking Xploders' own.
+  4. **AdSense**: the tag, `ads.txt`, the consent message, then light ad slots after approval.
 - **Later:** a contact form, only if the hidden address isn't enough: Turnstile plus a Cloudflare Worker sending
   through Resend (DNS records at Namecheap; the luxel.tech mailbox stays as it is). Not to be built until the user asks.
+
+## luxel.tech as the parent site
+
+**The request (the user, 2026-12-11, xploders `new.md`):** redesign luxel.tech as the splash page of Luxel LLC, the
+parent company, with links to its two DBAs' products and services:
+
+- **Luxel Productions**, a software company: highlights the Xploders game and its site (https://xploders.net), and the
+  user's top ten public repos under WinuxNomacs on GitHub (the user helps pick).
+- **Luxel Inspection Services**: leads to the inspection site that is luxel.tech today (this repo's page).
+- luxel.tech also hosts the privacy policy and the other documents Luxel and Xploders need.
+- luxel.tech and the inspection site are lightly ad-supported through AdSense. The user has added luxel.tech in
+  AdSense and will not request its review until the site is ready.
+
+**Decided (the user, 2026-12-11):**
+
+- The inspection site moves to `luxel.tech/inspections/` (one repo, one site, one AdSense site to approve).
+- Privacy: luxel.tech gets Luxel's own policy (luxel.tech, the inspection pages, AdSense, the email reveal) and a
+  Legal section linking to Xploders' policy, which stays at https://xploders.net/privacy/ (already in App Store
+  Connect and the AdSense and AdMob consent messages, so nothing there changes).
+- Look: a clean, neutral Luxel LLC parent page; the Luxel Productions section carries a touch of Xploders' pixel
+  style; the Inspection Services pages keep their current look.
+- The site is this repo (LuxelTech/Docs, public), served by GitHub Pages from `main` / `/docs`. (The older multi-page
+  site in `~/gitrepos/web/LUXEL`, EtherealMasonry/LUXEL, is not what luxel.tech serves.)
+
+**Phase 1, move the inspection site to `/inspections/`:** `docs/index.html`, `main.js` and `style.css` move under
+`docs/inspections/` (relative paths fixed, `assets/` shared at the root). The 404 page's root-relative paths and its
+"Back to luxel.tech" link updated. Old links: the page was one page, so the old addresses are `/` and its section
+anchors (`/#photogrammetry`, `/#thermography`, `/#who`, `/#how`, `/#deliverables`, `/#contact`); the new root sends
+a visitor arriving with one of those anchors to `/inspections/#<anchor>` (a few lines of script, as Pages has no
+server redirects). Canonical URL, `og:url` and the social card for the new address; a second social card for the
+parent. CLAUDE.md's "What is served" and paths updated.
+
+**Phase 2, the parent splash:** a header with the Luxel logo, then:
+
+- **Luxel LLC**: one short paragraph on what the company is.
+- **Luxel Productions**: Xploders (its app icon, one line, links to xploders.net and its guide; the App Store link once
+  released), then the ten repos as cards: name, description, language, link. The list is static, written by a script
+  in `tools/` from GitHub's API when run by hand (proposed over fetching from the visitor's browser: no request to
+  GitHub from visitors, so nothing about them reaches a third party and nothing to add to the privacy policy, no
+  rate limit, works without JavaScript).
+- **Luxel Inspection Services**: a card with the hero's still frame and the services in a line, linking to
+  `/inspections/`.
+- **Footer**: Legal (Luxel's privacy policy, Xploders' privacy policy), contact (the same email reveal).
+
+**Phase 3, legal pages:** `/privacy/` for Luxel: who is responsible (Luxel LLC; the user gives the details to publish),
+what luxel.tech collects (nothing itself; GitHub Pages' server logs; AdSense cookies and personalized ads with
+consent where the law asks; the email address revealed only on request), the visitor's choices, rights, the link to
+Xploders' policy. "Other necessary docs": to decide (terms of use are not required for a site with no accounts or
+sales; an accessibility statement is optional).
+
+**Phase 4, AdSense:** the AdSense tag in every page's head, `docs/ads.txt` (the same publisher line as xploders.net's,
+copied from AdSense when built), and the European regulations message for luxel.tech (the user, in AdSense: Privacy
+& messaging; the published one names only xploders.net). Ad slots placed lightly (one per page, away from the
+inspection pages' calls to action) once AdSense approves. Before requesting the review: every page has real text
+(xploders.net's first review was refused for thin content), and the privacy page is live.
+
+**Compliance notes (checked against this plan, 2026-12-11):**
+
+- No AdSense tag goes live before the privacy page and the consent message for luxel.tech: personalized ads in the
+  EEA, UK and Switzerland need Google's consent message on that domain.
+- The repo cards are static, so visitors' browsers never call GitHub.
+- Ads on the inspection pages may show other inspection companies' ads; AdSense's blocking controls can block
+  advertiser URLs or categories (the user's call once ads run).
+
+**Open, to decide with the user:**
+
+- The ten repos. Public, non-fork repos under WinuxNomacs on 2026-12-11, most recently pushed first: jeeves,
+  webodm-tweakui, ezmtls, webodm-splatme, webodm-dji-mission-planner, dji-thermal-cli, webodm-explorer,
+  webodm-dji-thermal, dji-thermal-ui-docs, dji-thermal-ui, webodm-geojson, suigen (12; WinuxNomacs.github.io, the
+  personal site, left out). Also public: EtherealMasonry/django-letsencrypt (on PyPI).
+- The company details for the privacy page (Luxel LLC's legal name and the address to publish, if any).
+- Whether Xploders' pages' "Luxel Productions" links point at `luxel.tech/#productions` once it exists.
+- Which other documents to host.
 
 ## Decisions
 
