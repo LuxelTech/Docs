@@ -10,7 +10,7 @@ const out = path.join(root, 'assets', 'img', 'social-card.png'); // the inspecti
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.webp': 'image/webp', '.png': 'image/png' };
 
 const CARD_CSS = `
-    body::after, .rail, .step-link, .lede, .hero-cta, .service, .audience, .how, .site-footer { display: none; }
+    body::after, .top, .sticky-cta, .rail, .step-link, .lede, .hero-cta, .service, .audience, .how, .site-footer { display: none; }
     body.has-rail { padding-left: 0; }
     .hero { min-height: 590px; padding: 0; gap: 40px; }
     .logo { width: 400px; margin-bottom: 22px; }

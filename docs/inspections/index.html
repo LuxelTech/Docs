@@ -20,6 +20,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="../assets/img/favicon.png">
     <link rel="canonical" href="https://luxel.tech/inspections/">
+    <link rel="stylesheet" href="../assets/site-header.css">
     <link rel="stylesheet" href="style.css">
     <!-- structured data for search engines: the service, where it works, and the company behind it (no street address) -->
     <script type="application/ld+json">
@@ -45,6 +46,16 @@
 </head>
 
 <body class="has-rail">
+    <header class="top">
+        <a class="brand" href="../"><img src="../assets/img/luxel-wordmark-700.webp"
+                srcset="../assets/img/luxel-wordmark-700.webp 1x, ../assets/img/luxel-wordmark-1400.webp 2x" width="664"
+                height="97" alt="Luxel, home"></a>
+        <nav aria-label="Site">
+            <a href="../inspections/" aria-current="page">Inspection Services</a>
+            <a href="../#productions">Productions</a>
+            <a class="nav-contact" href="../inspections/#contact">Contact</a>
+        </nav>
+    </header>
     <div class="hud-bar" aria-hidden="true">
         <span>LUXEL // INSPECTION SERVICES</span>
         <span class="hud-bar-mid">41.88° N · 87.63° W</span>
@@ -420,6 +431,9 @@
         <span>© 2026 Luxel Inspection Services, a <a href="../">Luxel LLC</a> company · <a href="../privacy/">Privacy</a></span>
         <span aria-hidden="true">END OF TRANSMISSION</span>
     </footer>
+
+    <!-- phones: the survey request stays in reach between the hero's button and the contact section -->
+    <a class="sticky-cta" href="#contact">Request a survey</a>
 </body>
 
 </html>

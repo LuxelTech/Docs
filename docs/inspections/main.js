@@ -1730,6 +1730,8 @@
             conReveal.hidden = true;
             conAddress.hidden = false;
             conMail.focus();
+            // on a touch screen, one tap also opens the mail app; a mouse user may have none, so only shows it
+            if (matchMedia('(pointer: coarse)').matches) location.href = conMail.href;
         });
         document.querySelector('.contact-copy').addEventListener('click', async () => {
             try {
@@ -1740,6 +1742,20 @@
                 conStatus.textContent = 'Copying was blocked; the address is selected, so copy it from there.';
             }
         });
+    }
+
+    // Phones: the sticky "Request a survey" shows while neither the hero's button nor the contact section is on screen
+    const sticky = document.querySelector('.sticky-cta');
+    const heroCta = document.querySelector('.hero-cta');
+    const contact = document.getElementById('contact');
+    if (sticky && heroCta && contact) {
+        const onScreen = new Map();
+        const watch = new IntersectionObserver((entries) => {
+            for (const e of entries) onScreen.set(e.target, e.isIntersecting);
+            document.body.classList.toggle('show-sticky', !onScreen.get(heroCta) && !onScreen.get(contact));
+        });
+        watch.observe(heroCta);
+        watch.observe(contact);
     }
 
     // ======================================================================================

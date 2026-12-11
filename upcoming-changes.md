@@ -32,7 +32,13 @@
      ground, a survey before buying a building), each its own page linked from the inspections page; one page per
      open-source tool if they should rank beyond GitHub. Search volumes and rankings were not measured (no SEO tool
      connected).
-  2. **AdSense, the rest:** the European regulations message for luxel.tech is published, and the site was verified
+  2. **The rest of the UX review (the user's choice, 2026-12-11; built 2026-12-11, branch `shared-header`):** one
+     header on the home, inspections and privacy pages (`docs/assets/site-header.css`: the wordmark, Inspection
+     Services, Productions, an orange Contact button); Pixelify Sans only on Xploders content; on phones a "Request a
+     survey" bar at the bottom of the inspections page while neither the hero's button nor the contact section is on
+     screen, and on touch screens "Show our email address" also opens the mail app; the privacy page names that
+     button. The link preview (also the home page's inspections tile) remade with the Chicagoland line.
+  3. **AdSense, the rest:** the European regulations message for luxel.tech is published, and the site was verified
      by the AdSense code snippet and its review requested (the user, 2026-12-11). Waiting on approval; then the user
      sends ad unit IDs and the pages get light ad slots (one per page, away from the inspection page's calls to
      action). If AdSense refuses for thin content (as xploders.net's first review was), the home page grows text.

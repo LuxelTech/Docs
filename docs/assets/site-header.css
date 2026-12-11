@@ -1,0 +1,64 @@
+/* The header every luxel.tech page shares (home, inspections, privacy): the Luxel wordmark, the two divisions and
+   a Contact button. It uses each page's own --max, --gutter and colours, which match. */
+.top {
+    box-sizing: border-box;
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 18px var(--gutter);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 24px;
+    font-family: var(--sans);
+}
+
+.top .brand img {
+    display: block;
+    width: 150px;
+    height: auto;
+}
+
+.top nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 22px;
+    font-size: 15px;
+}
+
+.top nav a {
+    color: var(--text-soft);
+    text-decoration: none;
+}
+
+.top nav a:hover,
+.top nav a:focus-visible,
+.top nav a[aria-current="page"] {
+    color: var(--text);
+}
+
+.top nav .nav-contact {
+    padding: 7px 16px;
+    border-radius: 8px;
+    background: var(--orange);
+    color: #140a06;
+    font-weight: 700;
+}
+
+.top nav .nav-contact:hover,
+.top nav .nav-contact:focus-visible {
+    color: #140a06;
+    background: var(--amber);
+}
+
+@media (max-width: 560px) {
+    .top .brand img {
+        width: 120px;
+    }
+
+    .top nav {
+        gap: 6px 14px;
+        font-size: 14px;
+    }
+}
