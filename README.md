@@ -2,13 +2,15 @@
 
 The site of Luxel LLC at <https://luxel.tech/>: static pages, no build step and no dependencies.
 
-- **Home (`/`):** Luxel LLC and its two companies. Luxel Productions: the Xploders game
+- **Home (`/`):** Luxel LLC and its two companies: a headline, two tiles that lead to each (Play Xploders free; Drone
+  and thermal inspections), then each company's section. Luxel Productions: the Xploders game
   (<https://xploders.net>) and ten open-source projects on GitHub. Luxel Inspection Services: a card leading to its
   page. The repo cards are plain HTML, refreshed by `node tools/repos.js` (it reads GitHub's public API) when the list
   or a description changes. Old links to luxel.tech's sections (`/#thermography` and so on) are sent to the inspection
   page.
 - **Luxel Inspection Services (`/inspections/`):** drone photogrammetry, aerial mapping and thermography for large
-  commercial and residential buildings, with animated scenes drawn on canvas. The rest of this README is about this
+  commercial and residential buildings, with animated scenes drawn on canvas, and a "Request a survey" button in its
+  first screen. The rest of this README is about this
   page.
 
 ## Preview

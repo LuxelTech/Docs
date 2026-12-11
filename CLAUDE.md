@@ -3,19 +3,24 @@
 Luxel LLC's site (<https://luxel.tech/>): a static GitHub Pages site, plain HTML/CSS/JS, no build, no dependencies.
 
 - **The home page** (`docs/index.html`, `docs/home.css`, no script but the old-anchor redirect in its head): Luxel LLC
-  and its two companies. **Luxel Productions**: Xploders (links to https://xploders.net) and ten open-source repos as
+  and its two companies: a plain headline and two tiles (`.tiles`, one per company, each with a filled button), then
+  the Inspection Services section, then Luxel Productions. **Luxel Productions**: Xploders (links to https://xploders.net) and ten open-source repos as
   static cards between `<!-- repos:start -->` and `<!-- repos:end -->`, written by `node tools/repos.js` (GitHub's
-  public API, run by hand; its `REPOS` list is the user's pick and `FALLBACK` the descriptions for repos without one).
+  public API, run by hand; its `REPOS` list is the user's pick, `OVERRIDE` wins over GitHub's description, `FALLBACK`
+  fills in for repos without one, and every description is tidied to one sentence ending with a period).
   Visitors' browsers never call GitHub. **Luxel Inspection Services**: a card linking to `/inspections/`. The
   Productions section uses Pixelify Sans (`assets/fonts/`, SIL OFL, with its licence) for a touch of Xploders' look.
   The header uses `luxel-wordmark-*.webp`, the logo without the "Inspection Services" line (cropped from it).
-  Its link preview is `assets/img/home-card.png`, made by `tools/home-card.js`.
+  Its link preview is `assets/img/home-card.png`, made by `tools/home-card.js`; the inspection page's is
+  `social-card.png`, made by `tools/social-card.js`. Both serve `docs/` through `page.route` (no server).
 - **Old links:** luxel.tech was the inspection page until 2026-12-11; the home page's head sends its old section
   anchors (`/#thermography` and the others) to `/inspections/#<anchor>`. A new inspection section id needs adding there.
 - **The inspection page** (`docs/inspections/`: `index.html`, `style.css`, `main.js`; shared images in `docs/assets/`):
   Luxel Inspection Services does drone photogrammetry, aerial mapping and thermography for large commercial and
   residential buildings; the page shows those services with animated scenes drawn in code (no photos). The notes
-  below about scenes, sections and the rail are about this page.
+  below about scenes, sections and the rail are about this page. Its hero has a filled "Request a survey" button
+  (`.cta-button`) to `#contact`; below 768 px the rail is hidden (the Previous/Next links remain). Real text is at
+  least 12 px; the 10-11 px monospace HUD text is decorative and `aria-hidden`.
 - **Privacy and ads:** `docs/privacy/index.html` is Luxel LLC's privacy policy (styled by `home.css`); it links the
   Xploders policy at https://xploders.net/privacy/, which stays there (App Store Connect and AdMob point at it). Every
   page but the 404 loads the AdSense tag in its head; `docs/ads.txt` holds the publisher line (public, as AdSense gives

@@ -23,7 +23,7 @@
     <meta name="theme-color" content="#05040a">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://luxel.tech/">
-    <meta property="og:title" content="Luxel LLC">
+    <meta property="og:title" content="Luxel LLC: software, games and aerial inspection">
     <meta property="og:description"
         content="Luxel Productions makes the Xploders game and open-source tools; Luxel Inspection Services does drone mapping and thermography for buildings.">
     <meta property="og:image" content="https://luxel.tech/assets/img/home-card.png">
@@ -44,22 +44,62 @@
                 srcset="assets/img/luxel-wordmark-700.webp 1x, assets/img/luxel-wordmark-1400.webp 2x" width="664"
                 height="97" alt="Luxel"></a>
         <nav aria-label="Sections">
-            <a href="#productions">Luxel Productions</a>
             <a href="#inspections">Luxel Inspection Services</a>
+            <a href="#productions">Luxel Productions</a>
         </nav>
     </header>
 
     <main>
         <section class="intro" aria-labelledby="intro-title">
             <p class="eyebrow">Luxel LLC</p>
-            <h1 id="intro-title">Two crafts, one company.</h1>
+            <h1 id="intro-title">Games, open-source tools and drone inspections, from one small company.</h1>
             <p class="lede">
-                Luxel LLC is a small, independent company with two sides. <strong>Luxel Productions</strong> writes
-                software: a pixel-art game, and open-source tools for drone mapping, thermal imaging and secure
-                networking. <strong>Luxel Inspection Services</strong> flies drones over large buildings to map them and
-                to find what the eye can't see: missing insulation, trapped moisture, air leaks and overheating
-                equipment.
+                <strong>Luxel Productions</strong> makes the free pixel-art game Xploders and open-source software.
+                <strong>Luxel Inspection Services</strong> maps large buildings by drone and finds what the eye can't
+                see: missing insulation, trapped moisture, air leaks and overheating equipment.
             </p>
+            <div class="tiles">
+                <a class="tile tile-game" href="https://xploders.net/">
+                    <span class="tile-art"><img src="assets/img/xploders-logo-512.png" width="512" height="512"
+                            alt=""></span>
+                    <span class="tile-body">
+                        <span class="tile-kicker">Luxel Productions</span>
+                        <span class="tile-title">Xploders</span>
+                        <span class="tile-text">Fight off an alien invasion with fireworks, a chicken and a cow. Free
+                            in your browser.</span>
+                        <span class="button">Play Xploders free</span>
+                    </span>
+                </a>
+                <a class="tile tile-insp" href="inspections/">
+                    <span class="tile-art"><img src="assets/img/social-card.png" width="1200" height="630"
+                            alt=""></span>
+                    <span class="tile-body">
+                        <span class="tile-kicker">Luxel Inspection Services</span>
+                        <span class="tile-title">See what's hidden</span>
+                        <span class="tile-text">Drone mapping and infrared surveys for large commercial and residential
+                            buildings.</span>
+                        <span class="button">Drone and thermal inspections</span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <section class="division inspections" id="inspections" aria-labelledby="insp-title">
+            <div class="division-head">
+                <p class="eyebrow">Drone mapping and thermography</p>
+                <h2 id="insp-title">Luxel Inspection Services</h2>
+            </div>
+            <a class="insp-card text-only" href="inspections/">
+                <span class="insp-text">
+                    <span>
+                        Drone photogrammetry, aerial mapping and thermal inspection for large commercial and
+                        residential buildings: accurate maps and 3D models of a site, and infrared surveys that find
+                        heat loss, moisture and electrical faults before they become repairs. Every job ends in a
+                        clear report, not a pile of images.
+                    </span>
+                    <span class="button">Visit Luxel Inspection Services</span>
+                </span>
+            </a>
         </section>
 
         <section class="division productions" id="productions" aria-labelledby="prod-title">
@@ -83,7 +123,7 @@
                         towns, a whole arsenal of weapons, more bosses and leaderboards, is in testing for the App Store.
                     </p>
                     <p class="links">
-                        <a class="button" href="https://xploders.net/">Play Xploders</a>
+                        <a class="button" href="https://xploders.net/">Play Xploders free</a>
                         <a href="https://xploders.net/guide/">Game guide</a>
                         <a href="https://xploders.net/about/">About the game</a>
                     </p>
@@ -92,15 +132,16 @@
 
             <h3 class="repos-title">Open-source projects</h3>
             <p class="repos-lede">
-                Tools for drone mapping in <a href="https://www.opendronemap.org/webodm/">WebODM</a>, for reading DJI
-                thermal photos, and a few things besides. Each one is on GitHub, free to use.
+                Free software we built and share. Most of it helps turn drone photos into maps, 3D models and
+                temperature readings (several are add-ons for <a href="https://www.opendronemap.org/webodm/">WebODM</a>,
+                free drone-mapping software). Each one is on GitHub, free to use.
             </p>
             <ul class="repos">
                 <!-- repos:start -->
                 <li class="repo">
                     <a href="https://github.com/WinuxNomacs/jeeves">
                         <span class="repo-name">jeeves</span>
-                        <span class="repo-desc">Jeeves: a Claude Code plugin that versions and syncs global Claude Code preferences</span>
+                        <span class="repo-desc">A Claude Code plugin that versions and syncs your global Claude Code preferences.</span>
                         <span class="repo-lang">Go</span>
                     </a>
                 </li>
@@ -114,7 +155,7 @@
                 <li class="repo">
                     <a href="https://github.com/WinuxNomacs/dji-thermal-ui">
                         <span class="repo-name">dji-thermal-ui</span>
-                        <span class="repo-desc">GUI interface for the dji-thermal-cli python package</span>
+                        <span class="repo-desc">DJI Thermal Analyzer: analyze, convert, mosaic and measure DJI thermal flights in your browser, on your own computer.</span>
                         <span class="repo-lang">TypeScript</span>
                     </a>
                 </li>
@@ -128,7 +169,7 @@
                 <li class="repo">
                     <a href="https://github.com/WinuxNomacs/webodm-dji-mission-planner">
                         <span class="repo-name">webodm-dji-mission-planner</span>
-                        <span class="repo-desc">Mission Planner plugin for WebODM: plan DJI survey flights and download Pilot 2 missions</span>
+                        <span class="repo-desc">Mission Planner plugin for WebODM: plan DJI survey flights and download Pilot 2 missions.</span>
                         <span class="repo-lang">JavaScript</span>
                     </a>
                 </li>
@@ -149,7 +190,7 @@
                 <li class="repo">
                     <a href="https://github.com/WinuxNomacs/webodm-geojson">
                         <span class="repo-name">webodm-geojson</span>
-                        <span class="repo-desc">WebODM plugin: draw, import and share boundary polygons that crop a task’s results.</span>
+                        <span class="repo-desc">WebODM plugin: draw, import and share boundary polygons that crop a task's results.</span>
                         <span class="repo-lang">JavaScript</span>
                     </a>
                 </li>
@@ -172,25 +213,6 @@
             <p class="more"><a href="https://github.com/WinuxNomacs">All projects on GitHub</a></p>
         </section>
 
-        <section class="division inspections" id="inspections" aria-labelledby="insp-title">
-            <div class="division-head">
-                <p class="eyebrow">Drone mapping and thermography</p>
-                <h2 id="insp-title">Luxel Inspection Services</h2>
-            </div>
-            <a class="insp-card" href="inspections/">
-                <img src="assets/img/social-card.png" width="1200" height="630"
-                    alt="A point-cloud building in thermal colours beside the words See What's Hidden.">
-                <span class="insp-text">
-                    <span>
-                        Drone photogrammetry, aerial mapping and thermal inspection for large commercial and
-                        residential buildings: accurate maps and 3D models of a site, and infrared surveys that find
-                        heat loss, moisture and electrical faults before they become repairs. Every job ends in a
-                        clear report, not a pile of images.
-                    </span>
-                    <span class="button">Visit Luxel Inspection Services</span>
-                </span>
-            </a>
-        </section>
     </main>
 
     <footer class="site-footer">
