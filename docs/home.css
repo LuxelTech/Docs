@@ -45,46 +45,12 @@ a {
     color: var(--cyan);
 }
 
-.top,
 main,
 .site-footer {
     max-width: var(--max);
     margin: 0 auto;
     padding-left: var(--gutter);
     padding-right: var(--gutter);
-}
-
-.top {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px 24px;
-    padding-top: 22px;
-    padding-bottom: 22px;
-}
-
-.brand img {
-    display: block;
-    width: 150px;
-    height: auto;
-}
-
-.top nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px 22px;
-    font-size: 15px;
-}
-
-.top nav a {
-    color: var(--text-soft);
-    text-decoration: none;
-}
-
-.top nav a:hover,
-.top nav a:focus-visible {
-    color: var(--text);
 }
 
 .eyebrow {
@@ -160,18 +126,16 @@ h3 {
     background: var(--amber);
 }
 
-/* Luxel Productions: the pixel touch */
-.productions .eyebrow,
-.productions h2,
-.productions h3 {
+/* Luxel Productions: the pixel type is the game's, so only Xploders wears it */
+.game h3 {
     font-family: var(--pixel);
     font-variant-ligatures: none;
     font-weight: 600;
+    color: var(--pixel-gold);
 }
 
 .productions .eyebrow {
     color: var(--pixel-gold);
-    letter-spacing: 0.08em;
 }
 
 .game {

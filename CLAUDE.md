@@ -11,6 +11,9 @@ Luxel LLC's site (<https://luxel.tech/>): a static GitHub Pages site, plain HTML
   Visitors' browsers never call GitHub. **Luxel Inspection Services**: a card linking to `/inspections/`. The
   Productions section uses Pixelify Sans (`assets/fonts/`, SIL OFL, with its licence) for a touch of Xploders' look.
   The header uses `luxel-wordmark-*.webp`, the logo without the "Inspection Services" line (cropped from it).
+- **The shared header** (`docs/assets/site-header.css`, class `top`): the same on the home, inspections and privacy
+  pages (the wordmark, Inspection Services, Productions and an orange Contact button); a change to it goes to all
+  three. Pixel type (Pixelify Sans) is the game's: only Xploders content wears it.
   Its link preview is `assets/img/home-card.png`, made by `tools/home-card.js`; the inspection page's is
   `social-card.png`, made by `tools/social-card.js`. Both serve `docs/` through `page.route` (no server).
 - **Old links:** luxel.tech was the inspection page until 2026-12-11; the home page's head sends its old section

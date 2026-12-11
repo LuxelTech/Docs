@@ -1071,3 +1071,47 @@ h3 {
         padding-left: 0;
     }
 }
+
+/* Phones: a "Request a survey" bar at the bottom, shown (by main.js, .show-sticky) only while neither the hero's
+   button nor the contact section is on screen */
+.sticky-cta {
+    display: none;
+}
+
+@media (max-width: 767px) {
+    .sticky-cta {
+        display: block;
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: max(12px, env(safe-area-inset-bottom));
+        z-index: 50;
+        padding: 14px 18px;
+        border-radius: 10px;
+        background: var(--orange);
+        color: #140a06;
+        font: 700 16px/1.2 var(--sans);
+        text-align: center;
+        text-decoration: none;
+        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
+        transform: translateY(150%);
+        visibility: hidden;
+        transition: transform 0.25s ease, visibility 0s 0.25s;
+    }
+
+    body.show-sticky .sticky-cta {
+        transform: none;
+        visibility: visible;
+        transition: transform 0.25s ease;
+    }
+
+    .site-footer {
+        padding-bottom: 88px;
+    }
+}
+
+@media (max-width: 767px) and (prefers-reduced-motion: reduce) {
+    .sticky-cta {
+        transition: none;
+    }
+}
