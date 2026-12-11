@@ -1,8 +1,15 @@
-# Luxel splash page
+# Luxel
 
-The splash page for Luxel Inspection Services at <https://luxel.tech/>: drone photogrammetry, aerial mapping and
-thermography for large commercial and residential buildings. One static page with animated scenes drawn on canvas;
-no build step and no dependencies.
+The site of Luxel LLC at <https://luxel.tech/>: static pages, no build step and no dependencies.
+
+- **Home (`/`):** Luxel LLC and its two companies. Luxel Productions: the Xploders game
+  (<https://xploders.net>) and ten open-source projects on GitHub. Luxel Inspection Services: a card leading to its
+  page. The repo cards are plain HTML, refreshed by `node tools/repos.js` (it reads GitHub's public API) when the list
+  or a description changes. Old links to luxel.tech's sections (`/#thermography` and so on) are sent to the inspection
+  page.
+- **Luxel Inspection Services (`/inspections/`):** drone photogrammetry, aerial mapping and thermography for large
+  commercial and residential buildings, with animated scenes drawn on canvas. The rest of this README is about this
+  page.
 
 ## Preview
 
@@ -10,7 +17,7 @@ no build step and no dependencies.
 python3 -m http.server 8000 -d docs
 ```
 
-Then open <http://localhost:8000/>.
+Then open <http://localhost:8000/> (the home page) or <http://localhost:8000/inspections/>.
 
 ## What is on the page
 
@@ -37,7 +44,8 @@ hovering or focusing an icon shows its name. The section on screen also shows "P
 
 Every animation stops for visitors who ask their system for reduced motion; they see a still frame instead.
 
-Links shared to luxel.tech show `docs/assets/img/social-card.png` as their preview: the hero at 1200×630. After
+Links shared to luxel.tech's home page show `docs/assets/img/home-card.png` (made by `tools/home-card.js`); links to
+`/inspections/` show `docs/assets/img/social-card.png`: the hero at 1200×630. After
 changing the hero, regenerate it with `NODE_PATH=<folder holding playwright> node tools/social-card.js` (needs
 Playwright with Chromium). Unknown addresses get `docs/404.html`.
 

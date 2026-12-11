@@ -1,14 +1,27 @@
 # CLAUDE.md
 
-Luxel's splash page (<https://luxel.tech/>): a static GitHub Pages site, one page, plain HTML/CSS/JS, no build, no
-dependencies. Luxel does drone photogrammetry, aerial mapping and thermography for large commercial and residential
-buildings; the page shows those services with animated scenes drawn in code (no photos).
+Luxel LLC's site (<https://luxel.tech/>): a static GitHub Pages site, plain HTML/CSS/JS, no build, no dependencies.
 
-- **What is served:** everything in `docs/` (`index.html`, `404.html`, `style.css`, `main.js`, `assets/`, `CNAME`). Pages deploys
-  from `main` / `/docs`; `docs/.nojekyll` turns off Jekyll; `docs/CNAME` holds the custom domain.
+- **The home page** (`docs/index.html`, `docs/home.css`, no script but the old-anchor redirect in its head): Luxel LLC
+  and its two companies. **Luxel Productions**: Xploders (links to https://xploders.net) and ten open-source repos as
+  static cards between `<!-- repos:start -->` and `<!-- repos:end -->`, written by `node tools/repos.js` (GitHub's
+  public API, run by hand; its `REPOS` list is the user's pick and `FALLBACK` the descriptions for repos without one).
+  Visitors' browsers never call GitHub. **Luxel Inspection Services**: a card linking to `/inspections/`. The
+  Productions section uses Pixelify Sans (`assets/fonts/`, SIL OFL, with its licence) for a touch of Xploders' look.
+  The header uses `luxel-wordmark-*.webp`, the logo without the "Inspection Services" line (cropped from it).
+  Its link preview is `assets/img/home-card.png`, made by `tools/home-card.js`.
+- **Old links:** luxel.tech was the inspection page until 2026-12-11; the home page's head sends its old section
+  anchors (`/#thermography` and the others) to `/inspections/#<anchor>`. A new inspection section id needs adding there.
+- **The inspection page** (`docs/inspections/`: `index.html`, `style.css`, `main.js`; shared images in `docs/assets/`):
+  Luxel Inspection Services does drone photogrammetry, aerial mapping and thermography for large commercial and
+  residential buildings; the page shows those services with animated scenes drawn in code (no photos). The notes
+  below about scenes, sections and the rail are about this page.
+- **What is served:** everything in `docs/`. Pages deploys from `main` / `/docs`; `docs/.nojekyll` turns off Jekyll;
+  `docs/CNAME` holds the custom domain. The 404 page is site-wide and uses the inspection page's stylesheet.
 - **What a push publishes:** a push to `main` puts the site live within about a minute. There are no workflows, so a
   push uses no Actions minutes.
-- **Preview:** `python3 -m http.server <port> -d docs`.
+- **Preview:** `python3 -m http.server <port> -d docs` (it opens a local server: confirm with the user first). A check
+  that needs no server serves `docs/` to Playwright through `page.route`, as `tools/home-card.js` does.
 - **Brand:** colours (`:root` in `style.css`) and the logo come from Luxel's main site. `assets/img/luxel-logo-700.webp`
   and `-1400.webp` (2× screens) are re-encoded from its 2172 px `luxel-logo.png`; `favicon.png` is copied as is.
 - **Scenes:** `main.js` draws every scene on a 2D canvas. `addScene(canvas, { draw, still })` registers one: it is

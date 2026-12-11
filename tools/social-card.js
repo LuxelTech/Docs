@@ -7,7 +7,7 @@ const fs = require('fs');
 const { chromium } = require('playwright');
 
 const root = path.join(__dirname, '..', 'docs');
-const out = path.join(root, 'assets', 'img', 'social-card.png');
+const out = path.join(root, 'assets', 'img', 'social-card.png'); // the inspection page's (/inspections/)
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.webp': 'image/webp', '.png': 'image/png' };
 
 const CARD_CSS = `
@@ -29,7 +29,7 @@ server.listen(0, '127.0.0.1', async () => {
     const browser = await chromium.launch();
     try {
         const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, reducedMotion: 'reduce' });
-        await page.goto(`http://127.0.0.1:${server.address().port}/`);
+        await page.goto(`http://127.0.0.1:${server.address().port}/inspections/`);
         await page.addStyleTag({ content: CARD_CSS });
         await page.waitForTimeout(500);
         await page.screenshot({ path: out });

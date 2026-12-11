@@ -1,0 +1,355 @@
+/* Luxel LLC's home page: a calm parent page in the brand palette (the same colours as the inspection page's
+   style.css); the Luxel Productions section takes a touch of Xploders' pixel style. */
+@font-face {
+    font-family: "Pixelify Sans";
+    src: url("assets/fonts/pixelify-sans.ttf") format("truetype");
+    font-display: swap;
+}
+
+:root {
+    color-scheme: dark;
+    --bg: #05040a;
+    --panel: #0d0a13;
+    --text: #f5f1f8;
+    --text-soft: #b8aebf;
+    --text-dim: #8a8190;
+    --line: rgba(255, 255, 255, 0.09);
+    --orange: #ff7a1a;
+    --amber: #ffb21c;
+    --cyan: #5cc8ff;
+    --pixel-gold: #ffd45a;
+    --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    --pixel: "Pixelify Sans", var(--sans);
+    --gutter: clamp(16px, 4vw, 48px);
+    --max: 1120px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.65 var(--sans);
+}
+
+a {
+    color: var(--cyan);
+}
+
+.top,
+main,
+.site-footer {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding-left: var(--gutter);
+    padding-right: var(--gutter);
+}
+
+.top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 24px;
+    padding-top: 22px;
+    padding-bottom: 22px;
+}
+
+.brand img {
+    display: block;
+    width: 150px;
+    height: auto;
+}
+
+.top nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 22px;
+    font-size: 15px;
+}
+
+.top nav a {
+    color: var(--text-soft);
+    text-decoration: none;
+}
+
+.top nav a:hover,
+.top nav a:focus-visible {
+    color: var(--text);
+}
+
+.eyebrow {
+    margin: 0 0 6px;
+    color: var(--amber);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+    margin: 0 0 12px;
+}
+
+h1 {
+    font-size: clamp(34px, 5vw, 54px);
+    letter-spacing: -0.01em;
+}
+
+h2 {
+    font-size: clamp(28px, 3.6vw, 38px);
+}
+
+h3 {
+    font-size: 22px;
+}
+
+.intro {
+    padding: clamp(32px, 6vw, 72px) 0 clamp(24px, 4vw, 48px);
+    max-width: 50rem;
+}
+
+.lede {
+    color: var(--text-soft);
+    font-size: 19px;
+}
+
+.lede strong {
+    color: var(--text);
+}
+
+.division {
+    padding: clamp(40px, 6vw, 72px) 0;
+    border-top: 1px solid var(--line);
+    scroll-margin-top: 12px;
+}
+
+.division-head {
+    max-width: 46rem;
+    margin-bottom: 28px;
+}
+
+.division-head p:not(.eyebrow) {
+    color: var(--text-soft);
+}
+
+.button {
+    display: inline-block;
+    padding: 9px 18px;
+    border-radius: 8px;
+    background: var(--orange);
+    color: #140a06;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.button:hover,
+.button:focus-visible {
+    background: var(--amber);
+}
+
+/* Luxel Productions: the pixel touch */
+.productions .eyebrow,
+.productions h2,
+.productions h3 {
+    font-family: var(--pixel);
+    font-variant-ligatures: none;
+    font-weight: 600;
+}
+
+.productions .eyebrow {
+    color: var(--pixel-gold);
+    letter-spacing: 0.08em;
+}
+
+.game {
+    display: grid;
+    grid-template-columns: 148px 1fr;
+    gap: 24px;
+    align-items: start;
+    padding: 24px;
+    border: 2px solid #1d2a4a;
+    border-radius: 12px;
+    background: #070d1f;
+}
+
+.game-icon {
+    width: 148px;
+    height: 148px;
+    image-rendering: pixelated;
+    border-radius: 28px;
+}
+
+.game h3 {
+    color: var(--pixel-gold);
+    font-size: 28px;
+}
+
+.game p {
+    margin: 0 0 14px;
+    color: #d7dce8;
+}
+
+.game .links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 20px;
+    margin: 0;
+}
+
+.game .button {
+    font-family: var(--pixel);
+    background: var(--pixel-gold);
+    color: #070d1f;
+}
+
+.repos-title {
+    margin-top: 48px;
+}
+
+.repos-lede {
+    color: var(--text-soft);
+    max-width: 46rem;
+}
+
+.repos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.repo a {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    height: 100%;
+    padding: 16px 18px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--panel);
+    color: var(--text);
+    text-decoration: none;
+}
+
+.repo a:hover,
+.repo a:focus-visible {
+    border-color: var(--cyan);
+}
+
+.repo-name {
+    font-weight: 700;
+    color: var(--cyan);
+    overflow-wrap: anywhere;
+}
+
+.repo-desc {
+    flex: 1;
+    color: var(--text-soft);
+    font-size: 15px;
+}
+
+.repo-lang {
+    color: var(--text-dim);
+    font-size: 13px;
+}
+
+.more {
+    margin-top: 18px;
+}
+
+/* Luxel Inspection Services: its own colours */
+.inspections .eyebrow {
+    color: var(--orange);
+}
+
+.insp-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    overflow: hidden;
+    border: 1px solid rgba(255, 126, 55, 0.28);
+    border-radius: 12px;
+    background: var(--panel);
+    color: var(--text-soft);
+    text-decoration: none;
+}
+
+.insp-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.insp-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 28px;
+}
+
+.insp-text .button {
+    align-self: flex-start;
+}
+
+.insp-card:hover,
+.insp-card:focus-visible {
+    border-color: var(--orange);
+}
+
+.site-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px 24px;
+    padding-top: 28px;
+    padding-bottom: 40px;
+    border-top: 1px solid var(--line);
+    color: var(--text-dim);
+    font-size: 14px;
+}
+
+.site-footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+}
+
+.site-footer a {
+    color: var(--text-soft);
+}
+
+@media (max-width: 720px) {
+    .game,
+    .insp-card {
+        grid-template-columns: 1fr;
+    }
+
+    .game-icon {
+        width: 112px;
+        height: 112px;
+        border-radius: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
