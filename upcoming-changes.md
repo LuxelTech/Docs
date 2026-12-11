@@ -4,8 +4,9 @@
 
 - **Up next:** luxel.tech becomes Luxel LLC's parent site (the user's request, 2026-12-11; planned from the xploders
   session, which has the Xploders context; details in "luxel.tech as the parent site" below). In order:
-  1. **Legal pages**: Luxel's privacy policy at `/privacy/`, linking Xploders' own (needs Luxel LLC's details).
-  2. **AdSense**: the tag, `ads.txt`, the consent message, then light ad slots after approval.
+  1. **AdSense, the rest:** the user publishes a European regulations message for luxel.tech in AdSense (Privacy &
+     messaging), then requests the site's review; once approved, the user sends ad unit IDs and the pages get light ad
+     slots (one per page, away from the inspection page's calls to action).
 - **Later:** a contact form, only if the hidden address isn't enough: Turnstile plus a Cloudflare Worker sending
   through Resend (DNS records at Namecheap; the luxel.tech mailbox stays as it is). Not to be built until the user asks.
 
@@ -94,6 +95,13 @@ of dji-thermal-ui), webodm-tweakui, EtherealMasonry/django-letsencrypt (not upda
 - Scenes use 2D canvas rather than WebGL: the point counts are small, and it needs no fallback.
 
 ## Done
+
+- **Legal page and AdSense tag (phases 3 and the start of 4, built 2026-12-11):** `docs/privacy/index.html` (Luxel
+  LLC's privacy policy: hosting, what the pages do in the browser, AdSense with the consent message, legal bases,
+  retention, children, rights; contact through the inspection page's email reveal; links to the Xploders policy),
+  `docs/ads.txt`, the AdSense tag in the home, inspection and privacy pages' heads, privacy links in the footers.
+  **Decided (the user, 2026-12-11):** no street address published unless the law requires it (as far as checked, it
+  doesn't: the GDPR asks for the controller's identity and contact details, which the name and the email give).
 
 - **The inspection site moved to `/inspections/` and the parent home page (phases 1 and 2 of "luxel.tech as the
   parent site", built 2026-12-11):** `docs/inspections/` (the old page, paths fixed, canonical URL, its footer linking

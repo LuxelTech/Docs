@@ -353,3 +353,30 @@ h3 {
         scroll-behavior: auto;
     }
 }
+
+/* the legal pages (privacy) */
+.legal {
+    max-width: 48rem;
+    padding-top: 24px;
+    padding-bottom: 56px;
+}
+
+.legal h2 {
+    margin-top: 2.2rem;
+    font-size: 24px;
+    color: var(--amber);
+}
+
+.legal p,
+.legal li {
+    color: var(--text-soft);
+}
+
+.legal strong {
+    color: var(--text);
+}
+
+.legal .updated {
+    color: var(--text-dim);
+    margin-top: 0;
+}
