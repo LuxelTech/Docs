@@ -4,10 +4,8 @@
 
 - **Up next:** luxel.tech becomes Luxel LLC's parent site (the user's request, 2026-12-11; planned from the xploders
   session, which has the Xploders context; details in "luxel.tech as the parent site" below). In order:
-  1. **Move the inspection site to `/inspections/`.**
-  2. **The parent splash at `/`**: Luxel LLC, with a Luxel Productions section and a Luxel Inspection Services section.
-  3. **Legal pages**: Luxel's privacy policy at `/privacy/`, linking Xploders' own.
-  4. **AdSense**: the tag, `ads.txt`, the consent message, then light ad slots after approval.
+  1. **Legal pages**: Luxel's privacy policy at `/privacy/`, linking Xploders' own (needs Luxel LLC's details).
+  2. **AdSense**: the tag, `ads.txt`, the consent message, then light ad slots after approval.
 - **Later:** a contact form, only if the hidden address isn't enough: Turnstile plus a Cloudflare Worker sending
   through Resend (DNS records at Namecheap; the luxel.tech mailbox stays as it is). Not to be built until the user asks.
 
@@ -74,12 +72,12 @@ inspection pages' calls to action) once AdSense approves. Before requesting the 
 - Ads on the inspection pages may show other inspection companies' ads; AdSense's blocking controls can block
   advertiser URLs or categories (the user's call once ads run).
 
+**The ten repos (the user, 2026-12-11):** jeeves, ezmtls, webodm-splatme, webodm-dji-mission-planner, dji-thermal-cli,
+webodm-explorer, webodm-dji-thermal, dji-thermal-ui, webodm-geojson, suigen. Left out: dji-thermal-ui-docs (the docs
+of dji-thermal-ui), webodm-tweakui, EtherealMasonry/django-letsencrypt (not updated since 2021), and the personal site.
+
 **Open, to decide with the user:**
 
-- The ten repos. Public, non-fork repos under WinuxNomacs on 2026-12-11, most recently pushed first: jeeves,
-  webodm-tweakui, ezmtls, webodm-splatme, webodm-dji-mission-planner, dji-thermal-cli, webodm-explorer,
-  webodm-dji-thermal, dji-thermal-ui-docs, dji-thermal-ui, webodm-geojson, suigen (12; WinuxNomacs.github.io, the
-  personal site, left out). Also public: EtherealMasonry/django-letsencrypt (on PyPI).
 - The company details for the privacy page (Luxel LLC's legal name and the address to publish, if any).
 - Whether Xploders' pages' "Luxel Productions" links point at `luxel.tech/#productions` once it exists.
 - Which other documents to host.
@@ -96,6 +94,14 @@ inspection pages' calls to action) once AdSense approves. Before requesting the 
 - Scenes use 2D canvas rather than WebGL: the point counts are small, and it needs no fallback.
 
 ## Done
+
+- **The inspection site moved to `/inspections/` and the parent home page (phases 1 and 2 of "luxel.tech as the
+  parent site", built 2026-12-11):** `docs/inspections/` (the old page, paths fixed, canonical URL, its footer linking
+  Luxel LLC), `docs/index.html` and `docs/home.css` (the home page, the old-anchor redirect in its head),
+  `tools/repos.js` (the repo cards), `tools/home-card.js` and `assets/img/home-card.png` (its link preview),
+  `assets/img/luxel-wordmark-*.webp`, `assets/fonts/`, `assets/img/xploders-logo-512.png`. Checked in headless
+  Chromium at 1440x900 and 390x844: images load, ten cards, no sideways scroll, `/#thermography` lands on
+  `/inspections/#thermography`, the inspection page's twelve canvases, the 404 page; no console errors.
 
 - **Scaffold and hero** (`docs/index.html`, `docs/style.css`, `docs/main.js` hero section): page chrome, logo,
   favicon, CNAME, the scene runner and the hero thermal scan.

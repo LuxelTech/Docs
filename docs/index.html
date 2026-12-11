@@ -4,399 +4,198 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Luxel — Inspection Services</title>
+    <script>
+        // luxel.tech used to be the inspection page: its old section links (/#thermography and so on) go there now
+        (function () {
+            var old = ['top', 'photogrammetry', 'thermography', 'who', 'how', 'deliverables', 'contact'];
+            function go() {
+                var id = location.hash.slice(1);
+                if (old.indexOf(id) >= 0) location.replace('/inspections/#' + id);
+            }
+            go();
+            addEventListener('hashchange', go);
+        })();
+    </script>
+    <title>Luxel LLC: software, games and aerial inspection</title>
     <meta name="description"
-        content="Luxel: drone photogrammetry, aerial mapping and thermography for large commercial and residential buildings.">
+        content="Luxel LLC is the home of Luxel Productions, makers of the Xploders game and open-source tools, and Luxel Inspection Services, drone mapping and thermography for buildings.">
+    <link rel="canonical" href="https://luxel.tech/">
     <meta name="theme-color" content="#05040a">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://luxel.tech/">
-    <meta property="og:title" content="Luxel — Inspection Services">
+    <meta property="og:title" content="Luxel LLC">
     <meta property="og:description"
-        content="Drone photogrammetry, aerial mapping and thermography for large commercial and residential buildings.">
-    <meta property="og:image" content="https://luxel.tech/assets/img/social-card.png">
+        content="Luxel Productions makes the Xploders game and open-source tools; Luxel Inspection Services does drone mapping and thermography for buildings.">
+    <meta property="og:image" content="https://luxel.tech/assets/img/home-card.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="The Luxel logo and &quot;See What's Hidden.&quot; beside a point-cloud building in thermal colours.">
+    <meta property="og:image:alt" content="The Luxel wordmark, Luxel LLC and its two companies, beside the Xploders icon and the inspection page.">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="assets/img/favicon.png">
-    <link rel="stylesheet" href="style.css">
-    <script src="main.js" defer></script>
+    <link rel="stylesheet" href="home.css">
 </head>
 
-<body class="has-rail">
-    <div class="hud-bar" aria-hidden="true">
-        <span>LUXEL // INSPECTION SYSTEMS</span>
-        <span class="hud-bar-mid">41.88° N · 87.63° W</span>
-        <span><i class="dot"></i> ONLINE</span>
-    </div>
-
-    <nav class="rail" aria-label="Sections">
-        <ul>
-            <li><a href="#top" data-rail="top" aria-current="location">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></svg>
-                    <span class="rail-label">Home</span></a></li>
-            <li><a href="#photogrammetry" data-rail="photogrammetry">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.6"/><circle cx="18" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><circle cx="18" cy="18" r="2.6"/><path d="M8 8l2.2 2.2M16 8l-2.2 2.2M8 16l2.2-2.2M16 16l-2.2-2.2"/><rect x="10" y="10" width="4" height="4" rx="1"/></svg>
-                    <span class="rail-label">Photogrammetry &amp; Mapping</span></a></li>
-            <li><a href="#thermography" data-rail="thermography">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14.5V5a2 2 0 0 1 4 0v9.5a4 4 0 1 1-4 0z"/><path d="M12 9v7"/><path d="M16.5 6h2M16.5 9h2M16.5 12h2"/></svg>
-                    <span class="rail-label">Thermography</span></a></li>
-            <li><a href="#who" data-rail="who">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V9h6v12"/><path d="M13 21V4h6v17"/><path d="M7 12h2M7 15h2M15 7h2M15 10h2M15 13h2M15 16h2"/></svg>
-                    <span class="rail-label">Who it's for</span></a></li>
-            <li><a href="#how" data-rail="how">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="5.5" r="2"/><path d="M7.5 18.5H14a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6.5"/></svg>
-                    <span class="rail-label">How it works</span></a></li>
-            <li><a href="#deliverables" data-rail="deliverables">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 12h7M9 15h7M9 18h4"/></svg>
-                    <span class="rail-label">Report</span></a></li>
-            <li><a href="#contact" data-rail="contact">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>
-                    <span class="rail-label">Contact</span></a></li>
-        </ul>
-    </nav>
+<body>
+    <header class="top">
+        <a class="brand" href="./"><img src="assets/img/luxel-wordmark-700.webp"
+                srcset="assets/img/luxel-wordmark-700.webp 1x, assets/img/luxel-wordmark-1400.webp 2x" width="664"
+                height="97" alt="Luxel"></a>
+        <nav aria-label="Sections">
+            <a href="#productions">Luxel Productions</a>
+            <a href="#inspections">Luxel Inspection Services</a>
+        </nav>
+    </header>
 
     <main>
-        <section class="hero" id="top" aria-labelledby="hero-title">
-            <div class="hero-text">
-                <img class="logo" src="assets/img/luxel-logo-700.webp"
-                    srcset="assets/img/luxel-logo-700.webp 1x, assets/img/luxel-logo-1400.webp 2x" width="700"
-                    height="233" alt="Luxel Inspection Services">
-                <p class="eyebrow">Photogrammetry · Mapping · Thermography</p>
-                <h1 id="hero-title">See What's <span class="hot">Hidden.</span></h1>
-                <p class="lede">Drone photogrammetry, aerial mapping and thermography for large commercial and
-                    residential buildings. Measured data, not guesswork.</p>
-            </div>
-
-            <figure class="scene hero-scene">
-                <canvas id="hero-canvas" role="img"
-                    aria-label="A point-cloud model of a mid-rise building and a house, turning slowly while a scan plane sweeps up them and recolours each point from cold blue to a thermal heat map."></canvas>
-                <div class="hud" aria-hidden="true">
-                    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-                    <div class="readout top-left">
-                        <span>THERMAL SCAN</span>
-                        <span>LAYER <b data-hud="scan">0%</b></span>
-                    </div>
-                    <div class="readout bottom-right">
-                        <span>T.MAX <b data-hud="tmax">--.-</b> °C</span>
-                        <span class="ramp"></span>
-                    </div>
-                </div>
-            </figure>
-            <a class="step-link next" href="#photogrammetry"><span aria-hidden="true">▾</span> Next · Photogrammetry &amp; Mapping</a>
+        <section class="intro" aria-labelledby="intro-title">
+            <p class="eyebrow">Luxel LLC</p>
+            <h1 id="intro-title">Two crafts, one company.</h1>
+            <p class="lede">
+                Luxel LLC is a small, independent company with two sides. <strong>Luxel Productions</strong> writes
+                software: a pixel-art game, and open-source tools for drone mapping, thermal imaging and secure
+                networking. <strong>Luxel Inspection Services</strong> flies drones over large buildings to map them and
+                to find what the eye can't see: missing insulation, trapped moisture, air leaks and overheating
+                equipment.
+            </p>
         </section>
 
-        <section class="service" id="photogrammetry" aria-labelledby="pg-title">
-            <a class="step-link prev" href="#top"><span aria-hidden="true">▴</span> Previous · Home</a>
-            <div class="service-text">
-                <p class="eyebrow"><span class="idx">01</span> Drone photogrammetry &amp; mapping</p>
-                <h2 id="pg-title">Every surface, measured.</h2>
-                <p>Automated drone flights capture hundreds of overlapping, geotagged images of a building and its
-                    site. Photogrammetry turns them into accurate, measurable 3D data, without scaffolding, lifts or
-                    anyone on the roof.</p>
-                <ul class="specs">
-                    <li><b>3D models</b> Textured meshes and point clouds of the whole structure.</li>
-                    <li><b>Orthomosaics</b> Map-accurate aerial images of roofs and sites.</li>
-                    <li><b>Measurements</b> Roof areas, heights, volumes and distances.</li>
-                    <li><b>Documentation</b> Facade and roof condition, construction progress and closeout.</li>
-                </ul>
+        <section class="division productions" id="productions" aria-labelledby="prod-title">
+            <div class="division-head">
+                <p class="eyebrow">Software and games</p>
+                <h2 id="prod-title">Luxel Productions</h2>
+                <p>
+                    Luxel Productions makes games and software tools, and publishes its tools as open source on GitHub.
+                </p>
             </div>
 
-            <figure class="scene pg-scene">
-                <canvas id="pg-canvas" role="img"
-                    aria-label="A drone circles a tower and its low wing taking photos; the photos become a point cloud, then a shaded 3D model, then the view turns top-down and an orthomosaic map of the site tiles in with a survey grid and ground control points."></canvas>
-                <div class="hud" aria-hidden="true">
-                    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-                    <ol class="readout top-left stages" data-stages>
-                        <li>01 CAPTURE</li>
-                        <li>02 ALIGN</li>
-                        <li>03 MESH</li>
-                        <li>04 ORTHOMAP</li>
-                    </ol>
-                    <div class="readout top-right">
-                        <span>IMAGES <b data-hud="images">0</b></span>
-                        <span>ALT <b>60</b> m · OVERLAP <b>80</b>%</span>
-                        <span>GSD <b>1.2</b> cm/px</span>
-                    </div>
-                </div>
-            </figure>
-            <a class="step-link next" href="#thermography"><span aria-hidden="true">▾</span> Next · Thermography</a>
-        </section>
-
-        <section class="service flip" id="thermography" aria-labelledby="ir-title">
-            <a class="step-link prev" href="#photogrammetry"><span aria-hidden="true">▴</span> Previous · Photogrammetry &amp; Mapping</a>
-            <div class="service-text">
-                <p class="eyebrow"><span class="idx">02</span> Thermography</p>
-                <h2 id="ir-title">Heat tells the story.</h2>
-                <p>Calibrated infrared cameras, handheld and drone-mounted, map the surface temperatures of roofs and
-                    facades. Problems the eye can't see show up as clear thermal patterns, long before they turn into
-                    repairs.</p>
-                <ul class="specs">
-                    <li><b>Roofs</b> Wet insulation under flat roofs, found before leaks spread.</li>
-                    <li><b>Envelope</b> Missing insulation, thermal bridges and air leakage.</li>
-                    <li><b>Electrical</b> Overheating breakers, connections and equipment.</li>
-                    <li><b>Reports</b> Radiometric images with temperatures, locations and findings.</li>
-                </ul>
-            </div>
-
-            <div class="ir-wrap">
-                <figure class="scene ir-scene">
-                    <canvas id="ir-canvas" role="img"
-                        aria-label="An apartment block with shops on the ground floor, split by a sliding divider into a visible-light photo and an infrared image. The infrared side shows missing insulation between two windows, warm air leaking above a top-floor window, a cold damp patch below the roof edge, and an overheating breaker in an electrical panel."></canvas>
-                    <div class="hud" aria-hidden="true">
-                        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-                        <div class="readout top-left">
-                            <span>IR <b>7.5–14</b> µm</span>
-                            <span>ε <b>0.93</b> · T.AIR <b>2.0</b> °C</span>
-                        </div>
-                        <div class="readout bottom-right">
-                            <span class="ramp"></span>
-                            <span class="ramp-scale"><span>−2</span><span>22 °C</span></span>
-                        </div>
-                    </div>
-                </figure>
-                <label class="ir-slider">
-                    <span>Visible</span>
-                    <input id="ir-wipe" type="range" min="0" max="100" value="50"
-                        aria-label="Infrared view: drag to compare the visible and infrared images">
-                    <span>Infrared</span>
-                </label>
-            </div>
-            <a class="step-link next" href="#who"><span aria-hidden="true">▾</span> Next · Who it's for</a>
-        </section>
-
-        <section class="audience" id="who" aria-labelledby="who-title">
-            <a class="step-link prev" href="#thermography"><span aria-hidden="true">▴</span> Previous · Thermography</a>
-            <div class="section-head">
-                <p class="eyebrow"><span class="idx">03</span> Who it's for</p>
-                <h2 id="who-title">Built for big buildings.</h2>
-                <p>Flat roofs the size of car parks and facades ten storeys high: the buildings where ladders,
-                    lifts and a handheld camera stop being practical, and where small defects add up to large
-                    repair bills.</p>
-            </div>
-
-            <div class="audience-grid">
-                <article class="audience-panel">
-                    <figure class="scene audience-scene">
-                        <canvas id="com-canvas" role="img"
-                            aria-label="An office block beside a large flat-roofed warehouse. A drone flies back and forth over the roof, and a thermal grid fills in behind it, showing a warm patch of wet insulation."></canvas>
-                        <div class="hud" aria-hidden="true">
-                            <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-                            <div class="readout top-left">
-                                <span>ROOF SURVEY</span>
-                                <span>LANE <b data-hud="lane">1</b>/5</span>
-                            </div>
-                        </div>
-                    </figure>
-                    <h3>Commercial</h3>
-                    <p>Large flat roofs and complex envelopes. A whole roof surveyed in one flight, wet insulation
-                        found before it becomes a leak, and measured models for planning and maintenance.</p>
-                    <ul class="clients" aria-label="Commercial clients">
-                        <li>Offices</li>
-                        <li>Warehouses &amp; logistics</li>
-                        <li>Retail</li>
-                        <li>Flat roofs</li>
-                        <li>Property managers</li>
-                    </ul>
-                </article>
-
-                <article class="audience-panel">
-                    <figure class="scene audience-scene">
-                        <canvas id="res-canvas" role="img"
-                            aria-label="An apartment block beside a row of gabled houses. Heat leaks glow on them, at a window frame, a floor slab, a roof and a front door, and a crosshair moves from one to the next, labelling each with its temperature."></canvas>
-                        <div class="hud" aria-hidden="true">
-                            <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-                            <div class="readout top-left">
-                                <span>FACADE SURVEY</span>
-                                <span>LEAK <b data-hud="leaks">1</b>/4</span>
-                            </div>
-                        </div>
-                    </figure>
-                    <h3>Residential</h3>
-                    <p>Where heat loss and damp affect every household. Facade-by-facade thermal surveys and roof
-                        inspections that show owners and boards exactly where to spend, and what can wait.</p>
-                    <ul class="clients" aria-label="Residential clients">
-                        <li>Apartment blocks</li>
-                        <li>Homeowner associations</li>
-                        <li>Housing corporations</li>
-                        <li>Large homes</li>
-                    </ul>
-                </article>
-            </div>
-            <a class="step-link next" href="#how"><span aria-hidden="true">▾</span> Next · How it works</a>
-        </section>
-
-        <section class="how" id="how" aria-labelledby="how-title">
-            <a class="step-link prev" href="#who"><span aria-hidden="true">▴</span> Previous · Who it's for</a>
-            <div class="section-head">
-                <p class="eyebrow"><span class="idx">04</span> How it works</p>
-                <h2 id="how-title">From flight plan to report.</h2>
-                <p>Every survey follows the same four steps, so you know what happens on site and what you
-                    receive at the end.</p>
-            </div>
-
-            <ol class="how-steps">
-                <li class="how-step">
-                    <i class="how-bar" aria-hidden="true"></i>
-                    <figure class="scene how-scene">
-                        <canvas id="how-plan" role="img"
-                            aria-label="A top-down site plan of an L-shaped building, with a back-and-forth flight path drawing itself over it and waypoints at each turn."></canvas>
-                        <div class="hud" aria-hidden="true">
-                            <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-                        </div>
-                    </figure>
-                    <p class="how-num">STEP 01</p>
-                    <h3>Plan the flight</h3>
-                    <p>We map the site and its surroundings, then plan an automated flight path, altitude and camera
-                        settings for the building.</p>
-                </li>
-                <li class="how-step">
-                    <i class="how-bar" aria-hidden="true"></i>
-                    <figure class="scene how-scene">
-                        <canvas id="how-fly" role="img"
-                            aria-label="A drone flies back and forth over a building, its camera flashing as it takes photos while an image counter climbs."></canvas>
-                        <div class="hud" aria-hidden="true">
-                            <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-                        </div>
-                    </figure>
-                    <p class="how-num">STEP 02</p>
-                    <h3>Fly and capture</h3>
-                    <p>The drone flies the planned route, capturing overlapping photos and calibrated thermal images.
-                        No scaffolding, no lifts, no one on the roof.</p>
-                </li>
-                <li class="how-step">
-                    <i class="how-bar" aria-hidden="true"></i>
-                    <figure class="scene how-scene">
-                        <canvas id="how-process" role="img"
-                            aria-label="Scattered points drift together into the shape of a building, which then fills with thermal colour."></canvas>
-                        <div class="hud" aria-hidden="true">
-                            <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-                        </div>
-                    </figure>
-                    <p class="how-num">STEP 03</p>
-                    <h3>Process</h3>
-                    <p>The images become point clouds, 3D models and orthomosaics; the thermal images are checked and
-                        analysed.</p>
-                </li>
-                <li class="how-step">
-                    <i class="how-bar" aria-hidden="true"></i>
-                    <figure class="scene how-scene">
-                        <canvas id="how-report" role="img"
-                            aria-label="A report page fills in: a thermal image with a marked finding, lines of text, and a check mark."></canvas>
-                        <div class="hud" aria-hidden="true">
-                            <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-                        </div>
-                    </figure>
-                    <p class="how-num">STEP 04</p>
-                    <h3>Deliver the report</h3>
-                    <p>You receive the models, maps and a clear report: each finding with its location, thermal image,
-                        temperature and what it means.</p>
-                </li>
-            </ol>
-            <a class="step-link next" href="#deliverables"><span aria-hidden="true">▾</span> Next · Report</a>
-        </section>
-
-        <section class="service deliver" id="deliverables" aria-labelledby="deliver-title">
-            <a class="step-link prev" href="#how"><span aria-hidden="true">▴</span> Previous · How it works</a>
-            <div class="service-text">
-                <p class="eyebrow"><span class="idx">05</span> What you receive</p>
-                <h2 id="deliver-title">A report, not a pile of images.</h2>
-                <p>Every finding is located, measured and explained, so the people who look after the building can
-                    act on it straight away, and you keep the data for the next survey.</p>
-                <ul class="specs">
-                    <li><b>Report</b> Findings with thermal images, temperatures, locations and priorities.</li>
-                    <li><b>Orthomosaic</b> A map-accurate aerial image of the roof and site.</li>
-                    <li><b>3D model</b> The textured model and point cloud, ready to measure.</li>
-                    <li><b>Thermal images</b> The radiometric originals, with a temperature in every pixel.</li>
-                </ul>
-            </div>
-
-            <article class="report" aria-label="Sample inspection report (illustrative data)">
-                <header class="report-head">
-                    <img src="assets/img/luxel-logo-700.webp" width="700" height="233" alt="Luxel">
-                    <div class="report-title">
-                        <span>Thermographic roof inspection</span>
-                        <span>Report LX-0417 · page 3 of 12</span>
-                    </div>
-                </header>
-                <div class="report-body">
-                    <span class="report-stamp" aria-hidden="true">Sample · illustrative data</span>
-                    <p class="report-meta">
-                        <span>Distribution centre, Unit 4</span>
-                        <span>Roof area 12 400 m²</span>
-                        <span>Air 3 °C · overcast · night</span>
+            <article class="game" aria-labelledby="xploders-title">
+                <img class="game-icon" src="assets/img/xploders-logo-512.png" width="512" height="512"
+                    alt="The Xploders app icon">
+                <div>
+                    <h3 id="xploders-title">Xploders</h3>
+                    <p>
+                        A pixel-art arcade game about fighting off an alien invasion with fireworks, a jug of
+                        who-knows-what, a chicken and, somehow, a cow. Every blast is a real burst of pixel fireworks.
+                        Play it free in your browser at xploders.net; the full game for iPhone and iPad, with ten
+                        towns, a whole arsenal of weapons, more bosses and leaderboards, is in testing for the App Store.
                     </p>
-                    <div class="report-figs">
-                        <figure>
-                            <canvas id="rep-ir" role="img"
-                                aria-label="A top-down thermal image of a flat warehouse roof with three numbered findings: a warm patch of wet insulation, a warm frame round a rooflight, and a warm strip along the north parapet."></canvas>
-                            <figcaption>Fig. 3.1 · Thermal image, roof</figcaption>
-                        </figure>
-                        <figure>
-                            <canvas id="rep-plan" role="img"
-                                aria-label="A roof plan with a grid of bays lettered A to F and numbered 1 to 5, rooflights, a plant deck, and the same three numbered findings."></canvas>
-                            <figcaption>Fig. 3.2 · Roof plan, findings</figcaption>
-                        </figure>
-                    </div>
-                    <table class="report-table">
-                        <caption>Findings</caption>
-                        <thead>
-                            <tr><th>No.</th><th>Location</th><th>Finding</th><th>ΔT</th><th>Priority</th></tr>
-                        </thead>
-                        <tbody>
-                            <tr data-finding="0" tabindex="0"><td><span class="badge">1</span></td><td>Bay C3</td>
-                                <td>Wet insulation</td><td>+4.1 °C</td><td><span class="prio high">High</span></td></tr>
-                            <tr data-finding="1" tabindex="0"><td><span class="badge">2</span></td><td>Rooflight R5</td>
-                                <td>Air leakage at frame</td><td>+2.6 °C</td><td><span class="prio med">Medium</span></td></tr>
-                            <tr data-finding="2" tabindex="0"><td><span class="badge">3</span></td><td>North parapet, F1</td>
-                                <td>Thermal bridge</td><td>+1.8 °C</td><td><span class="prio low">Low</span></td></tr>
-                        </tbody>
-                    </table>
+                    <p class="links">
+                        <a class="button" href="https://xploders.net/">Play Xploders</a>
+                        <a href="https://xploders.net/guide/">Game guide</a>
+                        <a href="https://xploders.net/about/">About the game</a>
+                    </p>
                 </div>
             </article>
-            <a class="step-link next" href="#contact"><span aria-hidden="true">▾</span> Next · Contact</a>
+
+            <h3 class="repos-title">Open-source projects</h3>
+            <p class="repos-lede">
+                Tools for drone mapping in <a href="https://www.opendronemap.org/webodm/">WebODM</a>, for reading DJI
+                thermal photos, and a few things besides. Each one is on GitHub, free to use.
+            </p>
+            <ul class="repos">
+                <!-- repos:start -->
+                <li class="repo">
+                    <a href="https://github.com/WinuxNomacs/jeeves">
+                        <span class="repo-name">jeeves</span>
+                        <span class="repo-desc">Jeeves: a Claude Code plugin that versions and syncs global Claude Code preferences</span>
+                        <span class="repo-lang">Go</span>
+                    </a>
+                </li>
+                <li class="repo">
+                    <a href="https://github.com/WinuxNomacs/dji-thermal-cli">
+                        <span class="repo-name">dji-thermal-cli</span>
+                        <span class="repo-desc">Turns DJI radiometric thermal photos (R-JPEG) into temperatures, from the command line.</span>
+                        <span class="repo-lang">Python</span>
+                    </a>
+                </li>
+                <li class="repo">
+                    <a href="https://github.com/WinuxNomacs/dji-thermal-ui">
+                        <span class="repo-name">dji-thermal-ui</span>
+                        <span class="repo-desc">GUI interface for the dji-thermal-cli python package</span>
+                        <span class="repo-lang">TypeScript</span>
+                    </a>
+                </li>
+                <li class="repo">
+                    <a href="https://github.com/WinuxNomacs/webodm-dji-thermal">
+                        <span class="repo-name">webodm-dji-thermal</span>
+                        <span class="repo-desc">WebODM plugin: process DJI radiometric thermal photos into temperature maps.</span>
+                        <span class="repo-lang">JavaScript</span>
+                    </a>
+                </li>
+                <li class="repo">
+                    <a href="https://github.com/WinuxNomacs/webodm-dji-mission-planner">
+                        <span class="repo-name">webodm-dji-mission-planner</span>
+                        <span class="repo-desc">Mission Planner plugin for WebODM: plan DJI survey flights and download Pilot 2 missions</span>
+                        <span class="repo-lang">JavaScript</span>
+                    </a>
+                </li>
+                <li class="repo">
+                    <a href="https://github.com/WinuxNomacs/webodm-explorer">
+                        <span class="repo-name">webodm-explorer</span>
+                        <span class="repo-desc">WebODM plugin: browse a project's outputs and share maps, point clouds, models and splats by link, no login needed.</span>
+                        <span class="repo-lang">JavaScript</span>
+                    </a>
+                </li>
+                <li class="repo">
+                    <a href="https://github.com/WinuxNomacs/webodm-splatme">
+                        <span class="repo-name">webodm-splatme</span>
+                        <span class="repo-desc">WebODM plugin: trains a task's Gaussian splats automatically with OpenSplat or LichtFeld Studio.</span>
+                        <span class="repo-lang">JavaScript</span>
+                    </a>
+                </li>
+                <li class="repo">
+                    <a href="https://github.com/WinuxNomacs/webodm-geojson">
+                        <span class="repo-name">webodm-geojson</span>
+                        <span class="repo-desc">WebODM plugin: draw, import and share boundary polygons that crop a task’s results.</span>
+                        <span class="repo-lang">JavaScript</span>
+                    </a>
+                </li>
+                <li class="repo">
+                    <a href="https://github.com/WinuxNomacs/ezmtls">
+                        <span class="repo-name">ezmtls</span>
+                        <span class="repo-desc">Easy mutual TLS for Python applications, without the PKI homework.</span>
+                        <span class="repo-lang">Python</span>
+                    </a>
+                </li>
+                <li class="repo">
+                    <a href="https://github.com/WinuxNomacs/suigen">
+                        <span class="repo-name">suigen</span>
+                        <span class="repo-desc">A desktop app that animates events inside a single atom in 3D, for teaching.</span>
+                        <span class="repo-lang">TypeScript</span>
+                    </a>
+                </li>
+                <!-- repos:end -->
+            </ul>
+            <p class="more"><a href="https://github.com/WinuxNomacs">All projects on GitHub</a></p>
         </section>
 
-        <section class="service flip contact" id="contact" aria-labelledby="contact-title">
-            <a class="step-link prev" href="#deliverables"><span aria-hidden="true">▴</span> Previous · Report</a>
-            <div class="service-text">
-                <p class="eyebrow"><span class="idx">06</span> Contact</p>
-                <h2 id="contact-title">Tell us about your building.</h2>
-                <p>Send the building's address, what you would like surveyed or found, and roughly when. We reply by
-                    email.</p>
-                <div class="contact-box">
-                    <button class="contact-reveal" type="button" hidden><span aria-hidden="true">▸</span> Show email address</button>
-                    <p class="contact-address" hidden>
-                        <a class="contact-mail"></a>
-                        <button class="contact-copy" type="button">Copy</button>
-                    </p>
-                    <p class="contact-status" role="status"></p>
-                    <noscript><p class="contact-note">The email address appears here with JavaScript turned on.</p></noscript>
-                    <p class="contact-note">The address is shown only when you ask for it, to keep it away from automated
-                        address harvesters.</p>
-                </div>
+        <section class="division inspections" id="inspections" aria-labelledby="insp-title">
+            <div class="division-head">
+                <p class="eyebrow">Drone mapping and thermography</p>
+                <h2 id="insp-title">Luxel Inspection Services</h2>
             </div>
-
-            <figure class="scene contact-scene">
-                <canvas id="contact-canvas" role="img"
-                    aria-label="A drone hovering over a building sends a stream of data packets along an arc to an envelope, which lights up with a tick when they have all arrived."></canvas>
-                <div class="hud" aria-hidden="true">
-                    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-                    <div class="readout top-left">
-                        <span>CHANNEL <b>EMAIL</b></span>
-                        <span>STATUS <b data-hud="link">SENDING</b></span>
-                    </div>
-                    <div class="readout top-right">
-                        <span>PACKETS <b data-hud="packets">0</b>/12</span>
-                    </div>
-                </div>
-            </figure>
+            <a class="insp-card" href="inspections/">
+                <img src="assets/img/social-card.png" width="1200" height="630"
+                    alt="A point-cloud building in thermal colours beside the words See What's Hidden.">
+                <span class="insp-text">
+                    <span>
+                        Drone photogrammetry, aerial mapping and thermal inspection for large commercial and
+                        residential buildings: accurate maps and 3D models of a site, and infrared surveys that find
+                        heat loss, moisture and electrical faults before they become repairs. Every job ends in a
+                        clear report, not a pile of images.
+                    </span>
+                    <span class="button">Visit Luxel Inspection Services</span>
+                </span>
+            </a>
         </section>
     </main>
 
     <footer class="site-footer">
-        <span>© 2026 Luxel Inspection Services</span>
-        <span aria-hidden="true">END OF TRANSMISSION</span>
+        <span>© 2026 Luxel LLC</span>
+        <nav aria-label="Legal and contact">
+            <a href="https://xploders.net/privacy/">Xploders privacy policy</a>
+            <a href="inspections/#contact">Contact</a>
+        </nav>
     </footer>
 </body>
 
