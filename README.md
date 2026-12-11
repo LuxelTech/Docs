@@ -9,7 +9,7 @@ The site of Luxel LLC at <https://luxel.tech/>: static pages, no build step and 
   or a description changes. Old links to luxel.tech's sections (`/#thermography` and so on) are sent to the inspection
   page.
 - **Luxel Inspection Services (`/inspections/`):** drone photogrammetry, aerial mapping and thermography for large
-  commercial and residential buildings, with animated scenes drawn on canvas, and a "Request a survey" button in its
+  commercial and residential buildings across Chicagoland, with animated scenes drawn on canvas, and a "Request a survey" button in its
   first screen. The rest of this README is about this
   page.
 
@@ -54,6 +54,9 @@ Playwright with Chromium). Unknown addresses get `docs/404.html`.
 ## Publishing
 
 GitHub Pages serves the `docs/` folder of `main`; a push to `main` is live within about a minute.
+
+For search engines: `docs/robots.txt` points at `docs/sitemap.xml`, which lists every page (add new pages there); the
+home and inspections pages carry schema.org structured data. Submit the sitemap in Google Search Console.
 
 One-time setup for the custom domain:
 

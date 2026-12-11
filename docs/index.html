@@ -18,14 +18,14 @@
     </script>
     <title>Luxel LLC: software, games and aerial inspection</title>
     <meta name="description"
-        content="Luxel LLC is the home of Luxel Productions, makers of the Xploders game and open-source tools, and Luxel Inspection Services, drone mapping and thermography for buildings.">
+        content="Luxel LLC: Luxel Productions makes the Xploders game and open-source tools; Luxel Inspection Services does drone mapping and thermal surveys in Chicagoland.">
     <link rel="canonical" href="https://luxel.tech/">
     <meta name="theme-color" content="#05040a">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://luxel.tech/">
     <meta property="og:title" content="Luxel LLC: software, games and aerial inspection">
     <meta property="og:description"
-        content="Luxel Productions makes the Xploders game and open-source tools; Luxel Inspection Services does drone mapping and thermography for buildings.">
+        content="Luxel Productions makes the Xploders game and open-source tools; Luxel Inspection Services does drone mapping and thermal surveys in Chicagoland.">
     <meta property="og:image" content="https://luxel.tech/assets/img/home-card.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -36,6 +36,20 @@
     <!-- AdSense: the site's account (its publisher ID is public, it is in every ad); no ad slots yet -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5865272435231562"
         crossorigin="anonymous"></script>
+    <!-- structured data for search engines: the company and its two divisions (no street address) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Luxel LLC",
+        "url": "https://luxel.tech/",
+        "logo": "https://luxel.tech/assets/img/luxel-wordmark-1400.webp",
+        "subOrganization": [
+            { "@type": "Organization", "name": "Luxel Productions", "url": "https://luxel.tech/#productions" },
+            { "@type": "ProfessionalService", "name": "Luxel Inspection Services", "url": "https://luxel.tech/inspections/", "areaServed": "Chicagoland" }
+        ]
+    }
+    </script>
 </head>
 
 <body>
@@ -93,7 +107,7 @@
                 <span class="insp-text">
                     <span>
                         Drone photogrammetry, aerial mapping and thermal inspection for large commercial and
-                        residential buildings: accurate maps and 3D models of a site, and infrared surveys that find
+                        residential buildings across Chicagoland: accurate maps and 3D models of a site, and infrared surveys that find
                         heat loss, moisture and electrical faults before they become repairs. Every job ends in a
                         clear report, not a pile of images.
                     </span>

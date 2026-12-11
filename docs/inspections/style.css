@@ -284,7 +284,7 @@ body.has-rail {
     color: var(--amber);
 }
 
-h1 {
+.tagline {
     margin: 0 0 20px;
     font-size: clamp(42px, 6.4vw, 88px);
     line-height: 0.98;
