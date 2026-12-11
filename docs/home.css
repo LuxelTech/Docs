@@ -273,6 +273,10 @@ h3 {
     margin-top: 18px;
 }
 
+.more.profile {
+    margin-top: 6px;
+}
+
 /* Luxel Inspection Services: its own colours */
 .inspections .eyebrow {
     color: var(--orange);
