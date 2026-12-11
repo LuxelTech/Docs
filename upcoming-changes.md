@@ -4,6 +4,16 @@
 
 - **Up next:** luxel.tech becomes Luxel LLC's parent site (the user's request, 2026-12-11; planned from the xploders
   session, which has the Xploders context; details in "luxel.tech as the parent site" below). In order:
+  0. **AdSense says "Ads.txt not found" for luxel.tech (the user, 2026-12-11, from new.md).** Checked 2026-12-11 10:54:
+     `https://luxel.tech/ads.txt` answers 200, `text/plain`, with the publisher line exactly as AdSense gave it, and
+     `http://` and `http://www.` redirect to it; it went live at about 09:40 the same day, so AdSense's crawler most
+     likely hasn't read it yet (it can take a few days; xploders.net's showed Authorized later on the day it was published). If
+     it still says not found after a few days, ask AdSense to check again (Sites, the ads.txt status). Found while
+     checking: **`https://www.luxel.tech` fails with a certificate error**: its DNS record points `www` at `luxel.tech`,
+     so GitHub Pages' certificate covers only `luxel.tech`. The fix is the user's, at Namecheap (Advanced DNS): the
+     `www` CNAME record's target becomes `luxeltech.github.io.` (as xploders.net's `www` points at its owner's
+     `github.io`); GitHub then adds `www` to the certificate and redirects it to `luxel.tech`. Check afterwards that
+     `https://www.luxel.tech/` lands on `https://luxel.tech/`.
   1. **AdSense, the rest:** the European regulations message for luxel.tech is published, and the site was verified
      by the AdSense code snippet and its review requested (the user, 2026-12-11). Waiting on approval; then the user
      sends ad unit IDs and the pages get light ad slots (one per page, away from the inspection page's calls to
