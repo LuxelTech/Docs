@@ -9,13 +9,13 @@ Luxel LLC's site (<https://luxel.tech/>): a static GitHub Pages site, plain HTML
   public API, run by hand; its `REPOS` list is the user's pick, `OVERRIDE` wins over GitHub's description, `FALLBACK`
   fills in for repos without one, and every description is tidied to one sentence ending with a period).
   Visitors' browsers never call GitHub. **Luxel Inspection Services**: a card linking to `/inspections/`. The
-  Productions section uses Pixelify Sans (`assets/fonts/`, SIL OFL, with its licence) for a touch of Xploders' look.
+  Xploders card uses Pixelify Sans (`assets/fonts/`, SIL OFL, with its licence), the game's own type.
   The header uses `luxel-wordmark-*.webp`, the logo without the "Inspection Services" line (cropped from it).
+  Its link preview is `assets/img/home-card.png`, made by `tools/home-card.js`; the inspection page's is
+  `social-card.png`, made by `tools/social-card.js`. Both serve `docs/` through `page.route` (no server).
 - **The shared header** (`docs/assets/site-header.css`, class `top`): the same on the home, inspections and privacy
   pages (the wordmark, Inspection Services, Productions and an orange Contact button); a change to it goes to all
   three. Pixel type (Pixelify Sans) is the game's: only Xploders content wears it.
-  Its link preview is `assets/img/home-card.png`, made by `tools/home-card.js`; the inspection page's is
-  `social-card.png`, made by `tools/social-card.js`. Both serve `docs/` through `page.route` (no server).
 - **Old links:** luxel.tech was the inspection page until 2026-12-11; the home page's head sends its old section
   anchors (`/#thermography` and the others) to `/inspections/#<anchor>`. A new inspection section id needs adding there.
 - **The inspection page** (`docs/inspections/`: `index.html`, `style.css`, `main.js`; shared images in `docs/assets/`):
