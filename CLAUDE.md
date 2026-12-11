@@ -26,6 +26,9 @@ Luxel LLC's site (<https://luxel.tech/>): a static GitHub Pages site, plain HTML
   page but the 404 loads the AdSense tag in its head; `docs/ads.txt` holds the publisher line (public, as AdSense gives
   it). Luxel LLC's street address is not published (the user's wish: only if the law requires it). Anything that
   changes what the site collects or loads from other hosts updates the privacy page in the same change.
+- **Search:** `docs/robots.txt` and `docs/sitemap.xml` (list every page: a new page is added there); each page has
+  a canonical link, and the home and inspections pages carry schema.org data in a `ld+json` script (never a street
+  address or the contact email). The inspection service area is Chicagoland.
 - **What is served:** everything in `docs/`. Pages deploys from `main` / `/docs`; `docs/.nojekyll` turns off Jekyll;
   `docs/CNAME` holds the custom domain. The 404 page is site-wide and uses the inspection page's stylesheet.
 - **What a push publishes:** a push to `main` puts the site live within about a minute. There are no workflows, so a

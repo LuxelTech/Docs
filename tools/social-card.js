@@ -14,7 +14,7 @@ const CARD_CSS = `
     body.has-rail { padding-left: 0; }
     .hero { min-height: 590px; padding: 0; gap: 40px; }
     .logo { width: 400px; margin-bottom: 22px; }
-    h1 { font-size: 76px; }
+    .tagline { font-size: 76px; }
 `;
 
 (async () => {

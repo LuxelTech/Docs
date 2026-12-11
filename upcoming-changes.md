@@ -14,7 +14,25 @@
      `www` CNAME record's target becomes `luxeltech.github.io.` (as xploders.net's `www` points at its owner's
      `github.io`); GitHub then adds `www` to the certificate and redirects it to `luxel.tech`. Check afterwards that
      `https://www.luxel.tech/` lands on `https://luxel.tech/`.
-  1. **AdSense, the rest:** the European regulations message for luxel.tech is published, and the site was verified
+     The user changed the record (2026-12-11; `www` now resolves to `luxeltech.github.io.`); the certificate and redirect
+     wait on GitHub, then the check above.
+  1. **Search (SEO audit, 2026-12-11; the user asked for the quick wins and the rest in the plan).** The
+     inspection service area is **Chicagoland** (the user, 2026-12-11). Found: no `robots.txt` or sitemap, no
+     structured data, an inspections h1 with no search words and no place named, long titles and descriptions, and
+     no result for the company's name in a web search. Built (2026-12-11): `docs/robots.txt` and `docs/sitemap.xml`
+     (the three pages; add a page there when one is added); `Organization` structured data on the home page and
+     `ProfessionalService` (area served: Chicago and Chicagoland, no street address) on the inspections page; the
+     inspections title "Drone Roof and Thermal Inspections in Chicagoland | Luxel", a shorter description, its h1 now
+     the line above the tagline ("Drone roof and thermal inspections in Chicagoland"; "See What's Hidden." stays as
+     the big tagline), the area in the contact section, US spellings for a Chicago audience; the home page names
+     Chicagoland too. Open, the user's: verify luxel.tech in Google Search Console and submit
+     `https://luxel.tech/sitemap.xml`; a Google Business Profile for the inspection service as a service-area
+     business (the street address can stay hidden there). Later (this quarter): short articles answering buyers'
+     questions (when to scan a roof, what a thermal survey can't tell you and how anomalies are confirmed on the
+     ground, a survey before buying a building), each its own page linked from the inspections page; one page per
+     open-source tool if they should rank beyond GitHub. Search volumes and rankings were not measured (no SEO tool
+     connected).
+  2. **AdSense, the rest:** the European regulations message for luxel.tech is published, and the site was verified
      by the AdSense code snippet and its review requested (the user, 2026-12-11). Waiting on approval; then the user
      sends ad unit IDs and the pages get light ad slots (one per page, away from the inspection page's calls to
      action). If AdSense refuses for thin content (as xploders.net's first review was), the home page grows text.
