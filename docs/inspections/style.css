@@ -159,7 +159,7 @@ body.has-rail {
     padding: 9px 12px;
     border: 1px solid var(--line);
     background: rgba(10, 7, 16, 0.94);
-    font: 700 11px/1 var(--mono);
+    font: 700 12px/1 var(--mono);
     letter-spacing: 0.12em;
     text-transform: uppercase;
     white-space: nowrap;
@@ -194,7 +194,7 @@ body.has-rail {
     padding: 8px 14px;
     border: 1px solid var(--line-soft);
     background: var(--panel);
-    font: 700 11px/1.2 var(--mono);
+    font: 700 12px/1.2 var(--mono);
     letter-spacing: 0.12em;
     text-transform: uppercase;
     white-space: nowrap;
@@ -497,7 +497,7 @@ h2 {
     align-items: center;
     gap: 14px;
     margin-top: 14px;
-    font: 600 11px/1 var(--mono);
+    font: 600 12px/1 var(--mono);
     letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--text-dim);
@@ -563,7 +563,7 @@ h3 {
     padding: 8px 11px;
     border: 1px solid var(--line-soft);
     background: var(--panel);
-    font: 600 11px/1 var(--mono);
+    font: 600 12px/1 var(--mono);
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--text-soft);
@@ -619,7 +619,7 @@ h3 {
 
 .how-num {
     margin: 18px 0 0;
-    font: 700 11px/1.4 var(--mono);
+    font: 700 12px/1.4 var(--mono);
     letter-spacing: 0.18em;
     color: var(--amber);
 }
@@ -668,7 +668,7 @@ h3 {
     flex-direction: column;
     gap: 2px;
     text-align: right;
-    font: 700 11px/1.3 var(--mono);
+    font: 700 12px/1.3 var(--mono);
     letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--text);
@@ -692,7 +692,7 @@ h3 {
     padding: 5px 9px;
     border: 2px solid #c0266a;
     background: rgba(236, 232, 225, 0.85);
-    font: 800 10px/1 var(--mono);
+    font: 800 12px/1 var(--mono);
     letter-spacing: 0.16em;
     text-transform: uppercase;
     color: #c0266a;
@@ -704,7 +704,7 @@ h3 {
     flex-direction: column;
     gap: 2px;
     margin: 0 0 14px;
-    font: 600 11px/1.4 var(--mono);
+    font: 600 12px/1.4 var(--mono);
     letter-spacing: 0.06em;
     color: var(--ink-soft);
 }
@@ -735,7 +735,7 @@ h3 {
 
 .report-figs figcaption {
     margin-top: 6px;
-    font: 600 10px/1.3 var(--mono);
+    font: 600 12px/1.3 var(--mono);
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--ink-soft);
@@ -749,7 +749,7 @@ h3 {
 .report-table caption {
     padding-bottom: 6px;
     text-align: left;
-    font: 700 11px/1.3 var(--mono);
+    font: 700 12px/1.3 var(--mono);
     letter-spacing: 0.14em;
     text-transform: uppercase;
 }
@@ -758,7 +758,7 @@ h3 {
     padding: 6px 8px;
     border-bottom: 1.5px solid var(--ink);
     text-align: left;
-    font: 700 10px/1.3 var(--mono);
+    font: 700 12px/1.3 var(--mono);
     letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--ink-soft);
@@ -797,7 +797,7 @@ h3 {
     border-radius: 50%;
     background: var(--ink);
     color: #fff;
-    font: 700 11px/1 var(--mono);
+    font: 700 12px/1 var(--mono);
 }
 
 .is-active .badge {
@@ -807,7 +807,7 @@ h3 {
 .prio {
     display: inline-block;
     padding: 3px 6px;
-    font: 700 10px/1 var(--mono);
+    font: 700 12px/1 var(--mono);
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
@@ -840,7 +840,7 @@ h3 {
     gap: 12px;
     padding: 28px var(--gutter);
     border-top: 1px solid var(--line-soft);
-    font: 600 11px/1.4 var(--mono);
+    font: 600 12px/1.4 var(--mono);
     letter-spacing: 0.16em;
     text-transform: uppercase;
     color: var(--text-dim);
@@ -886,7 +886,7 @@ h3 {
 
 .contact-copy {
     padding: 9px 14px;
-    font-size: 11px;
+    font-size: 12px;
 }
 
 .contact-reveal:hover,
@@ -986,7 +986,7 @@ h3 {
 
     .step-link {
         padding: 7px 10px;
-        font-size: 10px;
+        font-size: 12px;
         letter-spacing: 0.08em;
     }
 
@@ -1039,4 +1039,35 @@ h3 {
 
 .site-footer a {
     color: inherit;
+}
+
+/* the hero's call to action */
+.hero-cta {
+    margin: 26px 0 0;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    background: var(--orange);
+    color: #140a06;
+    font: 700 16px/1.2 var(--sans);
+    text-decoration: none;
+}
+
+.cta-button:hover,
+.cta-button:focus-visible {
+    background: var(--amber);
+}
+
+/* phones and narrow windows: no rail (it took about 60 px of width); the Previous/Next links still step through */
+@media (max-width: 767px) {
+    .rail {
+        display: none;
+    }
+
+    body.has-rail {
+        padding-left: 0;
+    }
 }

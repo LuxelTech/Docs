@@ -97,6 +97,16 @@ of dji-thermal-ui), webodm-tweakui, EtherealMasonry/django-letsencrypt (not upda
 
 ## Done
 
+- **Review-driven polish (the user approved the merged UX and copy reviews, 2026-12-11):** home: plain headline
+  ("Games, open-source tools and drone inspections, from one small company."), shorter intro, two image tiles with
+  filled buttons, Inspection Services moved above the repo cards (all ten kept), plainer repo intro and card wording
+  (`OVERRIDE` and tidying in `tools/repos.js`), og:title matching the title. Inspections: a searchable title and meta
+  description, a concrete subline, a "Request a survey" button in the hero, "INSPECTION SERVICES" in the HUD (also
+  the 404), real labels at 12 px or more, the rail hidden below 768 px, "Show our email address". Both link previews
+  remade (`tools/social-card.js` now serves through `page.route`, like `tools/home-card.js`). Not done, waiting on the
+  user: the area served, a typical reply time, real credentials (drone pilot licence, thermography training), and 2-3
+  real anonymised thermal images or maps; none is invented.
+
 - **Legal page and AdSense tag (phases 3 and the start of 4, built 2026-12-11):** `docs/privacy/index.html` (Luxel
   LLC's privacy policy: hosting, what the pages do in the browser, AdSense with the consent message, legal bases,
   retention, children, rights; contact through the inspection page's email reveal; links to the Xploders policy),
