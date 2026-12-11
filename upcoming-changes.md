@@ -25,8 +25,8 @@
      inspections title "Drone Roof and Thermal Inspections in Chicagoland | Luxel", a shorter description, its h1 now
      the line above the tagline ("Drone roof and thermal inspections in Chicagoland"; "See What's Hidden." stays as
      the big tagline), the area in the contact section, US spellings for a Chicago audience; the home page names
-     Chicagoland too. Open, the user's: verify luxel.tech in Google Search Console and submit
-     `https://luxel.tech/sitemap.xml`; a Google Business Profile for the inspection service as a service-area
+     Chicagoland too. Done by the user (2026-12-11): luxel.tech verified in Google Search Console
+     (a Domain property, by a DNS TXT record; keep the record) and `https://luxel.tech/sitemap.xml` submitted. Open, the user's: a Google Business Profile for the inspection service as a service-area
      business (the street address can stay hidden there). Later (this quarter): short articles answering buyers'
      questions (when to scan a roof, what a thermal survey can't tell you and how anomalies are confirmed on the
      ground, a survey before buying a building), each its own page linked from the inspections page; one page per
