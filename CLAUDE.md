@@ -8,6 +8,10 @@ Luxel LLC's site (<https://luxel.tech/>): a static GitHub Pages site, plain HTML
   static cards between `<!-- repos:start -->` and `<!-- repos:end -->`, written by `node tools/repos.js` (GitHub's
   public API, run by hand; its `REPOS` list is the user's pick, `OVERRIDE` wins over GitHub's description, `FALLBACK`
   fills in for repos without one, and every description is tidied to one sentence ending with a period).
+  A repo with its own GitHub social preview (its page's `og:image` on `repository-images.githubusercontent.com`; the
+  generated text card is skipped) gets it as `docs/assets/img/repos/<name>.webp`, 680 x 340, cropped to 2:1 in
+  Chromium (`FOCUS` moves a crop up or down) and drawn edge to edge across the card's top (`.repo-art`); the tool
+  deletes pictures no longer used. It needs Playwright: `NODE_PATH=<dir holding playwright> node tools/repos.js`.
   Visitors' browsers never call GitHub. **Luxel Inspection Services**: a card linking to `/inspections/`. The
   Xploders card uses Pixelify Sans (`assets/fonts/`, SIL OFL, with its licence), the game's own type.
   The header uses `luxel-wordmark-*.webp`, the logo without the "Inspection Services" line (cropped from it).
