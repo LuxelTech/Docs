@@ -4,7 +4,8 @@
 
 - **Up next:** luxel.tech becomes Luxel LLC's parent site (the user's request, 2026-12-11; planned from the xploders
   session, which has the Xploders context; details in "luxel.tech as the parent site" below). In order:
-  0. **AdSense says "Ads.txt not found" for luxel.tech (the user, 2026-12-11, from new.md).** Checked 2026-12-11 10:54:
+  0. **AdSense says "Ads.txt not found" for luxel.tech (the user, 2026-12-11, from new.md; resolved: AdSense shows
+     it Authorized, the user, 2026-12-12).** Checked 2026-12-11 10:54:
      `https://luxel.tech/ads.txt` answers 200, `text/plain`, with the publisher line exactly as AdSense gave it, and
      `http://` and `http://www.` redirect to it; it went live at about 09:40 the same day, so AdSense's crawler most
      likely hasn't read it yet (it can take a few days; xploders.net's showed Authorized later on the day it was published). If
@@ -39,7 +40,8 @@
      screen, and on touch screens "Show our email address" also opens the mail app; the privacy page names that
      button. The link preview (also the home page's inspections tile) remade with the Chicagoland line.
   3. **AdSense, the rest:** the European regulations message for luxel.tech is published, and the site was verified
-     by the AdSense code snippet and its review requested (the user, 2026-12-11). Waiting on approval; then the user
+     by the AdSense code snippet and its review requested (the user, 2026-12-11). Waiting on approval ("Getting
+     ready" on 2026-12-12); then the user
      sends ad unit IDs and the pages get light ad slots (one per page, away from the inspection page's calls to
      action). If AdSense refuses for thin content (as xploders.net's first review was), the home page grows text.
 - **Later:** a contact form, only if the hidden address isn't enough: Turnstile plus a Cloudflare Worker sending
