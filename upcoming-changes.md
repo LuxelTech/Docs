@@ -44,12 +44,16 @@
      ready" on 2026-12-12); then the user
      sends ad unit IDs and the pages get light ad slots (one per page, away from the inspection page's calls to
      action). If AdSense refuses for thin content (as xploders.net's first review was), the home page grows text.
-  4. **Home page copy (the user's requests, 2026-12-12, from new.md; to plan):** (a) "change the luxel site to say
+  4. **Home page copy (the user's requests, 2026-12-12, from new.md; built 2026-12-12, branch `home-copy`):** (a) "change the luxel site to say
      xploders is free for iOS, demo in your browser" (today the Xploders tile says "Free in your browser" and the
      Productions section says the iPhone and iPad game is in testing for the App Store); (b) "Add a statement that
      Luxel has over 25 years of technology engineering experience, designing software to bridge the gaps between
-     reality and digitization for real world applications." Open: the iOS wording before the App Store release,
-     and whose 25 years the statement claims and where it goes.
+     reality and digitization for real world applications." **Decided (the user, 2026-12-12):** until the
+     App Store release, "Free for iPhone and iPad, coming soon. Play the demo in your browser." (the buttons "Play the
+     free demo"; at release: "Free on iPhone and iPad" with the store link); the experience is the team's ("Luxel
+     brings over 25 years of technology engineering experience, designing software that bridges the gap between
+     reality and digitization for real-world applications"), opening the home page's lede. Checked in a browser at
+     desktop and phone widths.
 - **Later:** a contact form, only if the hidden address isn't enough: Turnstile plus a Cloudflare Worker sending
   through Resend (DNS records at Namecheap; the luxel.tech mailbox stays as it is). Not to be built until the user asks.
 
