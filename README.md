@@ -2,8 +2,9 @@
 
 The site of Luxel LLC at <https://luxel.tech/>: static pages, no build step and no dependencies.
 
-- **Home (`/`):** Luxel LLC and its two companies: a headline, two tiles that lead to each (Play Xploders free; Drone
-  and thermal inspections), then each company's section. Luxel Productions: the Xploders game
+- **Home (`/`):** Luxel LLC and its two companies: a headline, a lede opening with the team's 25 years of
+  experience, two tiles that lead to each (Xploders: free for iPhone and iPad, coming soon, with Play the free demo;
+  Drone and thermal inspections), then each company's section. Luxel Productions: the Xploders game
   (<https://xploders.net>) and ten open-source projects on GitHub, followed by a link to the developer's
   profile (winuxnomacs.com). Every page shares one header (`docs/assets/site-header.css`): the wordmark, the two divisions and a
   Contact button. Luxel Inspection Services: a card leading to its page. The repo cards are plain HTML, refreshed by `node tools/repos.js` (it reads GitHub's public API) when the list
