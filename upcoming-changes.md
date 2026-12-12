@@ -54,6 +54,23 @@
      brings over 25 years of technology engineering experience, designing software that bridges the gap between
      reality and digitization for real-world applications"), opening the home page's lede. Checked in a browser at
      desktop and phone widths.
+  5. **Preview art on the open-source cards (the user's request, 2026-12-12).** Each card in the home page's
+     "Open-source projects" grid shows its repo's GitHub social preview, scaled to the card's width. Found
+     (2026-12-12, GitHub's GraphQL `usesCustomOpenGraphImage`): six repos have their own (jeeves, dji-thermal-cli,
+     webodm-dji-thermal, webodm-dji-mission-planner, webodm-splatme, ezmtls; 1029 to 1600 px wide, JPEG or WebP);
+     dji-thermal-ui, webodm-explorer, webodm-geojson and suigen only have GitHub's generated text card, which is not
+     used. **Decided (the user, 2026-12-12):** the user adds social previews for those four on GitHub (Settings,
+     Social preview; webodm-explorer's README has a screenshot, `docs/public/images/viewer.jpg`); until then their
+     cards stay text-only. Every image sits in the same 2:1 strip at the top of the card, cropped to fill
+     (`object-fit: cover`, with a per-repo crop position where a 4:3 image needs one). **Design:** `tools/repos.js`
+     reads each repo page's `og:image` (no token needed) and keeps it only when it is a custom preview (served from
+     `repository-images.githubusercontent.com`; the generated card comes from `opengraph.githubassets.com`), then
+     writes `docs/assets/img/repos/<name>.webp` at 680 x 340 (twice the widest card, about 330 px), resized and
+     cropped in Chromium through Playwright as `tools/home-card.js` does (no new dependency); a card without one gets
+     no image. Images are served from luxel.tech itself, so visitors' browsers still never call GitHub and the
+     privacy page needs no change. Each `<img>` has `width`/`height` (no layout shift), `loading="lazy"`,
+     `decoding="async"` and empty `alt` (decorative: the card's name and description say what it is). Rerun the tool
+     when a preview changes. Check in a browser at desktop and phone widths.
 - **Later:** a contact form, only if the hidden address isn't enough: Turnstile plus a Cloudflare Worker sending
   through Resend (DNS records at Namecheap; the luxel.tech mailbox stays as it is). Not to be built until the user asks.
 
