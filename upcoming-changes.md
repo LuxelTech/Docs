@@ -55,7 +55,8 @@
      reality and digitization for real-world applications"), opening the home page's lede. Checked in a browser at
      desktop and phone widths.
   5. **Preview art on the open-source cards (the user's request, 2026-12-12; built 2026-12-12 for the six with a
-     preview, branch `repo-art`; the user says when the other four have theirs, then rerun the tool).** Each card in the home page's
+     preview, branch `repo-art`; the other four added by the user and the tool rerun the same day, so all ten have one;
+     suigen's crop keeps the top, `FOCUS`).** Each card in the home page's
      "Open-source projects" grid shows its repo's GitHub social preview, scaled to the card's width. Found
      (2026-12-12, GitHub's GraphQL `usesCustomOpenGraphImage`): six repos have their own (jeeves, dji-thermal-cli,
      webodm-dji-thermal, webodm-dji-mission-planner, webodm-splatme, ezmtls; 1029 to 1600 px wide, JPEG or WebP);

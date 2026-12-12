@@ -36,7 +36,7 @@ const OVERRIDE = {
 const PREVIEW_HOST = 'repository-images.githubusercontent.com';
 const ART = { width: 680, height: 340 }; // twice the widest card
 // where the 2:1 crop sits on a taller image: 0 keeps the top, 1 the bottom (default 0.5, the middle)
-const FOCUS = {};
+const FOCUS = { suigen: 0 }; // suigen's title sits at the very top of its 16:9 preview
 const artDir = path.join(__dirname, '..', 'docs', 'assets', 'img', 'repos');
 
 /** One sentence, straight apostrophes, ending with a period. @param {string} text */
