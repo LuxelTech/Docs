@@ -216,6 +216,19 @@ h3 {
     border-color: var(--cyan);
 }
 
+/* the repo's own social preview, written 2:1 by tools/repos.js, across the card's top edge to edge */
+.repo-art {
+    display: block;
+    width: calc(100% + 36px);
+    max-width: none;
+    height: auto;
+    aspect-ratio: 2 / 1;
+    margin: -16px -18px 6px;
+    border-bottom: 1px solid var(--line);
+    border-radius: 9px 9px 0 0;
+    background: var(--line);
+}
+
 .repo-name {
     font-weight: 700;
     color: var(--cyan);
