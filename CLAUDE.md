@@ -4,7 +4,7 @@ Luxel LLC's site (<https://luxel.tech/>): a static GitHub Pages site, plain HTML
 
 - **The home page** (`docs/index.html`, `docs/home.css`; scripts: the old-anchor redirect in its head and `assets/projects.js`, the project pop-out): Luxel LLC
   and its two companies: a plain headline and two tiles (`.tiles`, one per company, each with a filled button), then
-  the Inspection Services section, then Luxel Productions. **Luxel Productions**: Xploders (links to https://xploders.net) and ten open-source repos as
+  the Inspection Services section, then Luxel Productions. **Luxel Productions**: Xploders (links to https://xploders.net) and twelve open-source repos as
   static cards between `<!-- repos:start -->` and `<!-- repos:end -->`, written by `node tools/repos.js` (GitHub's
   public API, run by hand; its `REPOS` list is the user's pick, `OVERRIDE` wins over GitHub's description, `FALLBACK`
   fills in for repos without one, and every description is tidied to one sentence ending with a period).

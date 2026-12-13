@@ -274,5 +274,59 @@
         "metaDescription": "Suigen is an open-source desktop app that animates photon absorption, ionization, Compton scattering and other atomic events in 3D for physics teaching.",
         "category": "EducationalApplication",
         "os": "Windows, macOS, Linux"
+    },
+    {
+        "name": "webodm-tweakui",
+        "pageTitle": "TweakUI: interface improvements for WebODM",
+        "title": "TweakUI for WebODM",
+        "tagline": "Small improvements to WebODM's interface, each one yours to switch on",
+        "pitch": "TweakUI adds what WebODM's interface leaves out: themes, a faster map, map exports sized for CAD and GIS, storage and performance pages, and fuller task details. It works only through WebODM's plugin system, so it changes nothing in WebODM itself and can be turned off at any time. Each user has their own settings, and every feature is off until turned on, except the theme menu.",
+        "audience": "WebODM users and administrators who spend their day in its interface and want it faster, clearer and more their own.",
+        "features": [
+            "Themes: 11 presets (Catppuccin, Solarized, Dracula, Nord, Gruvbox, One Dark), your own with a live preview, or themes an administrator publishes to every user",
+            "Map exports for CAD and GIS: orthophoto, elevation and plant health, of the whole map or a drawn area, in another CRS or turned, as a GeoTIFF, a JPEG or PNG with its world file, or elevations as an ESRI ASCII Grid or XYZ points for a Civil 3D surface",
+            "A faster map: tiles cached on the server, tiles loaded beyond the edges of the view, and fewer tile requests on a slow connection",
+            "Map tools: the project's other orthophotos over the task's own or side by side, the photos that show a clicked spot, deeper zoom and a search box for an address or coordinates",
+            "Storage: how much of your quota each project and task uses, with compacting, deleting, backups and imports",
+            "Performance: each processing node's cores, memory and queue, the server's CPU, disks and memory with graphs, recent tasks' processing times, and an assessment of whether the nodes' memory suits your tasks",
+            "Everyday conveniences: a units menu in the header, a side menu that collapses, hides or resizes, a preset menu with a filter, and fuller task details on the Dashboard"
+        ],
+        "getting": "In WebODM, open Administration > Plugins and install TweakUI from the plugin directory, or upload the latest release's zip from GitHub. Its settings are under the TweakUI item in WebODM's side menu.",
+        "requirements": "Needs WebODM 3.3.2 or later (tested on 3.3.2, 4.0.0, 4.1.0 and 4.1.1, and on WebODM's native Windows app).",
+        "license": "AGPL-3.0",
+        "docs": "https://winuxnomacs.com/webodm-tweakui/",
+        "note": "Experimental.",
+        "screenshots": [
+            { "path": "tweakui/public/previews/performance.webp", "alt": "TweakUI's Performance page: a general assessment, the processing node and the server" },
+            { "path": "tweakui/public/previews/themes.webp", "alt": "A task's fuller details on WebODM's Dashboard, in a dark theme" }
+        ],
+        "topics": ["webodm", "webodm-plugin", "opendronemap", "photogrammetry", "drone", "gis", "themes", "ui"],
+        "metaDescription": "TweakUI is a free WebODM plugin of interface improvements: themes, a faster map, CAD and GIS map exports, and storage and performance pages.",
+        "category": "UtilitiesApplication",
+        "os": null
+    },
+    {
+        "name": "geotiffication",
+        "pageTitle": "geotiffication: view, edit and analyze GeoTIFF files",
+        "title": "geotiffication",
+        "tagline": "View, edit and analyze GeoTIFF files in one self-contained program",
+        "pitch": "geotiffication puts a native desktop map, a command line for automation and an SDK for Rust (and then Python) on one engine, in one file to run: no GDAL, Python or runtime to install first. Anything the app can do to a raster is also available to scripts.",
+        "audience": "GIS analysts, surveyors and developers who work with GeoTIFF rasters, such as elevation models and orthophotos, and want one tool both to look at them and to script them.",
+        "features": [
+            "A map window: drop GeoTIFF files on it and each becomes a layer you can move, hide, rename and make see-through; layers in other coordinate systems are placed where they belong",
+            "Click to see every layer's values at that place, measure lengths and areas on the curved earth, and save the view as a PNG",
+            "Styles: three bands in color, one band in gray or in one of 15 color ramps, or the file's own palette, with a legend under each layer",
+            "Large files show quickly: overviews are made the first time a file is opened and kept beside it, where QGIS and other programs that use GDAL find them too; the file itself is never changed",
+            "A command line: describe a file, get each band's lowest, highest and mean values, find damaged parts and convert it, for example to a cloud-optimized GeoTIFF, with JSON output"
+        ],
+        "getting": "There are no downloads yet: build it from source with Rust 1.95 or later, a C++ compiler, CMake 3.22.1 or later and the `sqlite3` command, by running `cargo xtask fetch` and then `cargo build --release`.",
+        "requirements": "Windows and Linux come first, then macOS.",
+        "license": "Apache-2.0 or MIT",
+        "note": "Early development: it can already describe, measure, check and convert GeoTIFF files and show several on a map, but there are no downloads yet.",
+        "screenshots": [],
+        "topics": ["geotiff", "gis", "raster", "gdal", "rust", "cloud-optimized-geotiff", "remote-sensing", "map-viewer"],
+        "metaDescription": "geotiffication views, edits and analyzes GeoTIFF files from one self-contained program: a desktop map, a command line and an SDK, with no GDAL to install.",
+        "category": "UtilitiesApplication",
+        "os": "Windows, Linux"
     }
 ]
