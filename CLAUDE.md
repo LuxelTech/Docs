@@ -22,7 +22,10 @@ Luxel LLC's site (<https://luxel.tech/>): a static GitHub Pages site, plain HTML
   listed in `docs/sitemap.xml` between `<!-- projects:start -->` and `<!-- projects:end -->`. Never edit those pages
   by hand. The card's name, picture and "Show info" link to the page; `assets/projects.js` opens the panel instead
   in the `<dialog id="project-pop">`, grown from the card (no animation under reduced motion; Esc, the close button
-  or a backdrop click close it and focus returns to the link; a modifier or middle click still opens the page). **Luxel Inspection Services**: a card linking to `/inspections/`. The
+  or a backdrop click close it and focus returns to the link; a modifier or middle click still opens the page). In
+  the panel, the `.pop-prev`/`.pop-next` buttons (beside it on wide screens, in a bar below it on narrow ones), the
+  arrow keys and a sideways swipe move through the projects in the cards' order, wrapping; closing shrinks back to
+  the card of the project shown. Each project page ends with previous and next links in the same order. **Luxel Inspection Services**: a card linking to `/inspections/`. The
   Xploders card uses Pixelify Sans (`assets/fonts/`, SIL OFL, with its licence), the game's own type.
   The header uses `luxel-wordmark-*.webp`, the logo without the "Inspection Services" line (cropped from it).
   Its link preview is `assets/img/home-card.png`, made by `tools/home-card.js`; the inspection page's is
