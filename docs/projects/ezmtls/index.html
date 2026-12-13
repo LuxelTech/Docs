@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<!-- written by tools/repos.js from tools/projects.json: edit those, not this file -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ezmtls: easy mutual TLS for Python applications | Luxel</title>
+    <meta name="description" content="ezmtls brings mutual TLS to Python apps: run a small certificate authority, issue and renew client certificates, connect with httpx, aiohttp or requests.">
+    <link rel="canonical" href="https://luxel.tech/projects/ezmtls/">
+    <meta name="theme-color" content="#05040a">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://luxel.tech/projects/ezmtls/">
+    <meta property="og:title" content="ezmtls">
+    <meta property="og:description" content="ezmtls brings mutual TLS to Python apps: run a small certificate authority, issue and renew client certificates, connect with httpx, aiohttp or requests.">
+    <meta property="og:image" content="https://luxel.tech/assets/img/repos/ezmtls-1200.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="600">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/img/favicon.png">
+    <link rel="stylesheet" href="../../assets/site-header.css">
+    <link rel="stylesheet" href="../../home.css">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5865272435231562"
+        crossorigin="anonymous"></script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ezmtls",
+    "description": "Setting up mutual TLS usually means learning a lot about certificates and running your own PKI. ezmtls gives you a small certificate authority, client and server certificates with renewal and revocation, and a ready ssl.SSLContext for common Python HTTP clients. Everything is pure Python on pyca/cryptography and secure by default: ECDSA P-256, TLS 1.3, trust in your own CA only and short certificate lifetimes.",
+    "url": "https://luxel.tech/projects/ezmtls/",
+    "sameAs": "https://github.com/WinuxNomacs/ezmtls",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Linux, macOS, Windows",
+    "license": "https://opensource.org/license/mit",
+    "isAccessibleForFree": true,
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    },
+    "image": "https://luxel.tech/assets/img/repos/ezmtls-1200.webp",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Luxel Productions",
+        "url": "https://luxel.tech/#productions"
+    }
+}
+    </script>
+</head>
+<body>
+    <header class="top">
+        <a class="brand" href="../../"><img src="../../assets/img/luxel-wordmark-700.webp"
+                srcset="../../assets/img/luxel-wordmark-700.webp 1x, ../../assets/img/luxel-wordmark-1400.webp 2x" width="664"
+                height="97" alt="Luxel, home"></a>
+        <nav aria-label="Site">
+            <a href="../../inspections/">Inspection Services</a>
+            <a href="../../#productions">Productions</a>
+            <a class="nav-contact" href="../../inspections/#contact">Contact</a>
+        </nav>
+    </header>
+    <main class="project-page">
+        <p class="crumbs"><a href="../../#productions">Luxel Productions</a> › <a href="../../#projects">Open-source projects</a></p>
+        <article class="pp">
+            <img class="pp-hero" src="../../assets/img/repos/ezmtls-1200.webp" width="1200" height="600" alt="">
+            <div class="pp-body">
+                <p class="eyebrow">Open-source project</p>
+                <h1 class="pp-title">ezmtls</h1>
+                <p class="pp-tagline">Mutual TLS for your Python application, without the PKI homework</p>
+                <p>Setting up mutual TLS usually means learning a lot about certificates and running your own PKI. ezmtls gives you a small certificate authority, client and server certificates with renewal and revocation, and a ready ssl.SSLContext for common Python HTTP clients. Everything is pure Python on pyca/cryptography and secure by default: ECDSA P-256, TLS 1.3, trust in your own CA only and short certificate lifetimes.</p>
+                <p><strong>Who it's for:</strong> Python developers and admins who need clients and servers to authenticate each other with certificates.</p>
+                <h2>What it does</h2>
+                <ul class="pp-features">
+                <li>Runs a small CA: encrypted keys, server and client certificates, renewal, revocation and CRLs</li>
+                <li>CA service hands out certificates over HTTP with one-time enrollment tokens, renewal and EST</li>
+                <li>Ready ssl.SSLContext with a client certificate for httpx, aiohttp, requests and asyncio</li>
+                <li>Server context and peer_identity to see which client connected</li>
+                <li>Generates nginx, compose and systemd files; ezmtls connect tests any mTLS endpoint</li>
+                <li>One command sets up a demo CA behind nginx, a server and a self-renewing client in Docker</li>
+                </ul>
+                <h2>Get it</h2>
+                <p>Install the CA and client packages with <code>pip install ezcerts ezmtls</code>, then create a CA and issue certificates from the ezcerts command line. With Docker and uv installed, one command from the docs sets up a full demo. Needs Python 3.12 or later.</p>
+                <p class="pp-facts">Python · MIT licence · free and open source</p>
+                <p class="links"><a class="button" href="https://github.com/WinuxNomacs/ezmtls" target="_blank" rel="noopener">View on GitHub</a> <a href="https://winuxnomacs.com/ezmtls/" target="_blank" rel="noopener">Read the docs</a></p>
+            </div>
+        </article>
+        <p class="more"><a href="../../#projects">All open-source projects from Luxel Productions</a></p>
+    </main>
+    <footer class="site-footer">
+        <span>© 2026 Luxel LLC</span>
+        <nav aria-label="Legal and contact">
+            <a href="../../privacy/">Privacy policy</a>
+            <a href="https://xploders.net/privacy/">Xploders privacy policy</a>
+            <a href="../../inspections/#contact">Contact</a>
+        </nav>
+    </footer>
+</body>
+</html>

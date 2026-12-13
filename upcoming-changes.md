@@ -73,7 +73,9 @@
      privacy page needs no change. Each `<img>` has `width`/`height` (no layout shift), `loading="lazy"`,
      `decoding="async"` and empty `alt` (decorative: the card's name and description say what it is). Rerun the tool
      when a preview changes. Check in a browser at desktop and phone widths.
-  6. **Selling and finding the open-source projects (the user's request, 2026-12-13).** The user asked for a "Show
+  6. **Selling and finding the open-source projects (the user's request, 2026-12-13; built 2026-12-13, branch
+     `projects`, checked in Chromium at desktop and phone widths and with reduced motion and without JavaScript;
+     the GitHub topics wait on the user's OK of the list).** The user asked for a "Show
      info" link on each card that pops the card out, enlarged and animated, with an in-depth description and a link
      to the repo in a new tab, to help sell what the projects do and make them easier to find. Found (2026-12-13):
      none of the ten repos has GitHub topics or a website link; three have docs sites (winuxnomacs.com/

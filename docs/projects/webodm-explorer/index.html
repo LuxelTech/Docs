@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<!-- written by tools/repos.js from tools/projects.json: edit those, not this file -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Explorer for WebODM: share maps and 3D models by link | Luxel</title>
+    <meta name="description" content="Share WebODM maps, point clouds, textured models and Gaussian splats with a link that opens in any browser, no login. Streamed 3D viewer and measure tools.">
+    <link rel="canonical" href="https://luxel.tech/projects/webodm-explorer/">
+    <meta name="theme-color" content="#05040a">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://luxel.tech/projects/webodm-explorer/">
+    <meta property="og:title" content="Explorer">
+    <meta property="og:description" content="Share WebODM maps, point clouds, textured models and Gaussian splats with a link that opens in any browser, no login. Streamed 3D viewer and measure tools.">
+    <meta property="og:image" content="https://luxel.tech/assets/img/repos/webodm-explorer-1200.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="600">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/img/favicon.png">
+    <link rel="stylesheet" href="../../assets/site-header.css">
+    <link rel="stylesheet" href="../../home.css">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5865272435231562"
+        crossorigin="anonymous"></script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Explorer",
+    "description": "Explorer adds a project browser and light, streaming viewers to WebODM. It lets you share a project's maps, point clouds, textured models and Gaussian splats with clients, partners or the public through a link that opens in any browser without a WebODM account. Each link has an expiry and optional downloads, can be embedded in a website, and can be revoked at once.",
+    "url": "https://luxel.tech/projects/webodm-explorer/",
+    "sameAs": "https://github.com/WinuxNomacs/webodm-explorer",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Linux, macOS or Windows (WSL), with WebODM in Docker",
+    "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+    "isAccessibleForFree": true,
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    },
+    "image": "https://luxel.tech/assets/img/repos/webodm-explorer-1200.webp",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Luxel Productions",
+        "url": "https://luxel.tech/#productions"
+    }
+}
+    </script>
+</head>
+<body>
+    <header class="top">
+        <a class="brand" href="../../"><img src="../../assets/img/luxel-wordmark-700.webp"
+                srcset="../../assets/img/luxel-wordmark-700.webp 1x, ../../assets/img/luxel-wordmark-1400.webp 2x" width="664"
+                height="97" alt="Luxel, home"></a>
+        <nav aria-label="Site">
+            <a href="../../inspections/">Inspection Services</a>
+            <a href="../../#productions">Productions</a>
+            <a class="nav-contact" href="../../inspections/#contact">Contact</a>
+        </nav>
+    </header>
+    <main class="project-page">
+        <p class="crumbs"><a href="../../#productions">Luxel Productions</a> › <a href="../../#projects">Open-source projects</a></p>
+        <article class="pp">
+            <img class="pp-hero" src="../../assets/img/repos/webodm-explorer-1200.webp" width="1200" height="600" alt="">
+            <div class="pp-body">
+                <p class="eyebrow">Open-source project</p>
+                <h1 class="pp-title">Explorer</h1>
+                <p class="pp-tagline">Browse WebODM projects and share maps, 3D models and splats with a link, no login needed</p>
+                <p>Explorer adds a project browser and light, streaming viewers to WebODM. It lets you share a project's maps, point clouds, textured models and Gaussian splats with clients, partners or the public through a link that opens in any browser without a WebODM account. Each link has an expiry and optional downloads, can be embedded in a website, and can be revoked at once.</p>
+                <p><strong>Who it's for:</strong> WebODM users who need to show mapping and 3D results to clients, partners or the public.</p>
+                <p class="pp-note">Experimental, and not part of WebODM or made by WebODM's authors.</p>
+                <h2>What it does</h2>
+                <ul class="pp-features">
+                <li>Share links that open without a WebODM account, with expiry, optional downloads and instant revoke</li>
+                <li>Point clouds, textured models (as 3D Tiles) and splats stream in, sharpening as you zoom in</li>
+                <li>Measure length, area, volume and elevation on the map, and distance, area and angle in 3D</li>
+                <li>Sharing Center to manage, renew and embed every link in one place</li>
+                <li>Source Frames: click a spot to see the drone photos that show it</li>
+                <li>Projects home with search, filters, list, grid and map views</li>
+                </ul>
+                <h2>Get it</h2>
+                <p>Download the explorer zip from the GitHub releases, load it in WebODM under Administration &gt; Plugins &gt; Load Plugin (.zip), then restart WebODM with <code>./webodm.sh restart</code>. Needs WebODM 4.0.1 or later installed with Docker; visitors need a browser with WebGL 2 for the 3D views.</p>
+                <p class="pp-facts">JavaScript · AGPL-3.0 licence · free and open source</p>
+                <p class="links"><a class="button" href="https://github.com/WinuxNomacs/webodm-explorer" target="_blank" rel="noopener">View on GitHub</a> <a href="https://winuxnomacs.com/webodm-explorer/" target="_blank" rel="noopener">Read the docs</a></p>
+            </div>
+        </article>
+        <section class="pp-shots" aria-label="Screenshots">
+            <figure>
+                <img src="../../assets/img/projects/webodm-explorer-1.webp" width="1200" height="756" alt="Explorer's viewer showing a textured model of a row of houses, streamed as 3D Tiles" loading="lazy" decoding="async">
+                <figcaption>Explorer's viewer showing a textured model of a row of houses, streamed as 3D Tiles</figcaption>
+            </figure>
+            <figure>
+                <img src="../../assets/img/projects/webodm-explorer-2.webp" width="1200" height="864" alt="The Share panel for creating a link to a WebODM project" loading="lazy" decoding="async">
+                <figcaption>The Share panel for creating a link to a WebODM project</figcaption>
+            </figure>
+        </section>
+        <p class="more"><a href="../../#projects">All open-source projects from Luxel Productions</a></p>
+    </main>
+    <footer class="site-footer">
+        <span>© 2026 Luxel LLC</span>
+        <nav aria-label="Legal and contact">
+            <a href="../../privacy/">Privacy policy</a>
+            <a href="https://xploders.net/privacy/">Xploders privacy policy</a>
+            <a href="../../inspections/#contact">Contact</a>
+        </nav>
+    </footer>
+</body>
+</html>

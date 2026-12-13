@@ -9,7 +9,9 @@ The site of Luxel LLC at <https://luxel.tech/>: static pages, no build step and 
   profile (winuxnomacs.com). Every page shares one header (`docs/assets/site-header.css`): the wordmark, the two divisions and a
   Contact button. Luxel Inspection Services: a card leading to its page. The repo cards are plain HTML, refreshed by `NODE_PATH=<dir holding playwright> node tools/repos.js` (it reads GitHub's public API) when the list,
   a description or a repo's social preview changes; a repo with its own social preview on GitHub shows it across the
-  top of its card (saved in `docs/assets/img/repos/`). Old links to luxel.tech's sections (`/#thermography` and so on) are sent to the inspection
+  top of its card (saved in `docs/assets/img/repos/`). Each card's "Show info" opens an enlarged panel describing the
+  project (what it does, who it's for, features, how to get it) with "View on GitHub", and each project has its own
+  page at `/projects/<name>/`; their copy is in `tools/projects.json`, and the same tool writes both. Old links to luxel.tech's sections (`/#thermography` and so on) are sent to the inspection
   page.
 - **Luxel Inspection Services (`/inspections/`):** drone photogrammetry, aerial mapping and thermography for large
   commercial and residential buildings across Chicagoland, with animated scenes drawn on canvas, and a "Request a survey" button in its

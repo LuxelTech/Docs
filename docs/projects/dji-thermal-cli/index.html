@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<!-- written by tools/repos.js from tools/projects.json: edit those, not this file -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>dji-thermal-cli: DJI R-JPEG thermal to temperatures | Luxel</title>
+    <meta name="description" content="Convert DJI R-JPEG thermal images to radiometric temperature TIFFs, color views and mosaics in pure Python, with no DJI Thermal SDK needed.">
+    <link rel="canonical" href="https://luxel.tech/projects/dji-thermal-cli/">
+    <meta name="theme-color" content="#05040a">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://luxel.tech/projects/dji-thermal-cli/">
+    <meta property="og:title" content="dji-thermal-cli">
+    <meta property="og:description" content="Convert DJI R-JPEG thermal images to radiometric temperature TIFFs, color views and mosaics in pure Python, with no DJI Thermal SDK needed.">
+    <meta property="og:image" content="https://luxel.tech/assets/img/repos/dji-thermal-cli-1200.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="600">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/img/favicon.png">
+    <link rel="stylesheet" href="../../assets/site-header.css">
+    <link rel="stylesheet" href="../../home.css">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5865272435231562"
+        crossorigin="anonymous"></script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "dji-thermal-cli",
+    "description": "DJI thermal drones store their measurements in radiometric R-JPEGs. dji-thermal-cli batch-converts them into per-pixel temperature images, color views and a georeferenced thermal mosaic. It uses a pure-Python port of DJI Thermal SDK v1.8 whose results match DJI's own bit for bit, and it checks a flight before processing and plans the WebODM or ODX task for it.",
+    "url": "https://luxel.tech/projects/dji-thermal-cli/",
+    "sameAs": "https://github.com/WinuxNomacs/dji-thermal-cli",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Linux, Windows, macOS",
+    "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+    "isAccessibleForFree": true,
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    },
+    "image": "https://luxel.tech/assets/img/repos/dji-thermal-cli-1200.webp",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Luxel Productions",
+        "url": "https://luxel.tech/#productions"
+    }
+}
+    </script>
+</head>
+<body>
+    <header class="top">
+        <a class="brand" href="../../"><img src="../../assets/img/luxel-wordmark-700.webp"
+                srcset="../../assets/img/luxel-wordmark-700.webp 1x, ../../assets/img/luxel-wordmark-1400.webp 2x" width="664"
+                height="97" alt="Luxel, home"></a>
+        <nav aria-label="Site">
+            <a href="../../inspections/">Inspection Services</a>
+            <a href="../../#productions">Productions</a>
+            <a class="nav-contact" href="../../inspections/#contact">Contact</a>
+        </nav>
+    </header>
+    <main class="project-page">
+        <p class="crumbs"><a href="../../#productions">Luxel Productions</a> › <a href="../../#projects">Open-source projects</a></p>
+        <article class="pp">
+            <img class="pp-hero" src="../../assets/img/repos/dji-thermal-cli-1200.webp" width="1200" height="600" alt="">
+            <div class="pp-body">
+                <p class="eyebrow">Open-source project</p>
+                <h1 class="pp-title">dji-thermal-cli</h1>
+                <p class="pp-tagline">Turn DJI R-JPEG thermal photos into temperature images, mosaics and color views</p>
+                <p>DJI thermal drones store their measurements in radiometric R-JPEGs. dji-thermal-cli batch-converts them into per-pixel temperature images, color views and a georeferenced thermal mosaic. It uses a pure-Python port of DJI Thermal SDK v1.8 whose results match DJI's own bit for bit, and it checks a flight before processing and plans the WebODM or ODX task for it.</p>
+                <p><strong>Who it's for:</strong> Drone surveyors and thermal inspectors who fly DJI thermal cameras and want temperature data they can use in GIS, WebODM or their own scripts.</p>
+                <h2>What it does</h2>
+                <ul class="pp-features">
+                <li>Temperatures in °C, °F or K as float32 TIFF or OpenEXR, plus 16-bit TIFF or PNG, raw frames and pseudo-color</li>
+                <li>Results bit-for-bit identical to DJI Thermal SDK v1.8, with no SDK or native library needed</li>
+                <li>Checks a dataset first: damaged files, duplicates, outliers, missing GPS, mixed settings</li>
+                <li>Plans WebODM or ODX processing: frame coverage, the prepare command and task options with reasons</li>
+                <li>Georeferenced thermal mosaic (GeoTIFF), with an optional matching RGB mosaic</li>
+                <li>Shareable copies with GPS, serial numbers and other identifying metadata removed</li>
+                </ul>
+                <h2>Get it</h2>
+                <p>Install it from PyPI with <code>pip install dji-thermal-cli</code> (or as a stand-alone command with uv tool or pipx), then run dji-thermal-cli process on a folder of R-JPEGs. Everything it does is also available as a Python API. Needs Python 3.9 or newer; reads R-JPEGs from the Zenmuse H20N, H20T, H30T, XT S, Mavic 2 Enterprise Advanced, M30T, M3T, M3TD and M4T.</p>
+                <p class="pp-facts">Python · AGPL-3.0 licence · free and open source</p>
+                <p class="links"><a class="button" href="https://github.com/WinuxNomacs/dji-thermal-cli" target="_blank" rel="noopener">View on GitHub</a></p>
+            </div>
+        </article>
+        <p class="more"><a href="../../#projects">All open-source projects from Luxel Productions</a></p>
+    </main>
+    <footer class="site-footer">
+        <span>© 2026 Luxel LLC</span>
+        <nav aria-label="Legal and contact">
+            <a href="../../privacy/">Privacy policy</a>
+            <a href="https://xploders.net/privacy/">Xploders privacy policy</a>
+            <a href="../../inspections/#contact">Contact</a>
+        </nav>
+    </footer>
+</body>
+</html>
