@@ -73,6 +73,24 @@
      privacy page needs no change. Each `<img>` has `width`/`height` (no layout shift), `loading="lazy"`,
      `decoding="async"` and empty `alt` (decorative: the card's name and description say what it is). Rerun the tool
      when a preview changes. Check in a browser at desktop and phone widths.
+  6. **Selling and finding the open-source projects (the user's request, 2026-12-13; built 2026-12-13, branch
+     `projects`, checked in Chromium at desktop and phone widths and with reduced motion and without JavaScript;
+     the GitHub topics wait on the user's OK of the list).** The user asked for a "Show
+     info" link on each card that pops the card out, enlarged and animated, with an in-depth description and a link
+     to the repo in a new tab, to help sell what the projects do and make them easier to find. Found (2026-12-13):
+     none of the ten repos has GitHub topics or a website link; three have docs sites (winuxnomacs.com/
+     webodm-explorer/, /webodm-splatme/, /ezmtls/). Text in a pop-out all counts for the home page, so search gains
+     come from a page per project. **Decided (the user, 2026-12-13):** (a) pop-out plus project pages: "Show info"
+     is a link to `/projects/<name>/` (works without JavaScript and for crawlers); with JavaScript it opens the card
+     into an enlarged panel (animated, none under reduced motion; Esc, the close button or a click outside close it;
+     focus moves in and back) with the pitch, who it's for, the main features, "View on GitHub" (new tab) and "Full
+     details" (the page); each page has its own title, description, canonical link, `SoftwareApplication` data and
+     sitemap entry, and links the repo and any docs site; (b) Claude writes the copy from each README for people who
+     would use the tools, and publishes; the user reviews it live and sends corrections; (c) Claude sets topics and
+     the website link (the project's luxel.tech page) on the ten repos with `gh`, after the user approves the topic
+     list. **Design:** the copy lives in one data file (`tools/projects.json`); `tools/repos.js` builds the cards,
+     the panels' content and the pages from it, so the home page stays static and visitors' browsers never call
+     GitHub. No new hosts, so the privacy page is unchanged.
 - **Later:** a contact form, only if the hidden address isn't enough: Turnstile plus a Cloudflare Worker sending
   through Resend (DNS records at Namecheap; the luxel.tech mailbox stays as it is). Not to be built until the user asks.
 

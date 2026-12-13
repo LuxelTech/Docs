@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<!-- written by tools/repos.js from tools/projects.json: edit those, not this file -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DJI Mission Planner for WebODM: plan survey flights | Luxel</title>
+    <meta name="description" content="Free DJI mission planner for WebODM: plan area, corridor and waypoint survey flights in 2D or 3D with lidar terrain and download KMZ for DJI Pilot 2.">
+    <link rel="canonical" href="https://luxel.tech/projects/webodm-dji-mission-planner/">
+    <meta name="theme-color" content="#05040a">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://luxel.tech/projects/webodm-dji-mission-planner/">
+    <meta property="og:title" content="DJI Mission Planner plugin for WebODM">
+    <meta property="og:description" content="Free DJI mission planner for WebODM: plan area, corridor and waypoint survey flights in 2D or 3D with lidar terrain and download KMZ for DJI Pilot 2.">
+    <meta property="og:image" content="https://luxel.tech/assets/img/repos/webodm-dji-mission-planner-1200.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="600">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/img/favicon.png">
+    <link rel="stylesheet" href="../../assets/site-header.css">
+    <link rel="stylesheet" href="../../home.css">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5865272435231562"
+        crossorigin="anonymous"></script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "DJI Mission Planner plugin for WebODM",
+    "description": "Free mission planning inside WebODM, with no subscription and no paid map data. Draw area, corridor, waypoint, slope and building routes on a map or in a 3D view, then download a KMZ for DJI Pilot 2 or DJI Fly. Where USGS lidar covers the site, the 3D view shows trees and buildings and marks any part of the route that comes too close to them.",
+    "url": "https://luxel.tech/projects/webodm-dji-mission-planner/",
+    "sameAs": "https://github.com/WinuxNomacs/webodm-dji-mission-planner",
+    "applicationCategory": "UtilitiesApplication",
+    "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+    "isAccessibleForFree": true,
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    },
+    "image": "https://luxel.tech/assets/img/repos/webodm-dji-mission-planner-1200.webp",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Luxel Productions",
+        "url": "https://luxel.tech/#productions"
+    }
+}
+    </script>
+</head>
+<body>
+    <header class="top">
+        <a class="brand" href="../../"><img src="../../assets/img/luxel-wordmark-700.webp"
+                srcset="../../assets/img/luxel-wordmark-700.webp 1x, ../../assets/img/luxel-wordmark-1400.webp 2x" width="664"
+                height="97" alt="Luxel, home"></a>
+        <nav aria-label="Site">
+            <a href="../../inspections/">Inspection Services</a>
+            <a href="../../#productions">Productions</a>
+            <a class="nav-contact" href="../../inspections/#contact">Contact</a>
+        </nav>
+    </header>
+    <main class="project-page">
+        <p class="crumbs"><a href="../../#productions">Luxel Productions</a> › <a href="../../#projects">Open-source projects</a></p>
+        <article class="pp">
+            <img class="pp-hero" src="../../assets/img/repos/webodm-dji-mission-planner-1200.webp" width="1200" height="600" alt="">
+            <div class="pp-body">
+                <p class="eyebrow">Open-source project</p>
+                <h1 class="pp-title">DJI Mission Planner plugin for WebODM</h1>
+                <p class="pp-tagline">Plan DJI survey flights in 2D or 3D inside WebODM and download the mission file</p>
+                <p>Free mission planning inside WebODM, with no subscription and no paid map data. Draw area, corridor, waypoint, slope and building routes on a map or in a 3D view, then download a KMZ for DJI Pilot 2 or DJI Fly. Where USGS lidar covers the site, the 3D view shows trees and buildings and marks any part of the route that comes too close to them.</p>
+                <p><strong>Who it's for:</strong> Drone pilots and surveyors who fly DJI enterprise or consumer drones and process their photos in WebODM.</p>
+                <p class="pp-note">Experimental: use it at your own risk, and check every mission before you fly it.</p>
+                <h2>What it does</h2>
+                <ul class="pp-features">
+                <li>Five route types: area (ortho or oblique), linear corridor, waypoint and POI, slope or facade, whole building</li>
+                <li>Photo spacing worked out from your overlaps or ground sample distance</li>
+                <li>3D view from public USGS lidar (most of the US) showing trees and buildings under the route</li>
+                <li>Collision check marks where the route comes within its margin of the ground, a tree or a roof</li>
+                <li>Terrain-following (AGL) routes, with the terrain embedded in the mission file</li>
+                <li>Import and export Pilot 2 KMZ and plain KML; routes stay on your own WebODM</li>
+                </ul>
+                <h2>Get it</h2>
+                <p>Download the plugin zip from the GitHub releases, then in WebODM as an administrator choose Administration &gt; Plugins &gt; Load Plugin (.zip). Ground heights outside the lidar come from OpenTopography, which needs a free API key. Needs WebODM 4.0.0 or later and a browser with WebGL2 (current Chrome, Edge, Firefox or Safari).</p>
+                <p class="pp-facts">JavaScript · AGPL-3.0 licence · free and open source</p>
+                <p class="links"><a class="button" href="https://github.com/WinuxNomacs/webodm-dji-mission-planner" target="_blank" rel="noopener">View on GitHub</a></p>
+            </div>
+        </article>
+        <section class="pp-shots" aria-label="Screenshots">
+            <figure>
+                <img src="../../assets/img/projects/webodm-dji-mission-planner-1.webp" width="1200" height="910" alt="An area route over a building in the planner's 3D view, drawn on the lidar surface" loading="lazy" decoding="async">
+                <figcaption>An area route over a building in the planner's 3D view, drawn on the lidar surface</figcaption>
+            </figure>
+        </section>
+        <p class="more"><a href="../../#projects">All open-source projects from Luxel Productions</a></p>
+    </main>
+    <footer class="site-footer">
+        <span>© 2026 Luxel LLC</span>
+        <nav aria-label="Legal and contact">
+            <a href="../../privacy/">Privacy policy</a>
+            <a href="https://xploders.net/privacy/">Xploders privacy policy</a>
+            <a href="../../inspections/#contact">Contact</a>
+        </nav>
+    </footer>
+</body>
+</html>

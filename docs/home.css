@@ -198,52 +198,267 @@ h3 {
     list-style: none;
 }
 
-.repo a {
+/* a project card: written by tools/repos.js; its name, picture and "Show info" open the project's panel */
+.repo {
     display: flex;
     flex-direction: column;
     gap: 6px;
-    height: 100%;
     padding: 16px 18px;
     border: 1px solid var(--line);
     border-radius: 10px;
     background: var(--panel);
-    color: var(--text);
-    text-decoration: none;
 }
 
-.repo a:hover,
-.repo a:focus-visible {
+.repo:hover,
+.repo:focus-within {
     border-color: var(--cyan);
 }
 
 /* the repo's own social preview, written 2:1 by tools/repos.js, across the card's top edge to edge */
+.repo-art-link {
+    display: block;
+    margin: -16px -18px 6px;
+}
+
 .repo-art {
     display: block;
-    width: calc(100% + 36px);
-    max-width: none;
+    width: 100%;
     height: auto;
     aspect-ratio: 2 / 1;
-    margin: -16px -18px 6px;
     border-bottom: 1px solid var(--line);
     border-radius: 9px 9px 0 0;
     background: var(--line);
 }
 
 .repo-name {
-    font-weight: 700;
-    color: var(--cyan);
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.4;
     overflow-wrap: anywhere;
+}
+
+.repo-name a {
+    color: var(--cyan);
+    text-decoration: none;
+}
+
+.repo-name a:hover {
+    text-decoration: underline;
 }
 
 .repo-desc {
     flex: 1;
+    margin: 0;
     color: var(--text-soft);
     font-size: 15px;
 }
 
+.repo-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 16px;
+    margin: 4px 0 0;
+    font-size: 14px;
+}
+
 .repo-lang {
+    margin-right: auto;
     color: var(--text-dim);
     font-size: 13px;
+}
+
+.repo-info {
+    font-weight: 700;
+}
+
+.repo-gh {
+    color: var(--text-soft);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* a project's panel (the pop-out on the home page) and its own page share .pp-body */
+.project-pop {
+    width: min(760px, calc(100vw - 24px));
+    max-height: calc(100dvh - 40px);
+    padding: 0;
+    border: 1px solid rgba(92, 200, 255, 0.35);
+    border-radius: 14px;
+    background: var(--panel);
+    color: var(--text);
+    overflow: auto;
+    overscroll-behavior: contain;
+    transform-origin: top left;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.7);
+}
+
+.project-pop::backdrop {
+    background: rgba(5, 4, 10, 0.75);
+    backdrop-filter: blur(3px);
+}
+
+.project-pop[open]::backdrop {
+    animation: pop-fade 0.3s ease-out;
+}
+
+@keyframes pop-fade {
+    from {
+        opacity: 0;
+    }
+}
+
+.pop-close {
+    position: sticky;
+    top: 10px;
+    z-index: 1;
+    float: right;
+    width: 38px;
+    height: 38px;
+    margin: 10px 10px -48px 0;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: rgba(5, 4, 10, 0.8);
+    color: var(--text);
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.pop-close:hover,
+.pop-close:focus-visible {
+    border-color: var(--cyan);
+    color: var(--cyan);
+}
+
+.pp-hero {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 1;
+    border-bottom: 1px solid var(--line);
+}
+
+.pp-body {
+    padding: 22px clamp(18px, 4vw, 32px) 28px;
+}
+
+.pp-body .eyebrow {
+    color: var(--cyan);
+}
+
+
+
+.pp-tagline {
+    margin-top: 0;
+    color: var(--text);
+    font-size: 19px;
+    line-height: 1.45;
+}
+
+.pp-body p,
+.pp-body li {
+    color: var(--text-soft);
+}
+
+.pp-body strong {
+    color: var(--text);
+}
+
+.pp-body h2,
+.pp-body h3 {
+    margin: 24px 0 6px;
+    color: var(--amber);
+    font-size: 18px;
+}
+
+.pp-body .pp-title {
+    margin: 0 0 6px;
+    color: var(--text);
+    font-size: clamp(26px, 4vw, 34px);
+    line-height: 1.2;
+}
+
+.pp-features {
+    padding-left: 1.2em;
+}
+
+.pp-features li + li {
+    margin-top: 4px;
+}
+
+.pp-body .pp-note {
+    padding: 8px 12px;
+    border-left: 3px solid var(--amber);
+    background: rgba(255, 178, 28, 0.08);
+    color: var(--text);
+}
+
+.pp-body .pp-facts {
+    color: var(--text-dim);
+    font-size: 14px;
+}
+
+.pp-body .links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 22px;
+    margin-bottom: 0;
+}
+
+.pp-body code {
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.07);
+    color: var(--text);
+    font-size: 0.88em;
+    overflow-wrap: anywhere;
+}
+
+/* a project's own page (docs/projects/<name>/, written by tools/repos.js) */
+.project-page {
+    max-width: 52rem;
+    padding-top: 20px;
+    padding-bottom: 56px;
+}
+
+.crumbs {
+    margin: 0 0 14px;
+    color: var(--text-dim);
+    font-size: 14px;
+}
+
+.project-page .pp {
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--panel);
+}
+
+.pp-shots figure {
+    margin: 28px 0 0;
+}
+
+.pp-shots img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+}
+
+.pp-shots figcaption {
+    margin-top: 8px;
+    color: var(--text-dim);
+    font-size: 14px;
 }
 
 .more {

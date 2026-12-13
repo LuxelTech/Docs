@@ -3,4 +3,16 @@
   <url><loc>https://luxel.tech/</loc></url>
   <url><loc>https://luxel.tech/inspections/</loc></url>
   <url><loc>https://luxel.tech/privacy/</loc></url>
+  <!-- projects:start -->
+  <url><loc>https://luxel.tech/projects/jeeves/</loc></url>
+  <url><loc>https://luxel.tech/projects/dji-thermal-cli/</loc></url>
+  <url><loc>https://luxel.tech/projects/dji-thermal-ui/</loc></url>
+  <url><loc>https://luxel.tech/projects/webodm-dji-thermal/</loc></url>
+  <url><loc>https://luxel.tech/projects/webodm-dji-mission-planner/</loc></url>
+  <url><loc>https://luxel.tech/projects/webodm-explorer/</loc></url>
+  <url><loc>https://luxel.tech/projects/webodm-splatme/</loc></url>
+  <url><loc>https://luxel.tech/projects/webodm-geojson/</loc></url>
+  <url><loc>https://luxel.tech/projects/ezmtls/</loc></url>
+  <url><loc>https://luxel.tech/projects/suigen/</loc></url>
+  <!-- projects:end -->
 </urlset>

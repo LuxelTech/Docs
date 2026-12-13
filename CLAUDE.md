@@ -2,7 +2,7 @@
 
 Luxel LLC's site (<https://luxel.tech/>): a static GitHub Pages site, plain HTML/CSS/JS, no build, no dependencies.
 
-- **The home page** (`docs/index.html`, `docs/home.css`, no script but the old-anchor redirect in its head): Luxel LLC
+- **The home page** (`docs/index.html`, `docs/home.css`; scripts: the old-anchor redirect in its head and `assets/projects.js`, the project pop-out): Luxel LLC
   and its two companies: a plain headline and two tiles (`.tiles`, one per company, each with a filled button), then
   the Inspection Services section, then Luxel Productions. **Luxel Productions**: Xploders (links to https://xploders.net) and ten open-source repos as
   static cards between `<!-- repos:start -->` and `<!-- repos:end -->`, written by `node tools/repos.js` (GitHub's
@@ -11,8 +11,18 @@ Luxel LLC's site (<https://luxel.tech/>): a static GitHub Pages site, plain HTML
   A repo with its own GitHub social preview (its page's `og:image` on `repository-images.githubusercontent.com`; the
   generated text card is skipped) gets it as `docs/assets/img/repos/<name>.webp`, 680 x 340, cropped to 2:1 in
   Chromium (`FOCUS` moves a crop up or down) and drawn edge to edge across the card's top (`.repo-art`); the tool
-  deletes pictures no longer used. It needs Playwright: `NODE_PATH=<dir holding playwright> node tools/repos.js`.
-  Visitors' browsers never call GitHub. **Luxel Inspection Services**: a card linking to `/inspections/`. The
+  deletes pictures and pages no longer used. It needs Playwright: `NODE_PATH=<dir holding playwright> node tools/repos.js`.
+  Visitors' browsers never call GitHub. **The projects' copy** lives in `tools/projects.json` (title, `pageTitle` for
+  the page's `<title>`, tagline, pitch, audience, an optional `note` such as an experimental warning, features,
+  how to get it, requirements, licence, docs site, screenshots from the repo, GitHub topics, meta description,
+  schema.org category and OS), written from each repo's published README: claims only what the repo's docs support.
+  From it the tool writes each card's "Show info" panel as a `<template id="panel-<name>">` between `<!-- panels:start -->`
+  and `<!-- panels:end -->`, and a page per project, `docs/projects/<name>/index.html` (its own title, description,
+  canonical, link preview `<name>-1200.webp`, `SoftwareApplication` data, screenshots in `docs/assets/img/projects/`),
+  listed in `docs/sitemap.xml` between `<!-- projects:start -->` and `<!-- projects:end -->`. Never edit those pages
+  by hand. The card's name, picture and "Show info" link to the page; `assets/projects.js` opens the panel instead
+  in the `<dialog id="project-pop">`, grown from the card (no animation under reduced motion; Esc, the close button
+  or a backdrop click close it and focus returns to the link; a modifier or middle click still opens the page). **Luxel Inspection Services**: a card linking to `/inspections/`. The
   Xploders card uses Pixelify Sans (`assets/fonts/`, SIL OFL, with its licence), the game's own type.
   The header uses `luxel-wordmark-*.webp`, the logo without the "Inspection Services" line (cropped from it).
   Its link preview is `assets/img/home-card.png`, made by `tools/home-card.js`; the inspection page's is

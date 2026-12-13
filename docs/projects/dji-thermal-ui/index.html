@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<!-- written by tools/repos.js from tools/projects.json: edit those, not this file -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DJI Thermal Analyzer: measure DJI thermal drone flights | Luxel</title>
+    <meta name="description" content="Local web app to analyze DJI thermal drone flights: convert R-JPEGs to temperatures, build mosaics, measure, record findings and export reports.">
+    <link rel="canonical" href="https://luxel.tech/projects/dji-thermal-ui/">
+    <meta name="theme-color" content="#05040a">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://luxel.tech/projects/dji-thermal-ui/">
+    <meta property="og:title" content="DJI Thermal Analyzer">
+    <meta property="og:description" content="Local web app to analyze DJI thermal drone flights: convert R-JPEGs to temperatures, build mosaics, measure, record findings and export reports.">
+    <meta property="og:image" content="https://luxel.tech/assets/img/repos/dji-thermal-ui-1200.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="600">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/img/favicon.png">
+    <link rel="stylesheet" href="../../assets/site-header.css">
+    <link rel="stylesheet" href="../../home.css">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5865272435231562"
+        crossorigin="anonymous"></script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "DJI Thermal Analyzer",
+    "description": "DJI Thermal Analyzer is a local web app that takes a DJI thermal flight from raw photos to measured temperatures and a report. It checks the flight, converts it to temperatures, builds thermal and visual mosaics, and lets you measure and record findings, without ODM or the DJI Thermal SDK. Its mosaics are a preview to help the analysis, not a replacement for a photogrammetry orthomosaic.",
+    "url": "https://luxel.tech/projects/dji-thermal-ui/",
+    "sameAs": "https://github.com/WinuxNomacs/dji-thermal-ui",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Linux, macOS, Windows",
+    "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+    "isAccessibleForFree": true,
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    },
+    "image": "https://luxel.tech/assets/img/repos/dji-thermal-ui-1200.webp",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Luxel Productions",
+        "url": "https://luxel.tech/#productions"
+    }
+}
+    </script>
+</head>
+<body>
+    <header class="top">
+        <a class="brand" href="../../"><img src="../../assets/img/luxel-wordmark-700.webp"
+                srcset="../../assets/img/luxel-wordmark-700.webp 1x, ../../assets/img/luxel-wordmark-1400.webp 2x" width="664"
+                height="97" alt="Luxel, home"></a>
+        <nav aria-label="Site">
+            <a href="../../inspections/">Inspection Services</a>
+            <a href="../../#productions">Productions</a>
+            <a class="nav-contact" href="../../inspections/#contact">Contact</a>
+        </nav>
+    </header>
+    <main class="project-page">
+        <p class="crumbs"><a href="../../#productions">Luxel Productions</a> › <a href="../../#projects">Open-source projects</a></p>
+        <article class="pp">
+            <img class="pp-hero" src="../../assets/img/repos/dji-thermal-ui-1200.webp" width="1200" height="600" alt="">
+            <div class="pp-body">
+                <p class="eyebrow">Open-source project</p>
+                <h1 class="pp-title">DJI Thermal Analyzer</h1>
+                <p class="pp-tagline">Analyze, convert, mosaic and measure DJI thermal flights in your browser, on your computer</p>
+                <p>DJI Thermal Analyzer is a local web app that takes a DJI thermal flight from raw photos to measured temperatures and a report. It checks the flight, converts it to temperatures, builds thermal and visual mosaics, and lets you measure and record findings, without ODM or the DJI Thermal SDK. Its mosaics are a preview to help the analysis, not a replacement for a photogrammetry orthomosaic.</p>
+                <p><strong>Who it's for:</strong> Thermal inspectors and drone operators who want to review and measure DJI thermal flights on their own computer, without a server or account.</p>
+                <h2>What it does</h2>
+                <ul class="pp-features">
+                <li>Projects that hold a site's flights, location and findings, exportable to move to another computer</li>
+                <li>Flight analysis that lists each file and the problems found, with the settings that fix them</li>
+                <li>Measure spots, lines, areas, boxes and circles on mosaics and frames, and see every frame that saw a spot</li>
+                <li>Compare two mosaics side by side, one over the other, or as their difference</li>
+                <li>Flight and mosaic reports to print or save as PDF; exports as TIFF, PNG, R-JPEG or GeoTIFF</li>
+                <li>Optional link to your own WebODM to process temperatures and bring the orthophoto back</li>
+                </ul>
+                <h2>Get it</h2>
+                <p>Install it from PyPI with <code>uv tool install dji-thermal-ui</code> (or pipx), then run dji-thermal-ui: it opens the app in your browser at a local address. The built-in Help opens the documentation for the page you are on, offline. Needs Python 3.12 or newer; base maps and place search need the internet, everything else works offline.</p>
+                <p class="pp-facts">TypeScript · AGPL-3.0 licence · free and open source</p>
+                <p class="links"><a class="button" href="https://github.com/WinuxNomacs/dji-thermal-ui" target="_blank" rel="noopener">View on GitHub</a> <a href="https://winuxnomacs.com/dji-thermal-ui-docs/" target="_blank" rel="noopener">Read the docs</a></p>
+            </div>
+        </article>
+        <section class="pp-shots" aria-label="Screenshots">
+            <figure>
+                <img src="../../assets/img/projects/dji-thermal-ui-1.webp" width="1200" height="750" alt="A thermal mosaic of a house roof in DJI Thermal Analyzer, with a measured box showing its area, mean, min, max and a temperature histogram" loading="lazy" decoding="async">
+                <figcaption>A thermal mosaic of a house roof in DJI Thermal Analyzer, with a measured box showing its area, mean, min, max and a temperature histogram</figcaption>
+            </figure>
+            <figure>
+                <img src="../../assets/img/projects/dji-thermal-ui-2.webp" width="1200" height="750" alt="Two mosaics compared: a visual mosaic swiped over a thermal one, beside a second thermal mosaic, both marking a damp patch finding" loading="lazy" decoding="async">
+                <figcaption>Two mosaics compared: a visual mosaic swiped over a thermal one, beside a second thermal mosaic, both marking a damp patch finding</figcaption>
+            </figure>
+        </section>
+        <p class="more"><a href="../../#projects">All open-source projects from Luxel Productions</a></p>
+    </main>
+    <footer class="site-footer">
+        <span>© 2026 Luxel LLC</span>
+        <nav aria-label="Legal and contact">
+            <a href="../../privacy/">Privacy policy</a>
+            <a href="https://xploders.net/privacy/">Xploders privacy policy</a>
+            <a href="../../inspections/#contact">Contact</a>
+        </nav>
+    </footer>
+</body>
+</html>

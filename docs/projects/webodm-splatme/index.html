@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<!-- written by tools/repos.js from tools/projects.json: edit those, not this file -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SplatMe: Gaussian splats from WebODM drone surveys | Luxel</title>
+    <meta name="description" content="SplatMe trains Gaussian splats from WebODM drone tasks on an NVIDIA GPU with OpenSplat or LichtFeld Studio, and edits splats and 3D models.">
+    <link rel="canonical" href="https://luxel.tech/projects/webodm-splatme/">
+    <meta name="theme-color" content="#05040a">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://luxel.tech/projects/webodm-splatme/">
+    <meta property="og:title" content="SplatMe">
+    <meta property="og:description" content="SplatMe trains Gaussian splats from WebODM drone tasks on an NVIDIA GPU with OpenSplat or LichtFeld Studio, and edits splats and 3D models.">
+    <meta property="og:image" content="https://luxel.tech/assets/img/repos/webodm-splatme-1200.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="600">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/img/favicon.png">
+    <link rel="stylesheet" href="../../assets/site-header.css">
+    <link rel="stylesheet" href="../../home.css">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5865272435231562"
+        crossorigin="anonymous"></script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "SplatMe",
+    "description": "WebODM can export a task's training data and show a trained splat model, but the training itself is done by hand in other software. SplatMe does that step: one button trains a task's Gaussian splats on an NVIDIA GPU with OpenSplat or LichtFeld Studio and puts the model in the task's 3D view. Its editor then cleans up both the splats and WebODM's textured 3D model.",
+    "url": "https://luxel.tech/projects/webodm-splatme/",
+    "sameAs": "https://github.com/WinuxNomacs/webodm-splatme",
+    "applicationCategory": "MultimediaApplication",
+    "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+    "isAccessibleForFree": true,
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    },
+    "image": "https://luxel.tech/assets/img/repos/webodm-splatme-1200.webp",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Luxel Productions",
+        "url": "https://luxel.tech/#productions"
+    }
+}
+    </script>
+</head>
+<body>
+    <header class="top">
+        <a class="brand" href="../../"><img src="../../assets/img/luxel-wordmark-700.webp"
+                srcset="../../assets/img/luxel-wordmark-700.webp 1x, ../../assets/img/luxel-wordmark-1400.webp 2x" width="664"
+                height="97" alt="Luxel, home"></a>
+        <nav aria-label="Site">
+            <a href="../../inspections/">Inspection Services</a>
+            <a href="../../#productions">Productions</a>
+            <a class="nav-contact" href="../../inspections/#contact">Contact</a>
+        </nav>
+    </header>
+    <main class="project-page">
+        <p class="crumbs"><a href="../../#productions">Luxel Productions</a> › <a href="../../#projects">Open-source projects</a></p>
+        <article class="pp">
+            <img class="pp-hero" src="../../assets/img/repos/webodm-splatme-1200.webp" width="1200" height="600" alt="">
+            <div class="pp-body">
+                <p class="eyebrow">Open-source project</p>
+                <h1 class="pp-title">SplatMe</h1>
+                <p class="pp-tagline">Train Gaussian splats from WebODM tasks on your GPU with one button</p>
+                <p>WebODM can export a task's training data and show a trained splat model, but the training itself is done by hand in other software. SplatMe does that step: one button trains a task's Gaussian splats on an NVIDIA GPU with OpenSplat or LichtFeld Studio and puts the model in the task's 3D view. Its editor then cleans up both the splats and WebODM's textured 3D model.</p>
+                <p><strong>Who it's for:</strong> WebODM users with an NVIDIA GPU who want Gaussian splat models of their drone surveys.</p>
+                <p class="pp-note">Experimental.</p>
+                <h2>What it does</h2>
+                <ul class="pp-features">
+                <li>One-button training from a completed task, or automatic training when processing finishes</li>
+                <li>Two trainers: OpenSplat or LichtFeld Studio, on WebODM's machine or another GPU machine</li>
+                <li>Splat editor: crop, remove floaters, copy good patches over bad ones and adjust colors</li>
+                <li>3D model repair: remove floating pieces, fill holes, smooth and straighten surfaces</li>
+                <li>Ignore Sky to keep sky haze out of the model</li>
+                <li>Thermal tasks from DJI Thermal Analyzer, with a choice of color palettes</li>
+                </ul>
+                <h2>Get it</h2>
+                <p>Install the plugin from WebODM's Administration &gt; Plugins (or load its zip from the releases) and restart WebODM once. Then install the training node on the machine with the GPU, as the docs describe (one command). Needs WebODM 4.0.0 or later in Docker, and an NVIDIA GPU (GTX 10, GTX 16 or RTX 20 to RTX 50 series) usable from Docker.</p>
+                <p class="pp-facts">JavaScript · AGPL-3.0 licence · free and open source</p>
+                <p class="links"><a class="button" href="https://github.com/WinuxNomacs/webodm-splatme" target="_blank" rel="noopener">View on GitHub</a> <a href="https://winuxnomacs.com/webodm-splatme/" target="_blank" rel="noopener">Read the docs</a></p>
+            </div>
+        </article>
+        <section class="pp-shots" aria-label="Screenshots">
+            <figure>
+                <img src="../../assets/img/projects/webodm-splatme-1.webp" width="1200" height="750" alt="A thermal task's trained Gaussian splats in WebODM's 3D view" loading="lazy" decoding="async">
+                <figcaption>A thermal task's trained Gaussian splats in WebODM's 3D view</figcaption>
+            </figure>
+            <figure>
+                <img src="../../assets/img/projects/webodm-splatme-2.webp" width="1200" height="750" alt="SplatMe's editor open on a trained splat model" loading="lazy" decoding="async">
+                <figcaption>SplatMe's editor open on a trained splat model</figcaption>
+            </figure>
+        </section>
+        <p class="more"><a href="../../#projects">All open-source projects from Luxel Productions</a></p>
+    </main>
+    <footer class="site-footer">
+        <span>© 2026 Luxel LLC</span>
+        <nav aria-label="Legal and contact">
+            <a href="../../privacy/">Privacy policy</a>
+            <a href="https://xploders.net/privacy/">Xploders privacy policy</a>
+            <a href="../../inspections/#contact">Contact</a>
+        </nav>
+    </footer>
+</body>
+</html>

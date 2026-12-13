@@ -34,6 +34,7 @@
     <link rel="icon" href="assets/img/favicon.png">
     <link rel="stylesheet" href="assets/site-header.css">
     <link rel="stylesheet" href="home.css">
+    <script src="assets/projects.js" defer></script>
     <!-- AdSense: the site's account (its publisher ID is public, it is in every ad); no ad slots yet -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5865272435231562"
         crossorigin="anonymous"></script>
@@ -149,7 +150,7 @@
                 </div>
             </article>
 
-            <h3 class="repos-title">Open-source projects</h3>
+            <h3 class="repos-title" id="projects">Open-source projects</h3>
             <p class="repos-lede">
                 Free software we built and share. Most of it helps turn drone photos into maps, 3D models and
                 temperature readings (several are add-ons for <a href="https://www.opendronemap.org/webodm/">WebODM</a>,
@@ -157,93 +158,356 @@
             </p>
             <ul class="repos">
                 <!-- repos:start -->
-                <li class="repo">
-                    <a href="https://github.com/WinuxNomacs/jeeves">
-                        <img class="repo-art" src="assets/img/repos/jeeves.webp" width="680" height="340" alt="" loading="lazy" decoding="async">
-                        <span class="repo-name">jeeves</span>
-                        <span class="repo-desc">A Claude Code plugin that versions and syncs your global Claude Code preferences.</span>
+                <li class="repo" id="project-jeeves">
+                    <a class="repo-art-link" href="projects/jeeves/" data-project="jeeves" tabindex="-1" aria-hidden="true"><img class="repo-art" src="assets/img/repos/jeeves.webp" width="680" height="340" alt="" loading="lazy" decoding="async"></a>
+                    <h4 class="repo-name"><a href="projects/jeeves/" data-project="jeeves">jeeves</a></h4>
+                    <p class="repo-desc">A Claude Code plugin that versions and syncs your global Claude Code preferences.</p>
+                    <p class="repo-foot">
                         <span class="repo-lang">Go</span>
-                    </a>
+                        <a class="repo-info" href="projects/jeeves/" data-project="jeeves">Show info</a>
+                        <a class="repo-gh" href="https://github.com/WinuxNomacs/jeeves" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (jeeves, opens in a new tab)</span></a>
+                    </p>
                 </li>
-                <li class="repo">
-                    <a href="https://github.com/WinuxNomacs/dji-thermal-cli">
-                        <img class="repo-art" src="assets/img/repos/dji-thermal-cli.webp" width="680" height="340" alt="" loading="lazy" decoding="async">
-                        <span class="repo-name">dji-thermal-cli</span>
-                        <span class="repo-desc">Turns DJI radiometric thermal photos (R-JPEG) into temperatures, from the command line.</span>
+                <li class="repo" id="project-dji-thermal-cli">
+                    <a class="repo-art-link" href="projects/dji-thermal-cli/" data-project="dji-thermal-cli" tabindex="-1" aria-hidden="true"><img class="repo-art" src="assets/img/repos/dji-thermal-cli.webp" width="680" height="340" alt="" loading="lazy" decoding="async"></a>
+                    <h4 class="repo-name"><a href="projects/dji-thermal-cli/" data-project="dji-thermal-cli">dji-thermal-cli</a></h4>
+                    <p class="repo-desc">Turns DJI radiometric thermal photos (R-JPEG) into temperatures, from the command line.</p>
+                    <p class="repo-foot">
                         <span class="repo-lang">Python</span>
-                    </a>
+                        <a class="repo-info" href="projects/dji-thermal-cli/" data-project="dji-thermal-cli">Show info</a>
+                        <a class="repo-gh" href="https://github.com/WinuxNomacs/dji-thermal-cli" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (dji-thermal-cli, opens in a new tab)</span></a>
+                    </p>
                 </li>
-                <li class="repo">
-                    <a href="https://github.com/WinuxNomacs/dji-thermal-ui">
-                        <img class="repo-art" src="assets/img/repos/dji-thermal-ui.webp" width="680" height="340" alt="" loading="lazy" decoding="async">
-                        <span class="repo-name">dji-thermal-ui</span>
-                        <span class="repo-desc">DJI Thermal Analyzer: analyze, convert, mosaic and measure DJI thermal flights in your browser, on your own computer.</span>
+                <li class="repo" id="project-dji-thermal-ui">
+                    <a class="repo-art-link" href="projects/dji-thermal-ui/" data-project="dji-thermal-ui" tabindex="-1" aria-hidden="true"><img class="repo-art" src="assets/img/repos/dji-thermal-ui.webp" width="680" height="340" alt="" loading="lazy" decoding="async"></a>
+                    <h4 class="repo-name"><a href="projects/dji-thermal-ui/" data-project="dji-thermal-ui">dji-thermal-ui</a></h4>
+                    <p class="repo-desc">DJI Thermal Analyzer: analyze, convert, mosaic and measure DJI thermal flights in your browser, on your own computer.</p>
+                    <p class="repo-foot">
                         <span class="repo-lang">TypeScript</span>
-                    </a>
+                        <a class="repo-info" href="projects/dji-thermal-ui/" data-project="dji-thermal-ui">Show info</a>
+                        <a class="repo-gh" href="https://github.com/WinuxNomacs/dji-thermal-ui" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (dji-thermal-ui, opens in a new tab)</span></a>
+                    </p>
                 </li>
-                <li class="repo">
-                    <a href="https://github.com/WinuxNomacs/webodm-dji-thermal">
-                        <img class="repo-art" src="assets/img/repos/webodm-dji-thermal.webp" width="680" height="340" alt="" loading="lazy" decoding="async">
-                        <span class="repo-name">webodm-dji-thermal</span>
-                        <span class="repo-desc">WebODM plugin: process DJI radiometric thermal photos into temperature maps.</span>
+                <li class="repo" id="project-webodm-dji-thermal">
+                    <a class="repo-art-link" href="projects/webodm-dji-thermal/" data-project="webodm-dji-thermal" tabindex="-1" aria-hidden="true"><img class="repo-art" src="assets/img/repos/webodm-dji-thermal.webp" width="680" height="340" alt="" loading="lazy" decoding="async"></a>
+                    <h4 class="repo-name"><a href="projects/webodm-dji-thermal/" data-project="webodm-dji-thermal">webodm-dji-thermal</a></h4>
+                    <p class="repo-desc">WebODM plugin: process DJI radiometric thermal photos into temperature maps.</p>
+                    <p class="repo-foot">
                         <span class="repo-lang">JavaScript</span>
-                    </a>
+                        <a class="repo-info" href="projects/webodm-dji-thermal/" data-project="webodm-dji-thermal">Show info</a>
+                        <a class="repo-gh" href="https://github.com/WinuxNomacs/webodm-dji-thermal" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (webodm-dji-thermal, opens in a new tab)</span></a>
+                    </p>
                 </li>
-                <li class="repo">
-                    <a href="https://github.com/WinuxNomacs/webodm-dji-mission-planner">
-                        <img class="repo-art" src="assets/img/repos/webodm-dji-mission-planner.webp" width="680" height="340" alt="" loading="lazy" decoding="async">
-                        <span class="repo-name">webodm-dji-mission-planner</span>
-                        <span class="repo-desc">Mission Planner plugin for WebODM: plan DJI survey flights and download Pilot 2 missions.</span>
+                <li class="repo" id="project-webodm-dji-mission-planner">
+                    <a class="repo-art-link" href="projects/webodm-dji-mission-planner/" data-project="webodm-dji-mission-planner" tabindex="-1" aria-hidden="true"><img class="repo-art" src="assets/img/repos/webodm-dji-mission-planner.webp" width="680" height="340" alt="" loading="lazy" decoding="async"></a>
+                    <h4 class="repo-name"><a href="projects/webodm-dji-mission-planner/" data-project="webodm-dji-mission-planner">webodm-dji-mission-planner</a></h4>
+                    <p class="repo-desc">Mission Planner plugin for WebODM: plan DJI survey flights and download Pilot 2 missions.</p>
+                    <p class="repo-foot">
                         <span class="repo-lang">JavaScript</span>
-                    </a>
+                        <a class="repo-info" href="projects/webodm-dji-mission-planner/" data-project="webodm-dji-mission-planner">Show info</a>
+                        <a class="repo-gh" href="https://github.com/WinuxNomacs/webodm-dji-mission-planner" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (webodm-dji-mission-planner, opens in a new tab)</span></a>
+                    </p>
                 </li>
-                <li class="repo">
-                    <a href="https://github.com/WinuxNomacs/webodm-explorer">
-                        <img class="repo-art" src="assets/img/repos/webodm-explorer.webp" width="680" height="340" alt="" loading="lazy" decoding="async">
-                        <span class="repo-name">webodm-explorer</span>
-                        <span class="repo-desc">WebODM plugin: browse a project's outputs and share maps, point clouds, models and splats by link, no login needed.</span>
+                <li class="repo" id="project-webodm-explorer">
+                    <a class="repo-art-link" href="projects/webodm-explorer/" data-project="webodm-explorer" tabindex="-1" aria-hidden="true"><img class="repo-art" src="assets/img/repos/webodm-explorer.webp" width="680" height="340" alt="" loading="lazy" decoding="async"></a>
+                    <h4 class="repo-name"><a href="projects/webodm-explorer/" data-project="webodm-explorer">webodm-explorer</a></h4>
+                    <p class="repo-desc">WebODM plugin: browse a project's outputs and share maps, point clouds, models and splats by link, no login needed.</p>
+                    <p class="repo-foot">
                         <span class="repo-lang">JavaScript</span>
-                    </a>
+                        <a class="repo-info" href="projects/webodm-explorer/" data-project="webodm-explorer">Show info</a>
+                        <a class="repo-gh" href="https://github.com/WinuxNomacs/webodm-explorer" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (webodm-explorer, opens in a new tab)</span></a>
+                    </p>
                 </li>
-                <li class="repo">
-                    <a href="https://github.com/WinuxNomacs/webodm-splatme">
-                        <img class="repo-art" src="assets/img/repos/webodm-splatme.webp" width="680" height="340" alt="" loading="lazy" decoding="async">
-                        <span class="repo-name">webodm-splatme</span>
-                        <span class="repo-desc">WebODM plugin: trains a task's Gaussian splats automatically with OpenSplat or LichtFeld Studio.</span>
+                <li class="repo" id="project-webodm-splatme">
+                    <a class="repo-art-link" href="projects/webodm-splatme/" data-project="webodm-splatme" tabindex="-1" aria-hidden="true"><img class="repo-art" src="assets/img/repos/webodm-splatme.webp" width="680" height="340" alt="" loading="lazy" decoding="async"></a>
+                    <h4 class="repo-name"><a href="projects/webodm-splatme/" data-project="webodm-splatme">webodm-splatme</a></h4>
+                    <p class="repo-desc">WebODM plugin: trains a task's Gaussian splats automatically with OpenSplat or LichtFeld Studio.</p>
+                    <p class="repo-foot">
                         <span class="repo-lang">JavaScript</span>
-                    </a>
+                        <a class="repo-info" href="projects/webodm-splatme/" data-project="webodm-splatme">Show info</a>
+                        <a class="repo-gh" href="https://github.com/WinuxNomacs/webodm-splatme" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (webodm-splatme, opens in a new tab)</span></a>
+                    </p>
                 </li>
-                <li class="repo">
-                    <a href="https://github.com/WinuxNomacs/webodm-geojson">
-                        <img class="repo-art" src="assets/img/repos/webodm-geojson.webp" width="680" height="340" alt="" loading="lazy" decoding="async">
-                        <span class="repo-name">webodm-geojson</span>
-                        <span class="repo-desc">WebODM plugin: draw, import and share boundary polygons that crop a task's results.</span>
+                <li class="repo" id="project-webodm-geojson">
+                    <a class="repo-art-link" href="projects/webodm-geojson/" data-project="webodm-geojson" tabindex="-1" aria-hidden="true"><img class="repo-art" src="assets/img/repos/webodm-geojson.webp" width="680" height="340" alt="" loading="lazy" decoding="async"></a>
+                    <h4 class="repo-name"><a href="projects/webodm-geojson/" data-project="webodm-geojson">webodm-geojson</a></h4>
+                    <p class="repo-desc">WebODM plugin: draw, import and share boundary polygons that crop a task's results.</p>
+                    <p class="repo-foot">
                         <span class="repo-lang">JavaScript</span>
-                    </a>
+                        <a class="repo-info" href="projects/webodm-geojson/" data-project="webodm-geojson">Show info</a>
+                        <a class="repo-gh" href="https://github.com/WinuxNomacs/webodm-geojson" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (webodm-geojson, opens in a new tab)</span></a>
+                    </p>
                 </li>
-                <li class="repo">
-                    <a href="https://github.com/WinuxNomacs/ezmtls">
-                        <img class="repo-art" src="assets/img/repos/ezmtls.webp" width="680" height="340" alt="" loading="lazy" decoding="async">
-                        <span class="repo-name">ezmtls</span>
-                        <span class="repo-desc">Easy mutual TLS for Python applications, without the PKI homework.</span>
+                <li class="repo" id="project-ezmtls">
+                    <a class="repo-art-link" href="projects/ezmtls/" data-project="ezmtls" tabindex="-1" aria-hidden="true"><img class="repo-art" src="assets/img/repos/ezmtls.webp" width="680" height="340" alt="" loading="lazy" decoding="async"></a>
+                    <h4 class="repo-name"><a href="projects/ezmtls/" data-project="ezmtls">ezmtls</a></h4>
+                    <p class="repo-desc">Easy mutual TLS for Python applications, without the PKI homework.</p>
+                    <p class="repo-foot">
                         <span class="repo-lang">Python</span>
-                    </a>
+                        <a class="repo-info" href="projects/ezmtls/" data-project="ezmtls">Show info</a>
+                        <a class="repo-gh" href="https://github.com/WinuxNomacs/ezmtls" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (ezmtls, opens in a new tab)</span></a>
+                    </p>
                 </li>
-                <li class="repo">
-                    <a href="https://github.com/WinuxNomacs/suigen">
-                        <img class="repo-art" src="assets/img/repos/suigen.webp" width="680" height="340" alt="" loading="lazy" decoding="async">
-                        <span class="repo-name">suigen</span>
-                        <span class="repo-desc">A desktop app that animates events inside a single atom in 3D, for teaching.</span>
+                <li class="repo" id="project-suigen">
+                    <a class="repo-art-link" href="projects/suigen/" data-project="suigen" tabindex="-1" aria-hidden="true"><img class="repo-art" src="assets/img/repos/suigen.webp" width="680" height="340" alt="" loading="lazy" decoding="async"></a>
+                    <h4 class="repo-name"><a href="projects/suigen/" data-project="suigen">suigen</a></h4>
+                    <p class="repo-desc">A desktop app that animates events inside a single atom in 3D, for teaching.</p>
+                    <p class="repo-foot">
                         <span class="repo-lang">TypeScript</span>
-                    </a>
+                        <a class="repo-info" href="projects/suigen/" data-project="suigen">Show info</a>
+                        <a class="repo-gh" href="https://github.com/WinuxNomacs/suigen" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (suigen, opens in a new tab)</span></a>
+                    </p>
                 </li>
                 <!-- repos:end -->
             </ul>
+            <div hidden>
+                <!-- panels:start -->
+                <template id="panel-jeeves">
+                    <img class="pp-hero" src="assets/img/repos/jeeves-1200.webp" width="1200" height="600" alt="">
+                    <div class="pp-body">
+                    <p class="eyebrow">Open-source project</p>
+                    <h2 class="pp-title">Jeeves</h2>
+                    <p class="pp-tagline">A Claude Code plugin that turns what your sessions learn into lasting CLAUDE.md rules</p>
+                    <p>Lessons from a Claude Code session are easy to lose, and keeping CLAUDE.md files current across machines is tedious. Run /jeeves:update now and then: Jeeves reviews the session and the memories Claude saved, writes what is worth keeping as rules in your global or project CLAUDE.md, and prunes what no longer helps. Everything lives in a private git repo you own and stays in sync across your devices, with every change reported and undoable with one revert.</p>
+                    <p><strong>Who it's for:</strong> Developers who use Claude Code on one or more machines and want it to remember their corrections and preferences.</p>
+                    <h3>What it does</h3>
+                    <ul class="pp-features">
+                    <li>Reviews sessions and saved memories, then adds, revises or prunes rules in your CLAUDE.md files</li>
+                    <li>Syncs CLAUDE.md, rules, agents, commands, skills and output styles across all your devices</li>
+                    <li>Backs up each device's project memories and restores them on a new machine</li>
+                    <li>Optional age encryption, so GitHub holds only encrypted copies of your files</li>
+                    <li>Every change is a git commit, reported with the command that undoes it</li>
+                    <li>Holds incoming skills and agents for your OK and flags risky lines before they are pushed</li>
+                    </ul>
+                    <h3>Get it</h3>
+                    <p>Add the marketplace with <code>claude plugin marketplace add WinuxNomacs/jeeves</code> and install the plugin with <code>claude plugin install jeeves@jeeves</code>. Start a new session and run /jeeves:setup, which creates or finds your private data repo on GitHub. Needs Claude Code, git and bash (Git for Windows on Windows).</p>
+                    <p class="pp-facts">Go · MIT licence · free and open source</p>
+                    <p class="links"><a class="button" href="https://github.com/WinuxNomacs/jeeves" target="_blank" rel="noopener">View on GitHub</a> <a href="projects/jeeves/">Full details</a></p>
+                    </div>
+                </template>
+                <template id="panel-dji-thermal-cli">
+                    <img class="pp-hero" src="assets/img/repos/dji-thermal-cli-1200.webp" width="1200" height="600" alt="">
+                    <div class="pp-body">
+                    <p class="eyebrow">Open-source project</p>
+                    <h2 class="pp-title">dji-thermal-cli</h2>
+                    <p class="pp-tagline">Turn DJI R-JPEG thermal photos into temperature images, mosaics and color views</p>
+                    <p>DJI thermal drones store their measurements in radiometric R-JPEGs. dji-thermal-cli batch-converts them into per-pixel temperature images, color views and a georeferenced thermal mosaic. It uses a pure-Python port of DJI Thermal SDK v1.8 whose results match DJI's own bit for bit, and it checks a flight before processing and plans the WebODM or ODX task for it.</p>
+                    <p><strong>Who it's for:</strong> Drone surveyors and thermal inspectors who fly DJI thermal cameras and want temperature data they can use in GIS, WebODM or their own scripts.</p>
+                    <h3>What it does</h3>
+                    <ul class="pp-features">
+                    <li>Temperatures in °C, °F or K as float32 TIFF or OpenEXR, plus 16-bit TIFF or PNG, raw frames and pseudo-color</li>
+                    <li>Results bit-for-bit identical to DJI Thermal SDK v1.8, with no SDK or native library needed</li>
+                    <li>Checks a dataset first: damaged files, duplicates, outliers, missing GPS, mixed settings</li>
+                    <li>Plans WebODM or ODX processing: frame coverage, the prepare command and task options with reasons</li>
+                    <li>Georeferenced thermal mosaic (GeoTIFF), with an optional matching RGB mosaic</li>
+                    <li>Shareable copies with GPS, serial numbers and other identifying metadata removed</li>
+                    </ul>
+                    <h3>Get it</h3>
+                    <p>Install it from PyPI with <code>pip install dji-thermal-cli</code> (or as a stand-alone command with uv tool or pipx), then run dji-thermal-cli process on a folder of R-JPEGs. Everything it does is also available as a Python API. Needs Python 3.9 or newer; reads R-JPEGs from the Zenmuse H20N, H20T, H30T, XT S, Mavic 2 Enterprise Advanced, M30T, M3T, M3TD and M4T.</p>
+                    <p class="pp-facts">Python · AGPL-3.0 licence · free and open source</p>
+                    <p class="links"><a class="button" href="https://github.com/WinuxNomacs/dji-thermal-cli" target="_blank" rel="noopener">View on GitHub</a> <a href="projects/dji-thermal-cli/">Full details</a></p>
+                    </div>
+                </template>
+                <template id="panel-dji-thermal-ui">
+                    <img class="pp-hero" src="assets/img/repos/dji-thermal-ui-1200.webp" width="1200" height="600" alt="">
+                    <div class="pp-body">
+                    <p class="eyebrow">Open-source project</p>
+                    <h2 class="pp-title">DJI Thermal Analyzer</h2>
+                    <p class="pp-tagline">Analyze, convert, mosaic and measure DJI thermal flights in your browser, on your computer</p>
+                    <p>DJI Thermal Analyzer is a local web app that takes a DJI thermal flight from raw photos to measured temperatures and a report. It checks the flight, converts it to temperatures, builds thermal and visual mosaics, and lets you measure and record findings, without ODM or the DJI Thermal SDK. Its mosaics are a preview to help the analysis, not a replacement for a photogrammetry orthomosaic.</p>
+                    <p><strong>Who it's for:</strong> Thermal inspectors and drone operators who want to review and measure DJI thermal flights on their own computer, without a server or account.</p>
+                    <h3>What it does</h3>
+                    <ul class="pp-features">
+                    <li>Projects that hold a site's flights, location and findings, exportable to move to another computer</li>
+                    <li>Flight analysis that lists each file and the problems found, with the settings that fix them</li>
+                    <li>Measure spots, lines, areas, boxes and circles on mosaics and frames, and see every frame that saw a spot</li>
+                    <li>Compare two mosaics side by side, one over the other, or as their difference</li>
+                    <li>Flight and mosaic reports to print or save as PDF; exports as TIFF, PNG, R-JPEG or GeoTIFF</li>
+                    <li>Optional link to your own WebODM to process temperatures and bring the orthophoto back</li>
+                    </ul>
+                    <h3>Get it</h3>
+                    <p>Install it from PyPI with <code>uv tool install dji-thermal-ui</code> (or pipx), then run dji-thermal-ui: it opens the app in your browser at a local address. The built-in Help opens the documentation for the page you are on, offline. Needs Python 3.12 or newer; base maps and place search need the internet, everything else works offline.</p>
+                    <p class="pp-facts">TypeScript · AGPL-3.0 licence · free and open source</p>
+                    <p class="links"><a class="button" href="https://github.com/WinuxNomacs/dji-thermal-ui" target="_blank" rel="noopener">View on GitHub</a> <a href="https://winuxnomacs.com/dji-thermal-ui-docs/" target="_blank" rel="noopener">Read the docs</a> <a href="projects/dji-thermal-ui/">Full details</a></p>
+                    </div>
+                </template>
+                <template id="panel-webodm-dji-thermal">
+                    <img class="pp-hero" src="assets/img/repos/webodm-dji-thermal-1200.webp" width="1200" height="600" alt="">
+                    <div class="pp-body">
+                    <p class="eyebrow">Open-source project</p>
+                    <h2 class="pp-title">DJI Thermal Analyzer plugin for WebODM</h2>
+                    <p class="pp-tagline">Process DJI thermal R-JPEGs in WebODM and measure temperatures on the maps and 3D model</p>
+                    <p>This plugin brings DJI's radiometric R-JPEGs into WebODM: it converts them to temperature images as they upload, helps you check a flight and try settings before processing, and adds a Thermal Inspector for reading and measuring temperatures on the finished orthophoto and 3D model. Everything runs on your own WebODM server, with no outside service.</p>
+                    <p><strong>Who it's for:</strong> WebODM users who fly DJI thermal drones and want temperature orthophotos and 3D models they can measure, on their own server.</p>
+                    <h3>What it does</h3>
+                    <ul class="pp-features">
+                    <li>DJI Thermal Task: R-JPEGs converted to °C temperature images on upload, then processed like any WebODM task</li>
+                    <li>Flight check: what each photo is, problems found, ground coverage and the WebODM options to use</li>
+                    <li>Worksets to try measurement settings side by side, preview their mosaics, then make a task from one</li>
+                    <li>Thermal Inspector: temperature under the cursor, pins, lines with profiles, regions with stats, isotherms</li>
+                    <li>Temperatures read on the textured 3D model and point cloud, with the photos that saw each spot</li>
+                    <li>Exports as TIFF in °C, °F or K, CSV, color PNG and R-JPEG, with location stripped for sharing</li>
+                    </ul>
+                    <h3>Get it</h3>
+                    <p>Install it from WebODM's plugin list (Administration &gt; Plugins), or download the release zip from GitHub and load it under Administration &gt; Plugins &gt; Load Plugin (.zip). Needs WebODM 3.3.2 or later (4.0.0 included), in Docker or its native Windows install; supports the DJI H20N, H20T, H30T, M2EA, M30T, M3T, M3TD, M4T and XT S.</p>
+                    <p class="pp-facts">JavaScript · AGPL-3.0 licence · free and open source</p>
+                    <p class="links"><a class="button" href="https://github.com/WinuxNomacs/webodm-dji-thermal" target="_blank" rel="noopener">View on GitHub</a> <a href="https://github.com/WinuxNomacs/webodm-dji-thermal/blob/main/docs/index.md" target="_blank" rel="noopener">Read the docs</a> <a href="projects/webodm-dji-thermal/">Full details</a></p>
+                    </div>
+                </template>
+                <template id="panel-webodm-dji-mission-planner">
+                    <img class="pp-hero" src="assets/img/repos/webodm-dji-mission-planner-1200.webp" width="1200" height="600" alt="">
+                    <div class="pp-body">
+                    <p class="eyebrow">Open-source project</p>
+                    <h2 class="pp-title">DJI Mission Planner plugin for WebODM</h2>
+                    <p class="pp-tagline">Plan DJI survey flights in 2D or 3D inside WebODM and download the mission file</p>
+                    <p>Free mission planning inside WebODM, with no subscription and no paid map data. Draw area, corridor, waypoint, slope and building routes on a map or in a 3D view, then download a KMZ for DJI Pilot 2 or DJI Fly. Where USGS lidar covers the site, the 3D view shows trees and buildings and marks any part of the route that comes too close to them.</p>
+                    <p><strong>Who it's for:</strong> Drone pilots and surveyors who fly DJI enterprise or consumer drones and process their photos in WebODM.</p>
+                    <p class="pp-note">Experimental: use it at your own risk, and check every mission before you fly it.</p>
+                    <h3>What it does</h3>
+                    <ul class="pp-features">
+                    <li>Five route types: area (ortho or oblique), linear corridor, waypoint and POI, slope or facade, whole building</li>
+                    <li>Photo spacing worked out from your overlaps or ground sample distance</li>
+                    <li>3D view from public USGS lidar (most of the US) showing trees and buildings under the route</li>
+                    <li>Collision check marks where the route comes within its margin of the ground, a tree or a roof</li>
+                    <li>Terrain-following (AGL) routes, with the terrain embedded in the mission file</li>
+                    <li>Import and export Pilot 2 KMZ and plain KML; routes stay on your own WebODM</li>
+                    </ul>
+                    <h3>Get it</h3>
+                    <p>Download the plugin zip from the GitHub releases, then in WebODM as an administrator choose Administration &gt; Plugins &gt; Load Plugin (.zip). Ground heights outside the lidar come from OpenTopography, which needs a free API key. Needs WebODM 4.0.0 or later and a browser with WebGL2 (current Chrome, Edge, Firefox or Safari).</p>
+                    <p class="pp-facts">JavaScript · AGPL-3.0 licence · free and open source</p>
+                    <p class="links"><a class="button" href="https://github.com/WinuxNomacs/webodm-dji-mission-planner" target="_blank" rel="noopener">View on GitHub</a> <a href="projects/webodm-dji-mission-planner/">Full details</a></p>
+                    </div>
+                </template>
+                <template id="panel-webodm-explorer">
+                    <img class="pp-hero" src="assets/img/repos/webodm-explorer-1200.webp" width="1200" height="600" alt="">
+                    <div class="pp-body">
+                    <p class="eyebrow">Open-source project</p>
+                    <h2 class="pp-title">Explorer</h2>
+                    <p class="pp-tagline">Browse WebODM projects and share maps, 3D models and splats with a link, no login needed</p>
+                    <p>Explorer adds a project browser and light, streaming viewers to WebODM. It lets you share a project's maps, point clouds, textured models and Gaussian splats with clients, partners or the public through a link that opens in any browser without a WebODM account. Each link has an expiry and optional downloads, can be embedded in a website, and can be revoked at once.</p>
+                    <p><strong>Who it's for:</strong> WebODM users who need to show mapping and 3D results to clients, partners or the public.</p>
+                    <p class="pp-note">Experimental, and not part of WebODM or made by WebODM's authors.</p>
+                    <h3>What it does</h3>
+                    <ul class="pp-features">
+                    <li>Share links that open without a WebODM account, with expiry, optional downloads and instant revoke</li>
+                    <li>Point clouds, textured models (as 3D Tiles) and splats stream in, sharpening as you zoom in</li>
+                    <li>Measure length, area, volume and elevation on the map, and distance, area and angle in 3D</li>
+                    <li>Sharing Center to manage, renew and embed every link in one place</li>
+                    <li>Source Frames: click a spot to see the drone photos that show it</li>
+                    <li>Projects home with search, filters, list, grid and map views</li>
+                    </ul>
+                    <h3>Get it</h3>
+                    <p>Download the explorer zip from the GitHub releases, load it in WebODM under Administration &gt; Plugins &gt; Load Plugin (.zip), then restart WebODM with <code>./webodm.sh restart</code>. Needs WebODM 4.0.1 or later installed with Docker; visitors need a browser with WebGL 2 for the 3D views.</p>
+                    <p class="pp-facts">JavaScript · AGPL-3.0 licence · free and open source</p>
+                    <p class="links"><a class="button" href="https://github.com/WinuxNomacs/webodm-explorer" target="_blank" rel="noopener">View on GitHub</a> <a href="https://winuxnomacs.com/webodm-explorer/" target="_blank" rel="noopener">Read the docs</a> <a href="projects/webodm-explorer/">Full details</a></p>
+                    </div>
+                </template>
+                <template id="panel-webodm-splatme">
+                    <img class="pp-hero" src="assets/img/repos/webodm-splatme-1200.webp" width="1200" height="600" alt="">
+                    <div class="pp-body">
+                    <p class="eyebrow">Open-source project</p>
+                    <h2 class="pp-title">SplatMe</h2>
+                    <p class="pp-tagline">Train Gaussian splats from WebODM tasks on your GPU with one button</p>
+                    <p>WebODM can export a task's training data and show a trained splat model, but the training itself is done by hand in other software. SplatMe does that step: one button trains a task's Gaussian splats on an NVIDIA GPU with OpenSplat or LichtFeld Studio and puts the model in the task's 3D view. Its editor then cleans up both the splats and WebODM's textured 3D model.</p>
+                    <p><strong>Who it's for:</strong> WebODM users with an NVIDIA GPU who want Gaussian splat models of their drone surveys.</p>
+                    <p class="pp-note">Experimental.</p>
+                    <h3>What it does</h3>
+                    <ul class="pp-features">
+                    <li>One-button training from a completed task, or automatic training when processing finishes</li>
+                    <li>Two trainers: OpenSplat or LichtFeld Studio, on WebODM's machine or another GPU machine</li>
+                    <li>Splat editor: crop, remove floaters, copy good patches over bad ones and adjust colors</li>
+                    <li>3D model repair: remove floating pieces, fill holes, smooth and straighten surfaces</li>
+                    <li>Ignore Sky to keep sky haze out of the model</li>
+                    <li>Thermal tasks from DJI Thermal Analyzer, with a choice of color palettes</li>
+                    </ul>
+                    <h3>Get it</h3>
+                    <p>Install the plugin from WebODM's Administration &gt; Plugins (or load its zip from the releases) and restart WebODM once. Then install the training node on the machine with the GPU, as the docs describe (one command). Needs WebODM 4.0.0 or later in Docker, and an NVIDIA GPU (GTX 10, GTX 16 or RTX 20 to RTX 50 series) usable from Docker.</p>
+                    <p class="pp-facts">JavaScript · AGPL-3.0 licence · free and open source</p>
+                    <p class="links"><a class="button" href="https://github.com/WinuxNomacs/webodm-splatme" target="_blank" rel="noopener">View on GitHub</a> <a href="https://winuxnomacs.com/webodm-splatme/" target="_blank" rel="noopener">Read the docs</a> <a href="projects/webodm-splatme/">Full details</a></p>
+                    </div>
+                </template>
+                <template id="panel-webodm-geojson">
+                    <img class="pp-hero" src="assets/img/repos/webodm-geojson-1200.webp" width="1200" height="600" alt="">
+                    <div class="pp-body">
+                    <p class="eyebrow">Open-source project</p>
+                    <h2 class="pp-title">GeoJSON plugin for WebODM</h2>
+                    <p class="pp-tagline">Draw, import and save boundary polygons for cropping WebODM task results</p>
+                    <p>ODM crops a task's results to the outline of a boundary polygon. This plugin gives WebODM a map editor to draw or import that polygon, checks it the way ODM reads it, and saves it in a library everyone on the instance can reuse. In a task's options, Create GeoJSON or Use existing fills the boundary option directly.</p>
+                    <p><strong>Who it's for:</strong> WebODM users who crop their orthophotos, models and point clouds to a site boundary.</p>
+                    <h3>What it does</h3>
+                    <ul class="pp-features">
+                    <li>Draw a polygon or rectangle on a map, or import a .geojson file</li>
+                    <li>Edit the GeoJSON text beside the map, each following the other</li>
+                    <li>Checks the polygon as ODM reads it and shows its area in m², ha or km²</li>
+                    <li>Shared library on the instance, searchable by name or owner</li>
+                    <li>Create GeoJSON and Use existing buttons in a task's options, over a map of its photos</li>
+                    <li>Address and place search, or go straight to latitude and longitude</li>
+                    </ul>
+                    <h3>Get it</h3>
+                    <p>Download the geojson zip from the GitHub releases and upload it in WebODM under Administration &gt; Plugins (or install it from WebODM's plugin directory once it is listed there). Needs WebODM 3.3.2 or later, including 4.0.0, and a browser with WebGL2.</p>
+                    <p class="pp-facts">JavaScript · AGPL-3.0 licence · free and open source</p>
+                    <p class="links"><a class="button" href="https://github.com/WinuxNomacs/webodm-geojson" target="_blank" rel="noopener">View on GitHub</a> <a href="projects/webodm-geojson/">Full details</a></p>
+                    </div>
+                </template>
+                <template id="panel-ezmtls">
+                    <img class="pp-hero" src="assets/img/repos/ezmtls-1200.webp" width="1200" height="600" alt="">
+                    <div class="pp-body">
+                    <p class="eyebrow">Open-source project</p>
+                    <h2 class="pp-title">ezmtls</h2>
+                    <p class="pp-tagline">Mutual TLS for your Python application, without the PKI homework</p>
+                    <p>Setting up mutual TLS usually means learning a lot about certificates and running your own PKI. ezmtls gives you a small certificate authority, client and server certificates with renewal and revocation, and a ready ssl.SSLContext for common Python HTTP clients. Everything is pure Python on pyca/cryptography and secure by default: ECDSA P-256, TLS 1.3, trust in your own CA only and short certificate lifetimes.</p>
+                    <p><strong>Who it's for:</strong> Python developers and admins who need clients and servers to authenticate each other with certificates.</p>
+                    <h3>What it does</h3>
+                    <ul class="pp-features">
+                    <li>Runs a small CA: encrypted keys, server and client certificates, renewal, revocation and CRLs</li>
+                    <li>CA service hands out certificates over HTTP with one-time enrollment tokens, renewal and EST</li>
+                    <li>Ready ssl.SSLContext with a client certificate for httpx, aiohttp, requests and asyncio</li>
+                    <li>Server context and peer_identity to see which client connected</li>
+                    <li>Generates nginx, compose and systemd files; ezmtls connect tests any mTLS endpoint</li>
+                    <li>One command sets up a demo CA behind nginx, a server and a self-renewing client in Docker</li>
+                    </ul>
+                    <h3>Get it</h3>
+                    <p>Install the CA and client packages with <code>pip install ezcerts ezmtls</code>, then create a CA and issue certificates from the ezcerts command line. With Docker and uv installed, one command from the docs sets up a full demo. Needs Python 3.12 or later.</p>
+                    <p class="pp-facts">Python · MIT licence · free and open source</p>
+                    <p class="links"><a class="button" href="https://github.com/WinuxNomacs/ezmtls" target="_blank" rel="noopener">View on GitHub</a> <a href="https://winuxnomacs.com/ezmtls/" target="_blank" rel="noopener">Read the docs</a> <a href="projects/ezmtls/">Full details</a></p>
+                    </div>
+                </template>
+                <template id="panel-suigen">
+                    <img class="pp-hero" src="assets/img/repos/suigen-1200.webp" width="1200" height="600" alt="">
+                    <div class="pp-body">
+                    <p class="eyebrow">Open-source project</p>
+                    <h2 class="pp-title">Suigen</h2>
+                    <p class="pp-tagline">A 3D desktop app that animates events inside a single atom, for teaching</p>
+                    <p>Events inside an atom are hard to picture from a textbook diagram. Suigen animates them in 3D, including photon absorption and emission, hydrogen ionization, Compton scattering and deuterium formation, with numbers computed from physical constants. It is an animation of known results rather than a physics simulation, and every simplification is listed in the app.</p>
+                    <p><strong>Who it's for:</strong> Teachers and students who want to show or explore atomic events visually.</p>
+                    <h3>What it does</h3>
+                    <ul class="pp-features">
+                    <li>Seven preset scenarios, each with plain-language and scientific explanations</li>
+                    <li>Sandbox to place, drag and delete protons, neutrons, electrons and photons</li>
+                    <li>Timeline with step, loop, a scrub slider and speeds from reverse to 2x</li>
+                    <li>Save your own scenes as JSON files and reopen or edit them later</li>
+                    <li>Science panel lists every simplification the animation makes</li>
+                    <li>Runs as a desktop app or in a web browser</li>
+                    </ul>
+                    <h3>Get it</h3>
+                    <p>Clone the repository and run the start script (run.sh on macOS and Linux, run.cmd on Windows); the first run installs dependencies and downloads Electron. Add --web to open it in a browser instead of the desktop app. Needs Git and Node.js 22.13 or newer.</p>
+                    <p class="pp-facts">TypeScript · MIT licence · free and open source</p>
+                    <p class="links"><a class="button" href="https://github.com/WinuxNomacs/suigen" target="_blank" rel="noopener">View on GitHub</a> <a href="projects/suigen/">Full details</a></p>
+                    </div>
+                </template>
+                <!-- panels:end -->
+            </div>
             <p class="more"><a href="https://github.com/WinuxNomacs">All projects on GitHub</a></p>
             <p class="more profile">The developer behind them: <a href="https://winuxnomacs.com">Winux Nomacs</a></p>
         </section>
 
     </main>
+
+    <!-- an open-source project's panel, filled from its template by assets/projects.js -->
+    <dialog class="project-pop" id="project-pop">
+        <button class="pop-close" type="button" aria-label="Close">×</button>
+        <div class="pop-content"></div>
+    </dialog>
 
     <footer class="site-footer">
         <span>© 2026 Luxel LLC</span>
