@@ -238,6 +238,26 @@
                         <a class="repo-gh" href="https://github.com/WinuxNomacs/webodm-geojson" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (webodm-geojson, opens in a new tab)</span></a>
                     </p>
                 </li>
+                <li class="repo" id="project-webodm-tweakui">
+                    <a class="repo-art-link" href="projects/webodm-tweakui/" data-project="webodm-tweakui" tabindex="-1" aria-hidden="true"><img class="repo-art" src="assets/img/repos/webodm-tweakui.webp" width="680" height="340" alt="" loading="lazy" decoding="async"></a>
+                    <h4 class="repo-name"><a href="projects/webodm-tweakui/" data-project="webodm-tweakui">webodm-tweakui</a></h4>
+                    <p class="repo-desc">WebODM plugin: small improvements to WebODM's interface, from themes and a faster map to CAD-ready exports.</p>
+                    <p class="repo-foot">
+                        <span class="repo-lang">JavaScript</span>
+                        <a class="repo-info" href="projects/webodm-tweakui/" data-project="webodm-tweakui">Show info</a>
+                        <a class="repo-gh" href="https://github.com/WinuxNomacs/webodm-tweakui" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (webodm-tweakui, opens in a new tab)</span></a>
+                    </p>
+                </li>
+                <li class="repo" id="project-geotiffication">
+                    <a class="repo-art-link" href="projects/geotiffication/" data-project="geotiffication" tabindex="-1" aria-hidden="true"><img class="repo-art" src="assets/img/repos/geotiffication.webp" width="680" height="340" alt="" loading="lazy" decoding="async"></a>
+                    <h4 class="repo-name"><a href="projects/geotiffication/" data-project="geotiffication">geotiffication</a></h4>
+                    <p class="repo-desc">View, edit and analyze GeoTIFF files from one self-contained program: desktop map, command line and SDK.</p>
+                    <p class="repo-foot">
+                        <span class="repo-lang">Rust</span>
+                        <a class="repo-info" href="projects/geotiffication/" data-project="geotiffication">Show info</a>
+                        <a class="repo-gh" href="https://github.com/WinuxNomacs/geotiffication" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (geotiffication, opens in a new tab)</span></a>
+                    </p>
+                </li>
                 <li class="repo" id="project-ezmtls">
                     <a class="repo-art-link" href="projects/ezmtls/" data-project="ezmtls" tabindex="-1" aria-hidden="true"><img class="repo-art" src="assets/img/repos/ezmtls.webp" width="680" height="340" alt="" loading="lazy" decoding="async"></a>
                     <h4 class="repo-name"><a href="projects/ezmtls/" data-project="ezmtls">ezmtls</a></h4>
@@ -447,6 +467,54 @@
                     <p>Download the geojson zip from the GitHub releases and upload it in WebODM under Administration &gt; Plugins (or install it from WebODM's plugin directory once it is listed there). Needs WebODM 3.3.2 or later, including 4.0.0, and a browser with WebGL2.</p>
                     <p class="pp-facts">JavaScript · AGPL-3.0 licence · free and open source</p>
                     <p class="links"><a class="button" href="https://github.com/WinuxNomacs/webodm-geojson" target="_blank" rel="noopener">View on GitHub</a> <a href="projects/webodm-geojson/">Full details</a></p>
+                    </div>
+                </template>
+                <template id="panel-webodm-tweakui">
+                    <img class="pp-hero" src="assets/img/repos/webodm-tweakui-1200.webp" width="1200" height="600" alt="">
+                    <div class="pp-body">
+                    <p class="eyebrow">Open-source project</p>
+                    <h2 class="pp-title">TweakUI for WebODM</h2>
+                    <p class="pp-tagline">Small improvements to WebODM's interface, each one yours to switch on</p>
+                    <p>TweakUI adds what WebODM's interface leaves out: themes, a faster map, map exports sized for CAD and GIS, storage and performance pages, and fuller task details. It works only through WebODM's plugin system, so it changes nothing in WebODM itself and can be turned off at any time. Each user has their own settings, and every feature is off until turned on, except the theme menu.</p>
+                    <p><strong>Who it's for:</strong> WebODM users and administrators who spend their day in its interface and want it faster, clearer and more their own.</p>
+                    <p class="pp-note">Experimental.</p>
+                    <h3>What it does</h3>
+                    <ul class="pp-features">
+                    <li>Themes: 11 presets (Catppuccin, Solarized, Dracula, Nord, Gruvbox, One Dark), your own with a live preview, or themes an administrator publishes to every user</li>
+                    <li>Map exports for CAD and GIS: orthophoto, elevation and plant health, of the whole map or a drawn area, in another CRS or turned, as a GeoTIFF, a JPEG or PNG with its world file, or elevations as an ESRI ASCII Grid or XYZ points for a Civil 3D surface</li>
+                    <li>A faster map: tiles cached on the server, tiles loaded beyond the edges of the view, and fewer tile requests on a slow connection</li>
+                    <li>Map tools: the project's other orthophotos over the task's own or side by side, the photos that show a clicked spot, deeper zoom and a search box for an address or coordinates</li>
+                    <li>Storage: how much of your quota each project and task uses, with compacting, deleting, backups and imports</li>
+                    <li>Performance: each processing node's cores, memory and queue, the server's CPU, disks and memory with graphs, recent tasks' processing times, and an assessment of whether the nodes' memory suits your tasks</li>
+                    <li>Everyday conveniences: a units menu in the header, a side menu that collapses, hides or resizes, a preset menu with a filter, and fuller task details on the Dashboard</li>
+                    </ul>
+                    <h3>Get it</h3>
+                    <p>In WebODM, open Administration &gt; Plugins and install TweakUI from the plugin directory, or upload the latest release's zip from GitHub. Its settings are under the TweakUI item in WebODM's side menu. Needs WebODM 3.3.2 or later (tested on 3.3.2, 4.0.0, 4.1.0 and 4.1.1, and on WebODM's native Windows app).</p>
+                    <p class="pp-facts">JavaScript · AGPL-3.0 licence · free and open source</p>
+                    <p class="links"><a class="button" href="https://github.com/WinuxNomacs/webodm-tweakui" target="_blank" rel="noopener">View on GitHub</a> <a href="https://winuxnomacs.com/webodm-tweakui/" target="_blank" rel="noopener">Read the docs</a> <a href="projects/webodm-tweakui/">Full details</a></p>
+                    </div>
+                </template>
+                <template id="panel-geotiffication">
+                    <img class="pp-hero" src="assets/img/repos/geotiffication-1200.webp" width="1200" height="600" alt="">
+                    <div class="pp-body">
+                    <p class="eyebrow">Open-source project</p>
+                    <h2 class="pp-title">geotiffication</h2>
+                    <p class="pp-tagline">View, edit and analyze GeoTIFF files in one self-contained program</p>
+                    <p>geotiffication puts a native desktop map, a command line for automation and an SDK for Rust (and then Python) on one engine, in one file to run: no GDAL, Python or runtime to install first. Anything the app can do to a raster is also available to scripts.</p>
+                    <p><strong>Who it's for:</strong> GIS analysts, surveyors and developers who work with GeoTIFF rasters, such as elevation models and orthophotos, and want one tool both to look at them and to script them.</p>
+                    <p class="pp-note">Early development: it can already describe, measure, check and convert GeoTIFF files and show several on a map, but there are no downloads yet.</p>
+                    <h3>What it does</h3>
+                    <ul class="pp-features">
+                    <li>A map window: drop GeoTIFF files on it and each becomes a layer you can move, hide, rename and make see-through; layers in other coordinate systems are placed where they belong</li>
+                    <li>Click to see every layer's values at that place, measure lengths and areas on the curved earth, and save the view as a PNG</li>
+                    <li>Styles: three bands in color, one band in gray or in one of 15 color ramps, or the file's own palette, with a legend under each layer</li>
+                    <li>Large files show quickly: overviews are made the first time a file is opened and kept beside it, where QGIS and other programs that use GDAL find them too; the file itself is never changed</li>
+                    <li>A command line: describe a file, get each band's lowest, highest and mean values, find damaged parts and convert it, for example to a cloud-optimized GeoTIFF, with JSON output</li>
+                    </ul>
+                    <h3>Get it</h3>
+                    <p>There are no downloads yet: build it from source with Rust 1.95 or later, a C++ compiler, CMake 3.22.1 or later and the <code>sqlite3</code> command, by running <code>cargo xtask fetch</code> and then <code>cargo build --release</code>. Windows and Linux come first, then macOS.</p>
+                    <p class="pp-facts">Rust · Apache-2.0 or MIT licence · free and open source</p>
+                    <p class="links"><a class="button" href="https://github.com/WinuxNomacs/geotiffication" target="_blank" rel="noopener">View on GitHub</a> <a href="projects/geotiffication/">Full details</a></p>
                     </div>
                 </template>
                 <template id="panel-ezmtls">

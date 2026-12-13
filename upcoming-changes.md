@@ -93,7 +93,10 @@
      the panels' content and the pages from it, so the home page stays static and visitors' browsers never call
      GitHub. No new hosts, so the privacy page is unchanged. **Added (the user's request, 2026-12-13):** previous
      and next in the panel (arrow buttons, the arrow keys, a sideways swipe; in the cards' order, wrapping) and
-     previous and next links at the foot of each project page.
+     previous and next links at the foot of each project page. **Added (the user, 2026-12-13):** two more projects,
+     webodm-tweakui and geotiffication (the only public, non-fork repos not yet shown), after webodm-geojson, so
+     twelve cards fill whole rows of two and of three. TweakUI's map-export screenshot is left out: it shows real
+     street names around a house. Their GitHub topics and website links wait on the user's approval.
 - **Later:** a contact form, only if the hidden address isn't enough: Turnstile plus a Cloudflare Worker sending
   through Resend (DNS records at Namecheap; the luxel.tech mailbox stays as it is). Not to be built until the user asks.
 

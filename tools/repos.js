@@ -14,10 +14,11 @@ const path = require('path');
 const { chromium } = require('playwright');
 
 const OWNER = 'WinuxNomacs';
-// the ten, in the page's order (chosen by the user, 2026-12-11)
+// the twelve, in the page's order (the ten chosen by the user, 2026-12-11; two added, 2026-12-13: twelve fills
+// whole rows of two and of three)
 const REPOS = [
     'jeeves', 'dji-thermal-cli', 'dji-thermal-ui', 'webodm-dji-thermal', 'webodm-dji-mission-planner',
-    'webodm-explorer', 'webodm-splatme', 'webodm-geojson', 'ezmtls', 'suigen',
+    'webodm-explorer', 'webodm-splatme', 'webodm-geojson', 'webodm-tweakui', 'geotiffication', 'ezmtls', 'suigen',
 ];
 // used where a repo has no GitHub description (summarised from its README)
 const FALLBACK = {
@@ -28,6 +29,8 @@ const FALLBACK = {
     'webodm-geojson': "WebODM plugin: draw, import and share boundary polygons that crop a task's results.",
     ezmtls: 'Easy mutual TLS for Python applications, without the PKI homework.',
     suigen: 'A desktop app that animates events inside a single atom in 3D, for teaching.',
+    'webodm-tweakui': "WebODM plugin: small improvements to WebODM's interface, from themes and a faster map to CAD-ready exports.",
+    geotiffication: 'View, edit and analyze GeoTIFF files from one self-contained program: desktop map, command line and SDK.',
 };
 
 // wins over GitHub's description: plainer wording for general readers (each supported by the repo's README)
