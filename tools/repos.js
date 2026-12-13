@@ -156,7 +156,8 @@ ${p.features.map((f) => `<li>${rich(f)}</li>`).join('\n')}
 <p class="links">${links.join(' ')}</p>`;
 }
 
-function projectPage(p, r, art, shots) {
+/** A project's own page; `around` names the previous and next projects, for the links at its foot. */
+function projectPage(p, r, art, shots, around) {
     const url = `${SITE}/projects/${r.name}/`;
     const title = `${p.pageTitle} | Luxel`;
     const data = {
@@ -249,6 +250,10 @@ ${figures}
         </section>`
                 : ''
         }
+        <nav class="pp-pager" aria-label="More projects">
+            <a rel="prev" href="../${esc(around.prev)}/">‹ ${esc(around.prev)}</a>
+            <a rel="next" href="../${esc(around.next)}/">${esc(around.next)} ›</a>
+        </nav>
         <p class="more"><a href="../../#projects">All open-source projects from Luxel Productions</a></p>
     </main>
     <footer class="site-footer">
@@ -349,7 +354,10 @@ ${(hero + `<div class="pp-body">\n${panelBody(p, r, { pageHref: href })}\n</div>
 
             const dir = path.join(pagesDir, name);
             fs.mkdirSync(dir, { recursive: true });
-            fs.writeFileSync(path.join(dir, 'index.html'), projectPage(p, r, art, shots));
+            fs.writeFileSync(path.join(dir, 'index.html'), projectPage(p, r, art, shots, {
+                prev: REPOS[(REPOS.indexOf(name) + REPOS.length - 1) % REPOS.length],
+                next: REPOS[(REPOS.indexOf(name) + 1) % REPOS.length],
+            }));
         }
     } finally {
         await browser.close();

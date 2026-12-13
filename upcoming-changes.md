@@ -91,7 +91,9 @@
      the website link (the project's luxel.tech page) on the ten repos with `gh`, after the user approves the topic
      list. **Design:** the copy lives in one data file (`tools/projects.json`); `tools/repos.js` builds the cards,
      the panels' content and the pages from it, so the home page stays static and visitors' browsers never call
-     GitHub. No new hosts, so the privacy page is unchanged.
+     GitHub. No new hosts, so the privacy page is unchanged. **Added (the user's request, 2026-12-13):** previous
+     and next in the panel (arrow buttons, the arrow keys, a sideways swipe; in the cards' order, wrapping) and
+     previous and next links at the foot of each project page.
 - **Later:** a contact form, only if the hidden address isn't enough: Turnstile plus a Cloudflare Worker sending
   through Resend (DNS records at Namecheap; the luxel.tech mailbox stays as it is). Not to be built until the user asks.
 
