@@ -111,6 +111,18 @@ h3 {
     color: var(--text-soft);
 }
 
+.division-head p.mission {
+    margin-top: 16px;
+    padding: 12px 16px;
+    border-left: 3px solid var(--orange);
+    background: var(--panel);
+    color: var(--text);
+}
+
+.division-head .mission strong {
+    color: var(--orange);
+}
+
 .button {
     display: inline-block;
     padding: 9px 18px;
