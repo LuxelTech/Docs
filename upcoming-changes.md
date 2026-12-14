@@ -96,7 +96,8 @@
      previous and next links at the foot of each project page. **Added (the user, 2026-12-13):** two more projects,
      webodm-tweakui and geotiffication (the only public, non-fork repos not yet shown), after webodm-geojson, so
      twelve cards fill whole rows of two and of three. TweakUI's map-export screenshot is left out: it shows real
-     street names around a house. Their GitHub topics, website links and descriptions (the cards' lines) set with `gh`, the user's approval, 2026-12-13.
+     street names around a house. Their GitHub topics, website links and descriptions (the cards' lines) set with `gh`, the user's approval, 2026-12-13. geotiffication renamed geotiffy on GitHub (2026-12-14): the site follows, and the old page address
+     forwards to the new one (`RENAMED` in `tools/repos.js`).
 - **Later:** a contact form, only if the hidden address isn't enough: Turnstile plus a Cloudflare Worker sending
   through Resend (DNS records at Namecheap; the luxel.tech mailbox stays as it is). Not to be built until the user asks.
 

@@ -18,7 +18,7 @@ const OWNER = 'WinuxNomacs';
 // whole rows of two and of three)
 const REPOS = [
     'jeeves', 'dji-thermal-cli', 'dji-thermal-ui', 'webodm-dji-thermal', 'webodm-dji-mission-planner',
-    'webodm-explorer', 'webodm-splatme', 'webodm-geojson', 'webodm-tweakui', 'geotiffication', 'ezmtls', 'suigen',
+    'webodm-explorer', 'webodm-splatme', 'webodm-geojson', 'webodm-tweakui', 'geotiffy', 'ezmtls', 'suigen',
 ];
 // used where a repo has no GitHub description (summarised from its README)
 const FALLBACK = {
@@ -30,7 +30,7 @@ const FALLBACK = {
     ezmtls: 'Easy mutual TLS for Python applications, without the PKI homework.',
     suigen: 'A desktop app that animates events inside a single atom in 3D, for teaching.',
     'webodm-tweakui': "WebODM plugin: small improvements to WebODM's interface, from themes and a faster map to CAD-ready exports.",
-    geotiffication: 'View, edit and analyze GeoTIFF files from one self-contained program: desktop map, command line and SDK.',
+    geotiffy: 'View, edit and analyze GeoTIFF files from one self-contained program: desktop map, command line and SDK.',
 };
 
 // wins over GitHub's description: plainer wording for general readers (each supported by the repo's README)
@@ -48,6 +48,8 @@ const SHOT_MAX = 1200;
 // where the 2:1 crop sits on a taller image: 0 keeps the top, 1 the bottom (default 0.5, the middle)
 const FOCUS = { suigen: 0 }; // suigen's title sits at the very top of its 16:9 preview
 const SITE = 'https://luxel.tech';
+// a renamed repo's old page address keeps working: it forwards to the new page (old name: new name)
+const RENAMED = { geotiffication: 'geotiffy' }; // renamed 2026-12-14
 const LICENSES = {
     MIT: 'https://opensource.org/license/mit',
     'AGPL-3.0': 'https://www.gnu.org/licenses/agpl-3.0.html',
@@ -368,7 +370,29 @@ ${(hero + `<div class="pp-body">\n${panelBody(p, r, { pageHref: href })}\n</div>
     // pictures and pages no longer used (a preview removed on GitHub, a repo dropped from the list) go too
     for (const f of fs.readdirSync(artDir)) if (!keptArt.has(f)) fs.rmSync(path.join(artDir, f));
     for (const f of fs.readdirSync(shotDir)) if (!keptShots.has(f)) fs.rmSync(path.join(shotDir, f));
-    for (const d of fs.readdirSync(pagesDir)) if (!REPOS.includes(d)) fs.rmSync(path.join(pagesDir, d), { recursive: true });
+    for (const [old, now] of Object.entries(RENAMED)) {
+        const url = `${SITE}/projects/${now}/`;
+        fs.mkdirSync(path.join(pagesDir, old), { recursive: true });
+        fs.writeFileSync(
+            path.join(pagesDir, old, 'index.html'),
+            `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Moved to ${now} | Luxel</title>
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="${url}">
+    <meta http-equiv="refresh" content="0; url=../${now}/">
+</head>
+<body>
+    <p>${old} is now <a href="../${now}/">${now}</a>.</p>
+</body>
+</html>
+`,
+        );
+    }
+    for (const d of fs.readdirSync(pagesDir))
+        if (!REPOS.includes(d) && !(d in RENAMED)) fs.rmSync(path.join(pagesDir, d), { recursive: true });
 
     between(path.join(docs, 'index.html'), 'repos', cards.join('\n'));
     between(path.join(docs, 'index.html'), 'panels', templates.join('\n'));
