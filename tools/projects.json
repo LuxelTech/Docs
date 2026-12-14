@@ -306,11 +306,11 @@
         "os": null
     },
     {
-        "name": "geotiffication",
-        "pageTitle": "geotiffication: view, edit and analyze GeoTIFF files",
-        "title": "geotiffication",
+        "name": "geotiffy",
+        "pageTitle": "geotiffy: view, edit and analyze GeoTIFF files",
+        "title": "geotiffy",
         "tagline": "View, edit and analyze GeoTIFF files in one self-contained program",
-        "pitch": "geotiffication puts a native desktop map, a command line for automation and an SDK for Rust (and then Python) on one engine, in one file to run: no GDAL, Python or runtime to install first. Anything the app can do to a raster is also available to scripts.",
+        "pitch": "geotiffy puts a native desktop map, a command line for automation and an SDK for Rust (and then Python) on one engine, in one file to run: no GDAL, Python or runtime to install first. Anything the app can do to a raster is also available to scripts.",
         "audience": "GIS analysts, surveyors and developers who work with GeoTIFF rasters, such as elevation models and orthophotos, and want one tool both to look at them and to script them.",
         "features": [
             "A map window: drop GeoTIFF files on it and each becomes a layer you can move, hide, rename and make see-through; layers in other coordinate systems are placed where they belong",
@@ -325,7 +325,7 @@
         "note": "Early development: it can already describe, measure, check and convert GeoTIFF files and show several on a map, but there are no downloads yet.",
         "screenshots": [],
         "topics": ["geotiff", "gis", "raster", "gdal", "rust", "cloud-optimized-geotiff", "remote-sensing", "map-viewer"],
-        "metaDescription": "geotiffication views, edits and analyzes GeoTIFF files from one self-contained program: a desktop map, a command line and an SDK, with no GDAL to install.",
+        "metaDescription": "geotiffy views, edits and analyzes GeoTIFF files from one self-contained program: a desktop map, a command line and an SDK, with no GDAL to install.",
         "category": "UtilitiesApplication",
         "os": "Windows, Linux"
     }

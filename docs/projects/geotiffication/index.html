@@ -1,100 +1,13 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<!-- written by tools/repos.js from tools/projects.json: edit those, not this file -->
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>geotiffication: view, edit and analyze GeoTIFF files | Luxel</title>
-    <meta name="description" content="geotiffication views, edits and analyzes GeoTIFF files from one self-contained program: a desktop map, a command line and an SDK, with no GDAL to install.">
-    <link rel="canonical" href="https://luxel.tech/projects/geotiffication/">
-    <meta name="theme-color" content="#05040a">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://luxel.tech/projects/geotiffication/">
-    <meta property="og:title" content="geotiffication">
-    <meta property="og:description" content="geotiffication views, edits and analyzes GeoTIFF files from one self-contained program: a desktop map, a command line and an SDK, with no GDAL to install.">
-    <meta property="og:image" content="https://luxel.tech/assets/img/repos/geotiffication-1200.webp">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="600">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="icon" href="../../assets/img/favicon.png">
-    <link rel="stylesheet" href="../../assets/site-header.css">
-    <link rel="stylesheet" href="../../home.css">
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5865272435231562"
-        crossorigin="anonymous"></script>
-    <script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "geotiffication",
-    "description": "geotiffication puts a native desktop map, a command line for automation and an SDK for Rust (and then Python) on one engine, in one file to run: no GDAL, Python or runtime to install first. Anything the app can do to a raster is also available to scripts.",
-    "url": "https://luxel.tech/projects/geotiffication/",
-    "sameAs": "https://github.com/WinuxNomacs/geotiffication",
-    "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Windows, Linux",
-    "isAccessibleForFree": true,
-    "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-    },
-    "image": "https://luxel.tech/assets/img/repos/geotiffication-1200.webp",
-    "publisher": {
-        "@type": "Organization",
-        "name": "Luxel Productions",
-        "url": "https://luxel.tech/#productions"
-    }
-}
-    </script>
+    <title>Moved to geotiffy | Luxel</title>
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://luxel.tech/projects/geotiffy/">
+    <meta http-equiv="refresh" content="0; url=../geotiffy/">
 </head>
 <body>
-    <header class="top">
-        <a class="brand" href="../../"><img src="../../assets/img/luxel-wordmark-700.webp"
-                srcset="../../assets/img/luxel-wordmark-700.webp 1x, ../../assets/img/luxel-wordmark-1400.webp 2x" width="664"
-                height="97" alt="Luxel, home"></a>
-        <nav aria-label="Site">
-            <a href="../../inspections/">Inspection Services</a>
-            <a href="../../#productions">Productions</a>
-            <a class="nav-contact" href="../../inspections/#contact">Contact</a>
-        </nav>
-    </header>
-    <main class="project-page">
-        <p class="crumbs"><a href="../../#productions">Luxel Productions</a> › <a href="../../#projects">Open-source projects</a></p>
-        <article class="pp">
-            <img class="pp-hero" src="../../assets/img/repos/geotiffication-1200.webp" width="1200" height="600" alt="">
-            <div class="pp-body">
-                <p class="eyebrow">Open-source project</p>
-                <h1 class="pp-title">geotiffication</h1>
-                <p class="pp-tagline">View, edit and analyze GeoTIFF files in one self-contained program</p>
-                <p>geotiffication puts a native desktop map, a command line for automation and an SDK for Rust (and then Python) on one engine, in one file to run: no GDAL, Python or runtime to install first. Anything the app can do to a raster is also available to scripts.</p>
-                <p><strong>Who it's for:</strong> GIS analysts, surveyors and developers who work with GeoTIFF rasters, such as elevation models and orthophotos, and want one tool both to look at them and to script them.</p>
-                <p class="pp-note">Early development: it can already describe, measure, check and convert GeoTIFF files and show several on a map, but there are no downloads yet.</p>
-                <h2>What it does</h2>
-                <ul class="pp-features">
-                <li>A map window: drop GeoTIFF files on it and each becomes a layer you can move, hide, rename and make see-through; layers in other coordinate systems are placed where they belong</li>
-                <li>Click to see every layer's values at that place, measure lengths and areas on the curved earth, and save the view as a PNG</li>
-                <li>Styles: three bands in color, one band in gray or in one of 15 color ramps, or the file's own palette, with a legend under each layer</li>
-                <li>Large files show quickly: overviews are made the first time a file is opened and kept beside it, where QGIS and other programs that use GDAL find them too; the file itself is never changed</li>
-                <li>A command line: describe a file, get each band's lowest, highest and mean values, find damaged parts and convert it, for example to a cloud-optimized GeoTIFF, with JSON output</li>
-                </ul>
-                <h2>Get it</h2>
-                <p>There are no downloads yet: build it from source with Rust 1.95 or later, a C++ compiler, CMake 3.22.1 or later and the <code>sqlite3</code> command, by running <code>cargo xtask fetch</code> and then <code>cargo build --release</code>. Windows and Linux come first, then macOS.</p>
-                <p class="pp-facts">Rust · Apache-2.0 or MIT licence · free and open source</p>
-                <p class="links"><a class="button" href="https://github.com/WinuxNomacs/geotiffication" target="_blank" rel="noopener">View on GitHub</a></p>
-            </div>
-        </article>
-        <nav class="pp-pager" aria-label="More projects">
-            <a rel="prev" href="../webodm-tweakui/">‹ webodm-tweakui</a>
-            <a rel="next" href="../ezmtls/">ezmtls ›</a>
-        </nav>
-        <p class="more"><a href="../../#projects">All open-source projects from Luxel Productions</a></p>
-    </main>
-    <footer class="site-footer">
-        <span>© 2026 Luxel LLC</span>
-        <nav aria-label="Legal and contact">
-            <a href="../../privacy/">Privacy policy</a>
-            <a href="https://xploders.net/privacy/">Xploders privacy policy</a>
-            <a href="../../inspections/#contact">Contact</a>
-        </nav>
-    </footer>
+    <p>geotiffication is now <a href="../geotiffy/">geotiffy</a>.</p>
 </body>
 </html>
