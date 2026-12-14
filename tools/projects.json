@@ -309,23 +309,24 @@
         "name": "geotiffy",
         "pageTitle": "geotiffy: view, edit and analyze GeoTIFF files",
         "title": "geotiffy",
-        "tagline": "View, edit and analyze GeoTIFF files in one self-contained program",
+        "tagline": "View, edit and analyze GeoTIFF and other raster files in one self-contained program",
         "pitch": "geotiffy puts a native desktop map, a command line for automation and an SDK for Rust (and then Python) on one engine, in one file to run: no GDAL, Python or runtime to install first. Anything the app can do to a raster is also available to scripts.",
         "audience": "GIS analysts, surveyors and developers who work with GeoTIFF rasters, such as elevation models and orthophotos, and want one tool both to look at them and to script them.",
         "features": [
-            "A map window: drop GeoTIFF files on it and each becomes a layer you can move, hide, rename and make see-through; layers in other coordinate systems are placed where they belong",
+            "A map window: drop GeoTIFF, PNG, JPEG, ERDAS Imagine or ASCII grid files on it and each becomes a layer you can move, hide, rename and make see-through; layers in other coordinate systems are placed where they belong",
             "Click to see every layer's values at that place, measure lengths and areas on the curved earth, and save the view as a PNG",
-            "Styles: three bands in color, one band in gray or in one of 15 color ramps, or the file's own palette, with a legend under each layer",
-            "Large files show quickly: overviews are made the first time a file is opened and kept beside it, where QGIS and other programs that use GDAL find them too; the file itself is never changed",
-            "A command line: describe a file, get each band's lowest, highest and mean values, find damaged parts and convert it, for example to a cloud-optimized GeoTIFF, with JSON output"
+            "Styles: three bands in color, one band in gray, in one of 15 color ramps or in classes, the file's own palette, or heights shown as a relief, with brightness, contrast and a legend under each layer; a style is saved beside the file",
+            "Export a layer, a part drawn on the map or the inside of polygons to a new file, in another coordinate system, pixel size or compression, and see how large it will be before anything is written; merge layers, stack them as bands, or fill small gaps",
+            "Old coordinate systems such as NAD27, OSGB36 or ED50 are converted with official correction grids built into the program, and it says how far off places can be when a conversion is not exact",
+            "A command line for the same work: describe, measure, check, convert, merge, stack, fill and draw rasters, for example to a cloud-optimized GeoTIFF, with JSON output"
         ],
         "getting": "There are no downloads yet: build it from source with Rust 1.95 or later, a C++ compiler, CMake 3.22.1 or later and the `sqlite3` command, by running `cargo xtask fetch` and then `cargo build --release`.",
         "requirements": "Windows and Linux come first, then macOS.",
         "license": "Apache-2.0 or MIT",
-        "note": "Early development: it can already describe, measure, check and convert GeoTIFF files and show several on a map, but there are no downloads yet.",
+        "note": "Early development: it can already describe, measure, check, convert, merge and draw rasters and show several on a map, but there are no downloads yet.",
         "screenshots": [],
         "topics": ["geotiff", "gis", "raster", "gdal", "rust", "cloud-optimized-geotiff", "remote-sensing", "map-viewer"],
-        "metaDescription": "geotiffy views, edits and analyzes GeoTIFF files from one self-contained program: a desktop map, a command line and an SDK, with no GDAL to install.",
+        "metaDescription": "geotiffy views, edits and analyzes GeoTIFF, PNG, JPEG and other raster files from one self-contained program: a desktop map, a command line and an SDK.",
         "category": "UtilitiesApplication",
         "os": "Windows, Linux"
     }

@@ -30,7 +30,7 @@ const FALLBACK = {
     ezmtls: 'Easy mutual TLS for Python applications, without the PKI homework.',
     suigen: 'A desktop app that animates events inside a single atom in 3D, for teaching.',
     'webodm-tweakui': "WebODM plugin: small improvements to WebODM's interface, from themes and a faster map to CAD-ready exports.",
-    geotiffy: 'View, edit and analyze GeoTIFF files from one self-contained program: desktop map, command line and SDK.',
+    geotiffy: 'View, edit and analyze GeoTIFF and other raster files from one self-contained program: desktop map, command line and SDK.',
 };
 
 // wins over GitHub's description: plainer wording for general readers (each supported by the repo's README)
